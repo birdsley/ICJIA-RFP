@@ -1,0 +1,58 @@
+check,level,pass,detail,dataset
+required columns present,hard,TRUE,,Deaths in custody
+unique on record_id,hard,TRUE,0 duplicate rows,Deaths in custody
+every record has an id,hard,TRUE,,Deaths in custody
+every category value is in dic_recodes.csv,hard,TRUE,,Deaths in custody
+death_date in 2016-01-01 to 2026-11-30,hard,TRUE,0 out of range,Deaths in custody
+age in 0 to 110,hard,TRUE,0 out of range,Deaths in custody
+no test records in source,soft,FALSE,1 excluded,Deaths in custody
+every record has a date of death,soft,FALSE,12 without a date are excluded from time-based views,Deaths in custody
+incident_date <= death_date,soft,FALSE,4 rows out of order,Deaths in custody
+manner of death reported,soft,FALSE,189 not reported (12%),Deaths in custody
+every agency is in dic_facilities.csv,hard,TRUE,,Deaths in custody
+every facility has a location,soft,FALSE,"30 records (Illinois State Police Division Of Criminal Investigation Zone 7, Illinois State Police Division Of Criminal Investigation Zone 4, Illinois State Police Division Of Criminal Investigation Zone 8, Unknown, Illinois State Police Division Of Criminal Investigation Zone 1) have no map location",Deaths in custody
+reconcile: published annual totals,soft,FALSE,not run: data/reference/dic_published_totals.csv is empty,Deaths in custody
+by_year has no identifiers,hard,TRUE,,Deaths in custody
+reconcile: by_year covers all dated records,hard,TRUE,got 1505 expected 1505,Deaths in custody
+by_demo has no identifiers,hard,TRUE,,Deaths in custody
+reconcile: by_demo covers all dated records,hard,TRUE,got 1505 expected 1505,Deaths in custody
+by_manner has no identifiers,hard,TRUE,,Deaths in custody
+reconcile: by_manner covers all dated records,hard,TRUE,got 1505 expected 1505,Deaths in custody
+by_agency has no identifiers,hard,TRUE,,Deaths in custody
+reconcile: by_agency covers all dated records,hard,TRUE,got 1505 expected 1505,Deaths in custody
+by_county has no identifiers,hard,TRUE,,Deaths in custody
+deaths has no identifiers,hard,TRUE,,Deaths in custody
+reconcile: deaths covers all dated records,hard,TRUE,got 1505 expected 1505,Deaths in custody
+2020 incident ids unique,hard,TRUE,0 duplicates,Violent offenses (NIBRS)
+2020 every offense belongs to an incident,hard,TRUE,0 orphans,Violent offenses (NIBRS)
+2020 every offense code is in the code table,hard,TRUE,,Violent offenses (NIBRS)
+2021 incident ids unique,hard,TRUE,0 duplicates,Violent offenses (NIBRS)
+2021 every offense belongs to an incident,hard,TRUE,0 orphans,Violent offenses (NIBRS)
+2021 every offense code is in the code table,hard,TRUE,,Violent offenses (NIBRS)
+2022 incident ids unique,hard,TRUE,0 duplicates,Violent offenses (NIBRS)
+2022 every offense belongs to an incident,hard,TRUE,0 orphans,Violent offenses (NIBRS)
+2022 every offense code is in the code table,hard,TRUE,,Violent offenses (NIBRS)
+2023 incident ids unique,hard,TRUE,0 duplicates,Violent offenses (NIBRS)
+2023 every offense belongs to an incident,hard,TRUE,0 orphans,Violent offenses (NIBRS)
+2023 every offense code is in the code table,hard,TRUE,,Violent offenses (NIBRS)
+2024 incident ids unique,hard,TRUE,0 duplicates,Violent offenses (NIBRS)
+2024 every offense belongs to an incident,hard,TRUE,0 orphans,Violent offenses (NIBRS)
+2024 every offense code is in the code table,hard,TRUE,,Violent offenses (NIBRS)
+2025 incident ids unique,hard,TRUE,0 duplicates,Violent offenses (NIBRS)
+2025 every offense belongs to an incident,hard,TRUE,0 orphans,Violent offenses (NIBRS)
+2025 every offense code is in the code table,hard,TRUE,,Violent offenses (NIBRS)
+every agency is described in some year's agencies.csv,hard,TRUE,,Violent offenses (NIBRS)
+every agency is in its own year's agencies.csv,soft,FALSE,"2021 Onarga, 2021 Melrose Park, 2021 Carbondale, 2021 Illinois State Police, 2020 South Beloit",Violent offenses (NIBRS)
+"one file per year, no gaps",hard,TRUE,"2020, 2021, 2022, 2023, 2024, 2025",Violent offenses (NIBRS)
+violent offense list codes exist in NIBRS,hard,TRUE,,Violent offenses (NIBRS)
+person offenses have at least one victim,soft,TRUE,0 person offenses with no linked victim (counted as 0),Violent offenses (NIBRS)
+incident date within the file's year,soft,FALSE,1.2% of violent offenses dated outside their file year (late reports),Violent offenses (NIBRS)
+full-year reporters have a population,soft,TRUE,0 full-year agency-years with no population,Violent offenses (NIBRS)
+assigned county is one the FBI lists for the agency,soft,TRUE,home county comes from the ORI code; multi-county agencies count fully in their home county,Violent offenses (NIBRS)
+every local agency has a county,soft,TRUE,,Violent offenses (NIBRS)
+agencies with offenses also have monthly submissions,soft,TRUE,,Violent offenses (NIBRS)
+reconcile: by_year_offense = source,hard,TRUE,got 156479 expected 156479,Violent offenses (NIBRS)
+reconcile: all-violent row = source,hard,TRUE,got 156479 expected 156479,Violent offenses (NIBRS)
+reconcile: by_county_offense = source,hard,TRUE,got 156479 expected 156479,Violent offenses (NIBRS)
+reconcile: by_agency = source,hard,TRUE,got 156479 expected 156479,Violent offenses (NIBRS)
+reconcile: victims_demo = victim records,hard,TRUE,got 106341 expected 106341,Violent offenses (NIBRS)

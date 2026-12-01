@@ -1,0 +1,91 @@
+year,agency_type,location,n
+2016,Police department,At arrest scene / while effecting an arrest,4
+2016,Police department,Medical facility or en route,2
+2016,Sheriff's office,At arrest scene / while effecting an arrest,1
+2016,Sheriff's office,Medical facility or en route,6
+2016,Sheriff's office,Municipal or county jail,12
+2016,State prison,State prison,91
+2016,Unknown,At arrest scene / while effecting an arrest,2
+2017,Sheriff's office,Municipal or county jail,2
+2017,State prison,State prison,104
+2018,Police department,At arrest scene / while effecting an arrest,13
+2018,Police department,"Booking center, lockup, or holding facility",1
+2018,Sheriff's office,Medical facility or en route,3
+2018,Sheriff's office,Municipal or county jail,6
+2018,State prison,State prison,83
+2019,Police department,At arrest scene / while effecting an arrest,13
+2019,Police department,"Booking center, lockup, or holding facility",3
+2019,Police department,Medical facility or en route,1
+2019,Police department,Municipal or county jail,1
+2019,Police department,Other,2
+2019,Sheriff's office,At arrest scene / while effecting an arrest,1
+2019,Sheriff's office,Medical facility or en route,5
+2019,Sheriff's office,Municipal or county jail,21
+2019,Sheriff's office,Other,2
+2019,State prison,State prison,94
+2019,Unknown,At arrest scene / while effecting an arrest,2
+2020,Police department,At arrest scene / while effecting an arrest,14
+2020,Police department,"Booking center, lockup, or holding facility",1
+2020,Police department,Medical facility or en route,2
+2020,Police department,Municipal or county jail,1
+2020,Police department,Other,5
+2020,Sheriff's office,At arrest scene / while effecting an arrest,1
+2020,Sheriff's office,Medical facility or en route,2
+2020,Sheriff's office,Municipal or county jail,27
+2020,Sheriff's office,Other,1
+2020,State prison,State prison,168
+2020,Unknown,At arrest scene / while effecting an arrest,1
+2021,Police department,At arrest scene / while effecting an arrest,9
+2021,Police department,"Booking center, lockup, or holding facility",1
+2021,Police department,Other,1
+2021,Sheriff's office,Medical facility or en route,1
+2021,Sheriff's office,Municipal or county jail,11
+2021,State prison,State prison,125
+2022,Police department,At arrest scene / while effecting an arrest,11
+2022,Police department,"Booking center, lockup, or holding facility",1
+2022,Police department,Medical facility or en route,1
+2022,Police department,Municipal or county jail,1
+2022,Police department,Other,4
+2022,Sheriff's office,At arrest scene / while effecting an arrest,1
+2022,Sheriff's office,"Booking center, lockup, or holding facility",2
+2022,Sheriff's office,Municipal or county jail,25
+2022,Sheriff's office,Other,2
+2022,State prison,State prison,76
+2022,Unknown,Municipal or county jail,1
+2023,Police department,At arrest scene / while effecting an arrest,4
+2023,Police department,"Booking center, lockup, or holding facility",2
+2023,Police department,Medical facility or en route,1
+2023,Police department,Municipal or county jail,1
+2023,Police department,Other,5
+2023,Sheriff's office,"Booking center, lockup, or holding facility",1
+2023,Sheriff's office,Municipal or county jail,38
+2023,Sheriff's office,Other,2
+2023,State prison,State prison,81
+2024,Police department,At arrest scene / while effecting an arrest,7
+2024,Police department,"Booking center, lockup, or holding facility",1
+2024,Police department,Other,3
+2024,Sheriff's office,At arrest scene / while effecting an arrest,1
+2024,Sheriff's office,Municipal or county jail,18
+2024,Sheriff's office,Other,2
+2024,State prison,Other,2
+2024,State prison,State prison,97
+2024,Unknown,At arrest scene / while effecting an arrest,1
+2025,Police department,At arrest scene / while effecting an arrest,11
+2025,Police department,"Booking center, lockup, or holding facility",2
+2025,Police department,Other,4
+2025,Sheriff's office,At arrest scene / while effecting an arrest,2
+2025,Sheriff's office,Medical facility or en route,1
+2025,Sheriff's office,Municipal or county jail,18
+2025,State prison,State prison,123
+2025,Unknown,At arrest scene / while effecting an arrest,3
+2025,Unknown,Municipal or county jail,9
+2025,Unknown,Other,2
+2026,Police department,At arrest scene / while effecting an arrest,4
+2026,Police department,Medical facility or en route,1
+2026,Sheriff's office,At arrest scene / while effecting an arrest,1
+2026,Sheriff's office,Medical facility or en route,1
+2026,Sheriff's office,Municipal or county jail,13
+2026,Sheriff's office,Other,1
+2026,State prison,State prison,66
+2026,Unknown,At arrest scene / while effecting an arrest,4
+2026,Unknown,Other,1

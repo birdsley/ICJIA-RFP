@@ -1,0 +1,42 @@
+column,raw,standard
+agency_type,Police Department,Police department
+agency_type,Sheriff's Office,Sheriff's office
+agency_type,State prison,State prison
+agency_type,(missing),Unknown
+ethnicity,Hispanic,Hispanic or Latino
+ethnicity,Non-Hispanic,Not Hispanic or Latino
+ethnicity,(missing),Unknown
+ethnicity,Unknown,Unknown
+location,At arrest scene/while affecting an arrest,At arrest scene / while effecting an arrest
+location,Booking center,"Booking center, lockup, or holding facility"
+location,Temporary holding facility,"Booking center, lockup, or holding facility"
+location,Temporary holding facility or lockup,"Booking center, lockup, or holding facility"
+location,Medical facility,Medical facility or en route
+location,Other (Enrout to medical facility),Medical facility or en route
+location,Other (Enroute to medical facility),Medical facility or en route
+location,Other (Hospital),Medical facility or en route
+location,Municipal or County Jail,Municipal or county jail
+location,Courthouse,Other
+location,Other,Other
+location,Other (Assisted Living Facility),Other
+location,Other (In rural farm field.),Other
+location,Other (NA),Other
+location,Other (On the street from self-inflicted gunshot),Other
+location,Other (On transport from Adams Co to IDOC),Other
+location,State Prison,State prison
+location,(missing),Unknown
+manner,Accident,Accident
+manner,Death attributed to use of force by a law enforcement or corrections officer,Death attributed to use of force by a law enforcement or corrections officer
+manner,Natural Causes,Natural causes
+manner,(missing),Not reported
+manner,Suicide,Suicide
+manner,"Unavailable, investigation pending","Unavailable, investigation pending"
+race,Asian,Asian
+race,Black,Black
+race,(missing),Unknown
+race,Unknown,Unknown
+race,White,White
+sex,F,Female
+sex,M,Male
+sex,(missing),Unknown
+sex,Unknown,Unknown

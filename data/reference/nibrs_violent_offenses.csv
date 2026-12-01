@@ -1,0 +1,14 @@
+offense_code,offense,include,note
+09A,Murder and nonnegligent manslaughter,TRUE,FBI violent crime
+11A,Rape,TRUE,FBI violent crime (revised rape definition groups 11A-11C)
+11B,Rape,TRUE,FBI violent crime (revised rape definition groups 11A-11C)
+11C,Rape,TRUE,FBI violent crime (revised rape definition groups 11A-11C)
+120,Robbery,TRUE,FBI violent crime
+13A,Aggravated assault,TRUE,FBI violent crime
+09B,Negligent manslaughter,FALSE,not in FBI violent crime; ICJIA to decide
+100,Kidnapping/abduction,FALSE,not in FBI violent crime; ICJIA to decide
+11D,Criminal sexual contact,FALSE,not in FBI violent crime; ICJIA to decide
+13B,Simple assault,FALSE,not in FBI violent crime; ICJIA to decide
+13C,Intimidation,FALSE,not in FBI violent crime; ICJIA to decide
+64A,"Human trafficking, commercial sex acts",FALSE,not in FBI violent crime; ICJIA to decide
+64B,"Human trafficking, involuntary servitude",FALSE,not in FBI violent crime; ICJIA to decide

@@ -1,0 +1,9 @@
+key,value
+panel_from,2022-01
+panel_to,2025-12
+panel_agencies,271
+agencies_reporting,705
+panel_share_pct,87.5
+panel_population,8500149
+model,ETS
+run_date,2026-11-30

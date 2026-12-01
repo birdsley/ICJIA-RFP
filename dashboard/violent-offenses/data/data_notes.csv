@@ -1,0 +1,10 @@
+key,value
+source_file,"IL-2020.zip, IL-2021.zip, IL-2022.zip, IL-2023.zip, IL-2024.zip, IL-2025.zip"
+source_md5,"5e06637449dfa95b750a816143e010ee, 6346a223870d86b491a669ba31fbb86e, 5fce3735568d2d641269b1760ea53a51, 11087af99e4cfe1e379558d2900a2262, 4ed24702ddce35b133d160569ad224ae, a5ba7ea67e1cbfb4b55ae09e70b28f0c"
+source_rows,141752
+pipeline_run,2026-11-30
+suppress_below,10
+years,2020-2025
+offense_definition,Murder and nonnegligent manslaughter; Rape; Robbery; Aggravated assault
+counting_rule,crimes against persons: one per victim; robbery: one per offense
+rate_rule,"rates use only agencies reporting all 12 months, over the population they serve"

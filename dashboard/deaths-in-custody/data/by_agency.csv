@@ -1,0 +1,449 @@
+year,agency_type,facility,n,suppressed
+2016,Police department,Chicago Police Department,,TRUE
+2016,Police department,Cicero Police Department,,TRUE
+2016,Police department,North Riverside Police Department,,TRUE
+2016,Police department,Pekin Police Department,,TRUE
+2016,Sheriff's office,Adams County Sheriff's Office,,TRUE
+2016,Sheriff's office,Coles County Sheriff's Office,,TRUE
+2016,Sheriff's office,Cook County Sheriff's Office,,TRUE
+2016,Sheriff's office,Jackson County Sheriff's Office,,TRUE
+2016,Sheriff's office,Kane County Sheriff's Office,,TRUE
+2016,Sheriff's office,Lake County Sheriff's Office,,TRUE
+2016,Sheriff's office,St. Clair County Sheriff's Office,,TRUE
+2016,Sheriff's office,Whiteside County Sheriff's Office,,TRUE
+2016,Sheriff's office,Winnebago County Sheriff's Office,,TRUE
+2016,State prison,Big Muddy River Correctional Center,,TRUE
+2016,State prison,Centralia Correctional Center,,TRUE
+2016,State prison,Decatur Correctional Center,,TRUE
+2016,State prison,Dixon Correctional Center,10,FALSE
+2016,State prison,East Moline Correctional Center,,TRUE
+2016,State prison,Graham Correctional Center,,TRUE
+2016,State prison,Hill Correctional Center,,TRUE
+2016,State prison,Illinois River Correctional Center,,TRUE
+2016,State prison,Lawrence Correctional Center,,TRUE
+2016,State prison,Lincoln Correctional Center,,TRUE
+2016,State prison,Logan Correctional Center,,TRUE
+2016,State prison,Menard Correctional Center,14,FALSE
+2016,State prison,Pinckneyville Correctional Center,,TRUE
+2016,State prison,Pontiac Correctional Center,,TRUE
+2016,State prison,Robinson Correctional Center,,TRUE
+2016,State prison,Shawnee Correctional Center,,TRUE
+2016,State prison,Sheridan Correctional Center,,TRUE
+2016,State prison,Southwestern Illinois Correctional Center,,TRUE
+2016,State prison,Stateville Correctional Center,,TRUE
+2016,State prison,Taylorville Correctional Center,,TRUE
+2016,State prison,Vandalia Correctional Center,,TRUE
+2016,State prison,Vienna Correctional Center,,TRUE
+2016,State prison,Western Illinois Correctional Center,,TRUE
+2016,Unknown,Illinois State Police Division Of Criminal Investigation Zone 7,,TRUE
+2016,Unknown,"Illinois State Police, Springfield Communications Center",,TRUE
+2017,Sheriff's office,Cook County Sheriff's Office,,TRUE
+2017,Sheriff's office,Will County Sheriff's Office,,TRUE
+2017,State prison,Big Muddy River Correctional Center,,TRUE
+2017,State prison,Centralia Correctional Center,,TRUE
+2017,State prison,Danville Correctional Center,,TRUE
+2017,State prison,Dixon Correctional Center,16,FALSE
+2017,State prison,East Moline Correctional Center,,TRUE
+2017,State prison,Graham Correctional Center,,TRUE
+2017,State prison,Hill Correctional Center,,TRUE
+2017,State prison,Illinois River Correctional Center,,TRUE
+2017,State prison,Lawrence Correctional Center,,TRUE
+2017,State prison,Lincoln Correctional Center,,TRUE
+2017,State prison,Logan Correctional Center,,TRUE
+2017,State prison,Menard Correctional Center,15,FALSE
+2017,State prison,Pinckneyville Correctional Center,,TRUE
+2017,State prison,Pontiac Correctional Center,,TRUE
+2017,State prison,Shawnee Correctional Center,,TRUE
+2017,State prison,Southwestern Illinois Correctional Center,,TRUE
+2017,State prison,Stateville Correctional Center,10,FALSE
+2017,State prison,Taylorville Correctional Center,,TRUE
+2017,State prison,Vandalia Correctional Center,,TRUE
+2017,State prison,Western Illinois Correctional Center,,TRUE
+2018,Police department,Chicago Police Department,,TRUE
+2018,Police department,Elgin Police Department,,TRUE
+2018,Police department,Gurnee Police Department,,TRUE
+2018,Police department,Nokomis Police Department,,TRUE
+2018,Police department,Palatine Police Department,,TRUE
+2018,Police department,Park Forest Police Department,,TRUE
+2018,Police department,Peoria Police Department,,TRUE
+2018,Sheriff's office,Cook County Sheriff's Office,,TRUE
+2018,Sheriff's office,McLean County Sheriff's Office,,TRUE
+2018,Sheriff's office,Sangamon County Sheriff's Office,,TRUE
+2018,Sheriff's office,Will County Sheriff's Office,,TRUE
+2018,State prison,Big Muddy River Correctional Center,10,FALSE
+2018,State prison,Centralia Correctional Center,,TRUE
+2018,State prison,Danville Correctional Center,,TRUE
+2018,State prison,Decatur Correctional Center,,TRUE
+2018,State prison,Dixon Correctional Center,,TRUE
+2018,State prison,East Moline Correctional Center,,TRUE
+2018,State prison,Graham Correctional Center,,TRUE
+2018,State prison,Hill Correctional Center,,TRUE
+2018,State prison,Illinois River Correctional Center,,TRUE
+2018,State prison,Kewanee Life Skills Re-Entry Center,,TRUE
+2018,State prison,Lawrence Correctional Center,,TRUE
+2018,State prison,Lincoln Correctional Center,,TRUE
+2018,State prison,Logan Correctional Center,,TRUE
+2018,State prison,Menard Correctional Center,,TRUE
+2018,State prison,Pinckneyville Correctional Center,,TRUE
+2018,State prison,Pontiac Correctional Center,,TRUE
+2018,State prison,Robinson Correctional Center,,TRUE
+2018,State prison,Shawnee Correctional Center,,TRUE
+2018,State prison,Sheridan Correctional Center,,TRUE
+2018,State prison,Southwestern Illinois Correctional Center,,TRUE
+2018,State prison,Stateville Correctional Center,,TRUE
+2018,State prison,Taylorville Correctional Center,,TRUE
+2018,State prison,Western Illinois Correctional Center,,TRUE
+2019,Police department,Aurora Police Department,,TRUE
+2019,Police department,Bloomingdale Police Department,,TRUE
+2019,Police department,Chicago Police Department,11,FALSE
+2019,Police department,Des Plaines Police Department,,TRUE
+2019,Police department,Monroe County Sheriff's Office,,TRUE
+2019,Police department,Peoria Police Department,,TRUE
+2019,Police department,Rock Island Police Department,,TRUE
+2019,Police department,Waukegan Police Department,,TRUE
+2019,Sheriff's office,Adams County Sheriff's Office,,TRUE
+2019,Sheriff's office,Coles County Sheriff's Office,,TRUE
+2019,Sheriff's office,Cook County Sheriff's Office,10,FALSE
+2019,Sheriff's office,Cumberland County Sheriff's Office,,TRUE
+2019,Sheriff's office,Henry County Sheriff's Office,,TRUE
+2019,Sheriff's office,Knox County Sheriff's Office,,TRUE
+2019,Sheriff's office,Macon County Sheriff's Office,,TRUE
+2019,Sheriff's office,Madison County Sheriff's Office,,TRUE
+2019,Sheriff's office,Stark County Sheriff's Office,,TRUE
+2019,Sheriff's office,Tazewell County Sheriff's Office,,TRUE
+2019,Sheriff's office,Vermilion County Sheriff's Office,,TRUE
+2019,Sheriff's office,Will County Sheriff's Office,,TRUE
+2019,Sheriff's office,Winnebago County Sheriff's Office,,TRUE
+2019,State prison,Big Muddy River Correctional Center,,TRUE
+2019,State prison,Centralia Correctional Center,,TRUE
+2019,State prison,Danville Correctional Center,,TRUE
+2019,State prison,Dixon Correctional Center,20,FALSE
+2019,State prison,East Moline Correctional Center,,TRUE
+2019,State prison,Elgin Treatment Center,,TRUE
+2019,State prison,Graham Correctional Center,,TRUE
+2019,State prison,Hill Correctional Center,,TRUE
+2019,State prison,Illinois River Correctional Center,,TRUE
+2019,State prison,Lawrence Correctional Center,,TRUE
+2019,State prison,Menard Correctional Center,10,FALSE
+2019,State prison,Pinckneyville Correctional Center,,TRUE
+2019,State prison,Pontiac Correctional Center,,TRUE
+2019,State prison,Shawnee Correctional Center,,TRUE
+2019,State prison,Sheridan Correctional Center,,TRUE
+2019,State prison,Stateville Correctional Center,,TRUE
+2019,State prison,Taylorville Correctional Center,,TRUE
+2019,State prison,Vandalia Correctional Center,,TRUE
+2019,State prison,Vienna Correctional Center,,TRUE
+2019,Unknown,"Illinois State Police, Springfield Communications Center",,TRUE
+2020,Police department,Alton Police Department,,TRUE
+2020,Police department,Chicago Heights Police Department,,TRUE
+2020,Police department,Chicago Police Department,,TRUE
+2020,Police department,Collinsville Police Department,,TRUE
+2020,Police department,East Moline Police Department,,TRUE
+2020,Police department,Forest Park Police Department,,TRUE
+2020,Police department,Henry County Sheriff's Office,,TRUE
+2020,Police department,Island Lake Police Department,,TRUE
+2020,Police department,Maywood Police Department,,TRUE
+2020,Police department,Pekin Police Department,,TRUE
+2020,Police department,Peoria Police Department,,TRUE
+2020,Police department,Rock Island Police Department,,TRUE
+2020,Police department,St. Elmo Police Department,,TRUE
+2020,Police department,Waukegan Police Department,,TRUE
+2020,Sheriff's office,Cook County Sheriff's Office,17,FALSE
+2020,Sheriff's office,DuPage County Sheriff's Office,,TRUE
+2020,Sheriff's office,Fulton County Sheriff's Office,,TRUE
+2020,Sheriff's office,Iroquois County Sheriff's Office,,TRUE
+2020,Sheriff's office,Jackson County Sheriff's Office,,TRUE
+2020,Sheriff's office,Kankakee County Sheriff's Office,,TRUE
+2020,Sheriff's office,Madison County Sheriff's Office,,TRUE
+2020,Sheriff's office,Montgomery County Sheriff's Office,,TRUE
+2020,Sheriff's office,Vermilion County Sheriff's Office,,TRUE
+2020,Sheriff's office,Whiteside County Sheriff's Office,,TRUE
+2020,State prison,Big Muddy River Correctional Center,11,FALSE
+2020,State prison,Centralia Correctional Center,,TRUE
+2020,State prison,Danville Correctional Center,,TRUE
+2020,State prison,Decatur Correctional Center,,TRUE
+2020,State prison,Dixon Correctional Center,22,FALSE
+2020,State prison,East Moline Correctional Center,,TRUE
+2020,State prison,Graham Correctional Center,,TRUE
+2020,State prison,Hill Correctional Center,,TRUE
+2020,State prison,Illinois River Correctional Center,,TRUE
+2020,State prison,Jacksonville Correctional Center,,TRUE
+2020,State prison,Kewanee Life Skills Re-Entry Center,,TRUE
+2020,State prison,Lawrence Correctional Center,11,FALSE
+2020,State prison,Lincoln Correctional Center,,TRUE
+2020,State prison,Logan Correctional Center,,TRUE
+2020,State prison,Menard Correctional Center,,TRUE
+2020,State prison,Pinckneyville Correctional Center,,TRUE
+2020,State prison,Pontiac Correctional Center,,TRUE
+2020,State prison,Robinson Correctional Center,,TRUE
+2020,State prison,Shawnee Correctional Center,,TRUE
+2020,State prison,Sheridan Correctional Center,,TRUE
+2020,State prison,Southwestern Illinois Correctional Center,,TRUE
+2020,State prison,Stateville Correctional Center,24,FALSE
+2020,State prison,Taylorville Correctional Center,,TRUE
+2020,State prison,Vandalia Correctional Center,,TRUE
+2020,State prison,Vienna Correctional Center,,TRUE
+2020,State prison,Western Illinois Correctional Center,,TRUE
+2020,Unknown,"Illinois State Police, Springfield Communications Center",,TRUE
+2021,Police department,Chicago Police Department,,TRUE
+2021,Police department,Forest Park Police Department,,TRUE
+2021,Police department,Illinois State Police Division Of Criminal Investigation Zone 4,,TRUE
+2021,Police department,Illinois State Police Division Of Criminal Investigation Zone 8,,TRUE
+2021,Police department,North Aurora Police Department,,TRUE
+2021,Police department,Rock Island Police Department,,TRUE
+2021,Police department,Yorkville Police Department,,TRUE
+2021,Sheriff's office,Cook County Sheriff's Office,,TRUE
+2021,Sheriff's office,Lake County Sheriff's Office,,TRUE
+2021,Sheriff's office,Peoria County Sheriff's Office,,TRUE
+2021,Sheriff's office,Sangamon County Sheriff's Office,,TRUE
+2021,Sheriff's office,Woodford County Sheriff's Office,,TRUE
+2021,State prison,Big Muddy River Correctional Center,13,FALSE
+2021,State prison,Centralia Correctional Center,,TRUE
+2021,State prison,Danville Correctional Center,,TRUE
+2021,State prison,Decatur Correctional Center,,TRUE
+2021,State prison,Dixon Correctional Center,13,FALSE
+2021,State prison,East Moline Correctional Center,,TRUE
+2021,State prison,Graham Correctional Center,,TRUE
+2021,State prison,Hill Correctional Center,,TRUE
+2021,State prison,Illinois River Correctional Center,,TRUE
+2021,State prison,Jacksonville Correctional Center,,TRUE
+2021,State prison,Joliet Treatment Center,,TRUE
+2021,State prison,Lawrence Correctional Center,10,FALSE
+2021,State prison,Logan Correctional Center,,TRUE
+2021,State prison,Menard Correctional Center,13,FALSE
+2021,State prison,Pinckneyville Correctional Center,14,FALSE
+2021,State prison,Pontiac Correctional Center,,TRUE
+2021,State prison,Robinson Correctional Center,,TRUE
+2021,State prison,Shawnee Correctional Center,,TRUE
+2021,State prison,Stateville Correctional Center,14,FALSE
+2021,State prison,Taylorville Correctional Center,,TRUE
+2021,State prison,Vienna Correctional Center,,TRUE
+2021,State prison,Western Illinois Correctional Center,,TRUE
+2022,Police department,Chicago Police Department,,TRUE
+2022,Police department,Collinsville Police Department,,TRUE
+2022,Police department,Decatur Police Department,,TRUE
+2022,Police department,Flossmoor Police Department,,TRUE
+2022,Police department,Illinois State Police Division Of Criminal Investigation Zone 4,,TRUE
+2022,Police department,"Illinois State Police, Internal Investigation (Collinsville)",,TRUE
+2022,Police department,"Illinois State Police, Internal Investigation (Des Plaines)",,TRUE
+2022,Police department,"Illinois State Police, Internal Investigation (Matteson)",,TRUE
+2022,Police department,Maryville Police Department,,TRUE
+2022,Police department,North Chicago Police Department,,TRUE
+2022,Police department,Peoria Police Department,,TRUE
+2022,Police department,Romeoville Police Department,,TRUE
+2022,Police department,Waukegan Police Department,,TRUE
+2022,Sheriff's office,Champaign County Sheriff's Office,,TRUE
+2022,Sheriff's office,Cook County Sheriff's Office,,TRUE
+2022,Sheriff's office,DuPage County Sheriff's Office,,TRUE
+2022,Sheriff's office,Hancock County Sheriff's Office,,TRUE
+2022,Sheriff's office,Iroquois County Sheriff's Office,,TRUE
+2022,Sheriff's office,Kane County Sheriff's Office,,TRUE
+2022,Sheriff's office,Kankakee County Sheriff's Office,,TRUE
+2022,Sheriff's office,LaSalle County Sheriff's Office,,TRUE
+2022,Sheriff's office,Lake County Sheriff's Office,,TRUE
+2022,Sheriff's office,Morgan County Sheriff's Office,,TRUE
+2022,Sheriff's office,Peoria County Sheriff's Office,,TRUE
+2022,Sheriff's office,Rock Island County Sheriff's Office,,TRUE
+2022,Sheriff's office,Shelby County Sheriff's Office,,TRUE
+2022,Sheriff's office,St. Clair County Sheriff's Office,,TRUE
+2022,Sheriff's office,Wayne County Sheriff's Office,,TRUE
+2022,Sheriff's office,Whiteside County Sheriff's Office,,TRUE
+2022,Sheriff's office,Will County Sheriff's Office,,TRUE
+2022,State prison,Big Muddy River Correctional Center,,TRUE
+2022,State prison,Centralia Correctional Center,,TRUE
+2022,State prison,Danville Correctional Center,,TRUE
+2022,State prison,Dixon Correctional Center,,TRUE
+2022,State prison,Graham Correctional Center,,TRUE
+2022,State prison,Hill Correctional Center,,TRUE
+2022,State prison,Illinois River Correctional Center,,TRUE
+2022,State prison,Jacksonville Correctional Center,,TRUE
+2022,State prison,Kewanee Life Skills Re-Entry Center,,TRUE
+2022,State prison,Lawrence Correctional Center,,TRUE
+2022,State prison,Logan Correctional Center,,TRUE
+2022,State prison,Menard Correctional Center,12,FALSE
+2022,State prison,Pinckneyville Correctional Center,,TRUE
+2022,State prison,Pittsfield Work Camp,,TRUE
+2022,State prison,Pontiac Correctional Center,,TRUE
+2022,State prison,Robinson Correctional Center,,TRUE
+2022,State prison,Shawnee Correctional Center,,TRUE
+2022,State prison,Sheridan Correctional Center,,TRUE
+2022,State prison,Stateville Correctional Center,15,FALSE
+2022,State prison,Taylorville Correctional Center,,TRUE
+2022,State prison,Western Illinois Correctional Center,,TRUE
+2022,Unknown,Unknown,,TRUE
+2023,Police department,Blue Island Police Department,,TRUE
+2023,Police department,Chicago Police Department,,TRUE
+2023,Police department,DeKalb Police Department,,TRUE
+2023,Police department,East Moline Police Department,,TRUE
+2023,Police department,Elgin Police Department,,TRUE
+2023,Police department,Illinois State Police Division Of Criminal Investigation Zone 1,,TRUE
+2023,Police department,Illinois State Police Division Of Criminal Investigation Zone 4,,TRUE
+2023,Police department,"Illinois State Police, Internal Investigation (Collinsville)",,TRUE
+2023,Police department,Kewanee Police Department,,TRUE
+2023,Police department,Lemont Police Department,,TRUE
+2023,Police department,Morris Police Department,,TRUE
+2023,Sheriff's office,Adams County Sheriff's Office,,TRUE
+2023,Sheriff's office,Cass County Sheriff's Office,,TRUE
+2023,Sheriff's office,Cook County Sheriff's Office,18,FALSE
+2023,Sheriff's office,DeKalb County Sheriff's Office,,TRUE
+2023,Sheriff's office,DuPage County Sheriff's Office,,TRUE
+2023,Sheriff's office,Jackson County Sheriff's Office,,TRUE
+2023,Sheriff's office,LaSalle County Sheriff's Office,,TRUE
+2023,Sheriff's office,Lake County Sheriff's Office,,TRUE
+2023,Sheriff's office,Massac County Sheriff's Office,,TRUE
+2023,Sheriff's office,McDonough County Sheriff's Office,,TRUE
+2023,Sheriff's office,McHenry County Sheriff's Office,,TRUE
+2023,Sheriff's office,McLean County Sheriff's Office,,TRUE
+2023,Sheriff's office,Peoria County Sheriff's Office,,TRUE
+2023,Sheriff's office,Pulaski County Sheriff's Office,,TRUE
+2023,Sheriff's office,Saline County Sheriff's Office,,TRUE
+2023,Sheriff's office,St. Clair County Sheriff's Office,,TRUE
+2023,Sheriff's office,Stark County Sheriff's Office,,TRUE
+2023,Sheriff's office,Tazewell County Sheriff's Office,,TRUE
+2023,State prison,Big Muddy River Correctional Center,,TRUE
+2023,State prison,Centralia Correctional Center,,TRUE
+2023,State prison,Danville Correctional Center,,TRUE
+2023,State prison,Decatur Correctional Center,,TRUE
+2023,State prison,Dixon Correctional Center,,TRUE
+2023,State prison,Graham Correctional Center,,TRUE
+2023,State prison,Hill Correctional Center,,TRUE
+2023,State prison,Illinois River Correctional Center,,TRUE
+2023,State prison,Joliet Treatment Center,,TRUE
+2023,State prison,Lincoln Correctional Center,,TRUE
+2023,State prison,Logan Correctional Center,,TRUE
+2023,State prison,Menard Correctional Center,,TRUE
+2023,State prison,Pinckneyville Correctional Center,,TRUE
+2023,State prison,Pontiac Correctional Center,,TRUE
+2023,State prison,Robinson Correctional Center,,TRUE
+2023,State prison,Shawnee Correctional Center,,TRUE
+2023,State prison,Southwestern Illinois Correctional Center,,TRUE
+2023,State prison,Stateville Correctional Center,,TRUE
+2023,State prison,Taylorville Correctional Center,,TRUE
+2023,State prison,Vandalia Correctional Center,,TRUE
+2023,State prison,Vienna Correctional Center,,TRUE
+2023,State prison,Western Illinois Correctional Center,,TRUE
+2024,Police department,Chicago Police Department,,TRUE
+2024,Police department,Decatur Police Department,,TRUE
+2024,Police department,East Moline Police Department,,TRUE
+2024,Police department,Freeport Police Department,,TRUE
+2024,Police department,Illinois State Police Division Of Criminal Investigation Zone 1,,TRUE
+2024,Police department,Peoria Police Department,,TRUE
+2024,Police department,Plano Police Department,,TRUE
+2024,Police department,Roscoe Police Department,,TRUE
+2024,Police department,St. Charles Police Department,,TRUE
+2024,Sheriff's office,Champaign County Sheriff's Office,,TRUE
+2024,Sheriff's office,Cook County Sheriff's Office,11,FALSE
+2024,Sheriff's office,Iroquois County Sheriff's Office,,TRUE
+2024,Sheriff's office,Kankakee County Sheriff's Office,,TRUE
+2024,Sheriff's office,Lake County Sheriff's Office,,TRUE
+2024,Sheriff's office,Macoupin County Sheriff's Office,,TRUE
+2024,Sheriff's office,Madison County Sheriff's Office,,TRUE
+2024,Sheriff's office,Sangamon County Sheriff's Office,,TRUE
+2024,Sheriff's office,St. Clair County Sheriff's Office,,TRUE
+2024,Sheriff's office,Will County Sheriff's Office,,TRUE
+2024,State prison,Big Muddy River Correctional Center,,TRUE
+2024,State prison,Centralia Correctional Center,,TRUE
+2024,State prison,Crossroads Adult Transition Center,,TRUE
+2024,State prison,Danville Correctional Center,,TRUE
+2024,State prison,Dixon Correctional Center,10,FALSE
+2024,State prison,East Moline Correctional Center,,TRUE
+2024,State prison,Graham Correctional Center,,TRUE
+2024,State prison,Hill Correctional Center,,TRUE
+2024,State prison,Illinois River Correctional Center,,TRUE
+2024,State prison,Jacksonville Correctional Center,,TRUE
+2024,State prison,Joliet Treatment Center,,TRUE
+2024,State prison,Kewanee Life Skills Re-Entry Center,,TRUE
+2024,State prison,Lawrence Correctional Center,,TRUE
+2024,State prison,Lincoln Correctional Center,,TRUE
+2024,State prison,Menard Correctional Center,,TRUE
+2024,State prison,North Lawndale Adult Transition Center,,TRUE
+2024,State prison,Peoria Adult Transition Center,,TRUE
+2024,State prison,Pinckneyville Correctional Center,10,FALSE
+2024,State prison,Pontiac Correctional Center,,TRUE
+2024,State prison,Robinson Correctional Center,,TRUE
+2024,State prison,Shawnee Correctional Center,,TRUE
+2024,State prison,Sheridan Correctional Center,,TRUE
+2024,State prison,Stateville Correctional Center,,TRUE
+2024,State prison,Taylorville Correctional Center,,TRUE
+2024,State prison,Vienna Correctional Center,,TRUE
+2024,State prison,Western Illinois Correctional Center,,TRUE
+2024,Unknown,Unknown,,TRUE
+2025,Police department,Alsip Police Department,,TRUE
+2025,Police department,Bloomington Police Department,,TRUE
+2025,Police department,Bolingbrook Police Department,,TRUE
+2025,Police department,Chicago Police Department,,TRUE
+2025,Police department,East Peoria Police Department,,TRUE
+2025,Police department,Fairmont City Police Department,,TRUE
+2025,Police department,Hickory Hills Police Department,,TRUE
+2025,Police department,Highland Park Police Department,,TRUE
+2025,Police department,North Aurora Police Department,,TRUE
+2025,Police department,Rock Island Police Department,,TRUE
+2025,Sheriff's office,Cook County Sheriff's Office,11,FALSE
+2025,Sheriff's office,Hancock County Sheriff's Office,,TRUE
+2025,Sheriff's office,Jackson County Sheriff's Office,,TRUE
+2025,Sheriff's office,Peoria County Sheriff's Office,,TRUE
+2025,Sheriff's office,Richland County Sheriff's Office,,TRUE
+2025,Sheriff's office,Sangamon County Sheriff's Office,,TRUE
+2025,Sheriff's office,Shelby County Sheriff's Office,,TRUE
+2025,Sheriff's office,St. Clair County Sheriff's Office,,TRUE
+2025,Sheriff's office,Tazewell County Sheriff's Office,,TRUE
+2025,Sheriff's office,Will County Sheriff's Office,,TRUE
+2025,Sheriff's office,Winnebago County Sheriff's Office,,TRUE
+2025,State prison,Big Muddy River Correctional Center,,TRUE
+2025,State prison,Centralia Correctional Center,,TRUE
+2025,State prison,Danville Correctional Center,,TRUE
+2025,State prison,Decatur Correctional Center,,TRUE
+2025,State prison,Dixon Correctional Center,,TRUE
+2025,State prison,East Moline Correctional Center,,TRUE
+2025,State prison,Graham Correctional Center,,TRUE
+2025,State prison,Hill Correctional Center,,TRUE
+2025,State prison,Illinois River Correctional Center,,TRUE
+2025,State prison,Jacksonville Correctional Center,,TRUE
+2025,State prison,Joliet Inpatient Treatment Center,,TRUE
+2025,State prison,Joliet Treatment Center,,TRUE
+2025,State prison,Kewanee Life Skills Re-Entry Center,,TRUE
+2025,State prison,Lawrence Correctional Center,,TRUE
+2025,State prison,Menard Correctional Center,15,FALSE
+2025,State prison,Pinckneyville Correctional Center,17,FALSE
+2025,State prison,Pontiac Correctional Center,,TRUE
+2025,State prison,Robinson Correctional Center,,TRUE
+2025,State prison,Shawnee Correctional Center,,TRUE
+2025,State prison,Sheridan Correctional Center,,TRUE
+2025,State prison,Stateville Correctional Center,,TRUE
+2025,State prison,Taylorville Correctional Center,,TRUE
+2025,State prison,Vienna Correctional Center,,TRUE
+2025,State prison,Western Illinois Correctional Center,11,FALSE
+2025,Unknown,"Illinois State Police, Springfield Communications Center",,TRUE
+2025,Unknown,Unknown,13,FALSE
+2026,Police department,Aurora Police Department,,TRUE
+2026,Police department,Chicago Heights Police Department,,TRUE
+2026,Police department,Chicago Police Department,,TRUE
+2026,Police department,Decatur Police Department,,TRUE
+2026,Police department,Palatine Police Department,,TRUE
+2026,Sheriff's office,Adams County Sheriff's Office,,TRUE
+2026,Sheriff's office,Cook County Sheriff's Office,10,FALSE
+2026,Sheriff's office,Cumberland County Sheriff's Office,,TRUE
+2026,Sheriff's office,DuPage County Sheriff's Office,,TRUE
+2026,Sheriff's office,McLean County Sheriff's Office,,TRUE
+2026,Sheriff's office,Richland County Sheriff's Office,,TRUE
+2026,Sheriff's office,Tazewell County Sheriff's Office,,TRUE
+2026,State prison,Big Muddy River Correctional Center,,TRUE
+2026,State prison,Centralia Correctional Center,,TRUE
+2026,State prison,Dixon Correctional Center,,TRUE
+2026,State prison,Graham Correctional Center,,TRUE
+2026,State prison,Hill Correctional Center,,TRUE
+2026,State prison,Illinois River Correctional Center,,TRUE
+2026,State prison,Jacksonville Correctional Center,,TRUE
+2026,State prison,Joliet Inpatient Treatment Center,,TRUE
+2026,State prison,Lincoln Correctional Center,,TRUE
+2026,State prison,Logan Correctional Center,,TRUE
+2026,State prison,Menard Correctional Center,,TRUE
+2026,State prison,Pinckneyville Correctional Center,,TRUE
+2026,State prison,Robinson Correctional Center,,TRUE
+2026,State prison,Shawnee Correctional Center,,TRUE
+2026,State prison,Sheridan Correctional Center,,TRUE
+2026,State prison,Taylorville Correctional Center,,TRUE
+2026,State prison,Vienna Correctional Center,,TRUE
+2026,State prison,Western Illinois Correctional Center,,TRUE
+2026,Unknown,"Illinois State Police, Springfield Communications Center",,TRUE
+2026,Unknown,Unknown,,TRUE

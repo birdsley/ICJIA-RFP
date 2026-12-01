@@ -1,0 +1,24 @@
+# Generated HTML runs of the notebooks (make data / make forecast recreate them) and local scratch
+dashboard/qa/*.html
+/*.html
+Claude outputs/
+
+# R and Quarto
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+renv/library/
+rsconnect/
+*_files/
+/.quarto/
+
+# Tableau packaged workbooks embed data
+*.twbx
+*.hyper
+
+# OS, editors, secrets
+.DS_Store
+.vscode/
+.env
+.Renviron

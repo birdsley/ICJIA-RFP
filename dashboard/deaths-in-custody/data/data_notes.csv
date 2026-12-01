@@ -1,0 +1,12 @@
+key,value
+source_file,dic_2026-07-28.xlsx
+source_md5,b9e6082aabb88312275f2c92abf4165d
+source_rows,1521
+pipeline_run,2026-11-30
+suppress_below,10
+data_through,2026-06-29
+partial_year,2026
+records_in_source,1518
+records_excluded_test,1
+records_without_death_date,12
+records_published,1505

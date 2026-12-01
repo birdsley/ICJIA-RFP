@@ -1,0 +1,241 @@
+year,month,offense,offenses
+2021,2021-01,Aggravated assault,551
+2021,2021-01,Murder and nonnegligent manslaughter,12
+2021,2021-01,Rape,135
+2021,2021-01,Robbery,95
+2021,2021-02,Aggravated assault,518
+2021,2021-02,Murder and nonnegligent manslaughter,10
+2021,2021-02,Rape,121
+2021,2021-02,Robbery,68
+2021,2021-03,Aggravated assault,601
+2021,2021-03,Murder and nonnegligent manslaughter,9
+2021,2021-03,Rape,172
+2021,2021-03,Robbery,77
+2021,2021-04,Aggravated assault,751
+2021,2021-04,Murder and nonnegligent manslaughter,12
+2021,2021-04,Rape,157
+2021,2021-04,Robbery,109
+2021,2021-05,Aggravated assault,791
+2021,2021-05,Murder and nonnegligent manslaughter,14
+2021,2021-05,Rape,171
+2021,2021-05,Robbery,121
+2021,2021-06,Aggravated assault,809
+2021,2021-06,Murder and nonnegligent manslaughter,13
+2021,2021-06,Rape,211
+2021,2021-06,Robbery,122
+2021,2021-07,Aggravated assault,1312
+2021,2021-07,Murder and nonnegligent manslaughter,95
+2021,2021-07,Rape,320
+2021,2021-07,Robbery,845
+2021,2021-08,Aggravated assault,1233
+2021,2021-08,Murder and nonnegligent manslaughter,86
+2021,2021-08,Rape,334
+2021,2021-08,Robbery,745
+2021,2021-09,Aggravated assault,1153
+2021,2021-09,Murder and nonnegligent manslaughter,93
+2021,2021-09,Rape,303
+2021,2021-09,Robbery,902
+2021,2021-10,Aggravated assault,1067
+2021,2021-10,Murder and nonnegligent manslaughter,72
+2021,2021-10,Rape,315
+2021,2021-10,Robbery,1016
+2021,2021-11,Aggravated assault,926
+2021,2021-11,Murder and nonnegligent manslaughter,64
+2021,2021-11,Rape,252
+2021,2021-11,Robbery,923
+2021,2021-12,Aggravated assault,896
+2021,2021-12,Murder and nonnegligent manslaughter,66
+2021,2021-12,Rape,249
+2021,2021-12,Robbery,1034
+2022,2022-01,Aggravated assault,1152
+2022,2022-01,Murder and nonnegligent manslaughter,71
+2022,2022-01,Rape,342
+2022,2022-01,Robbery,868
+2022,2022-02,Aggravated assault,991
+2022,2022-02,Murder and nonnegligent manslaughter,53
+2022,2022-02,Rape,371
+2022,2022-02,Robbery,851
+2022,2022-03,Aggravated assault,1209
+2022,2022-03,Murder and nonnegligent manslaughter,54
+2022,2022-03,Rape,417
+2022,2022-03,Robbery,758
+2022,2022-04,Aggravated assault,1253
+2022,2022-04,Murder and nonnegligent manslaughter,78
+2022,2022-04,Rape,372
+2022,2022-04,Robbery,777
+2022,2022-05,Aggravated assault,1509
+2022,2022-05,Murder and nonnegligent manslaughter,78
+2022,2022-05,Rape,386
+2022,2022-05,Robbery,869
+2022,2022-06,Aggravated assault,1388
+2022,2022-06,Murder and nonnegligent manslaughter,79
+2022,2022-06,Rape,393
+2022,2022-06,Robbery,943
+2022,2022-07,Aggravated assault,1581
+2022,2022-07,Murder and nonnegligent manslaughter,90
+2022,2022-07,Rape,405
+2022,2022-07,Robbery,993
+2022,2022-08,Aggravated assault,1524
+2022,2022-08,Murder and nonnegligent manslaughter,90
+2022,2022-08,Rape,422
+2022,2022-08,Robbery,969
+2022,2022-09,Aggravated assault,1391
+2022,2022-09,Murder and nonnegligent manslaughter,87
+2022,2022-09,Rape,391
+2022,2022-09,Robbery,1027
+2022,2022-10,Aggravated assault,1265
+2022,2022-10,Murder and nonnegligent manslaughter,74
+2022,2022-10,Rape,385
+2022,2022-10,Robbery,1125
+2022,2022-11,Aggravated assault,1127
+2022,2022-11,Murder and nonnegligent manslaughter,67
+2022,2022-11,Rape,354
+2022,2022-11,Robbery,1005
+2022,2022-12,Aggravated assault,1090
+2022,2022-12,Murder and nonnegligent manslaughter,60
+2022,2022-12,Rape,328
+2022,2022-12,Robbery,1074
+2023,2023-01,Aggravated assault,1348
+2023,2023-01,Murder and nonnegligent manslaughter,59
+2023,2023-01,Rape,418
+2023,2023-01,Robbery,1108
+2023,2023-02,Aggravated assault,1053
+2023,2023-02,Murder and nonnegligent manslaughter,52
+2023,2023-02,Rape,355
+2023,2023-02,Robbery,725
+2023,2023-03,Aggravated assault,1168
+2023,2023-03,Murder and nonnegligent manslaughter,54
+2023,2023-03,Rape,389
+2023,2023-03,Robbery,867
+2023,2023-04,Aggravated assault,1481
+2023,2023-04,Murder and nonnegligent manslaughter,65
+2023,2023-04,Rape,413
+2023,2023-04,Robbery,915
+2023,2023-05,Aggravated assault,1653
+2023,2023-05,Murder and nonnegligent manslaughter,94
+2023,2023-05,Rape,498
+2023,2023-05,Robbery,956
+2023,2023-06,Aggravated assault,1588
+2023,2023-06,Murder and nonnegligent manslaughter,88
+2023,2023-06,Rape,424
+2023,2023-06,Robbery,998
+2023,2023-07,Aggravated assault,1681
+2023,2023-07,Murder and nonnegligent manslaughter,79
+2023,2023-07,Rape,408
+2023,2023-07,Robbery,1245
+2023,2023-08,Aggravated assault,1564
+2023,2023-08,Murder and nonnegligent manslaughter,71
+2023,2023-08,Rape,435
+2023,2023-08,Robbery,1451
+2023,2023-09,Aggravated assault,1458
+2023,2023-09,Murder and nonnegligent manslaughter,62
+2023,2023-09,Rape,394
+2023,2023-09,Robbery,1380
+2023,2023-10,Aggravated assault,1471
+2023,2023-10,Murder and nonnegligent manslaughter,62
+2023,2023-10,Rape,438
+2023,2023-10,Robbery,1477
+2023,2023-11,Aggravated assault,1293
+2023,2023-11,Murder and nonnegligent manslaughter,65
+2023,2023-11,Rape,358
+2023,2023-11,Robbery,1235
+2023,2023-12,Aggravated assault,1271
+2023,2023-12,Murder and nonnegligent manslaughter,49
+2023,2023-12,Rape,301
+2023,2023-12,Robbery,1222
+2024,2024-01,Aggravated assault,1094
+2024,2024-01,Murder and nonnegligent manslaughter,50
+2024,2024-01,Rape,398
+2024,2024-01,Robbery,941
+2024,2024-02,Aggravated assault,1230
+2024,2024-02,Murder and nonnegligent manslaughter,48
+2024,2024-02,Rape,441
+2024,2024-02,Robbery,882
+2024,2024-03,Aggravated assault,1392
+2024,2024-03,Murder and nonnegligent manslaughter,58
+2024,2024-03,Rape,450
+2024,2024-03,Robbery,933
+2024,2024-04,Aggravated assault,1439
+2024,2024-04,Murder and nonnegligent manslaughter,40
+2024,2024-04,Rape,490
+2024,2024-04,Robbery,933
+2024,2024-05,Aggravated assault,1761
+2024,2024-05,Murder and nonnegligent manslaughter,72
+2024,2024-05,Rape,510
+2024,2024-05,Robbery,979
+2024,2024-06,Aggravated assault,1700
+2024,2024-06,Murder and nonnegligent manslaughter,72
+2024,2024-06,Rape,501
+2024,2024-06,Robbery,1039
+2024,2024-07,Aggravated assault,1708
+2024,2024-07,Murder and nonnegligent manslaughter,78
+2024,2024-07,Rape,514
+2024,2024-07,Robbery,1111
+2024,2024-08,Aggravated assault,1602
+2024,2024-08,Murder and nonnegligent manslaughter,69
+2024,2024-08,Rape,537
+2024,2024-08,Robbery,990
+2024,2024-09,Aggravated assault,1518
+2024,2024-09,Murder and nonnegligent manslaughter,59
+2024,2024-09,Rape,475
+2024,2024-09,Robbery,976
+2024,2024-10,Aggravated assault,1425
+2024,2024-10,Murder and nonnegligent manslaughter,63
+2024,2024-10,Rape,425
+2024,2024-10,Robbery,916
+2024,2024-11,Aggravated assault,1316
+2024,2024-11,Murder and nonnegligent manslaughter,56
+2024,2024-11,Rape,433
+2024,2024-11,Robbery,866
+2024,2024-12,Aggravated assault,1208
+2024,2024-12,Murder and nonnegligent manslaughter,53
+2024,2024-12,Rape,391
+2024,2024-12,Robbery,801
+2025,2025-01,Aggravated assault,1299
+2025,2025-01,Murder and nonnegligent manslaughter,52
+2025,2025-01,Rape,464
+2025,2025-01,Robbery,695
+2025,2025-02,Aggravated assault,1088
+2025,2025-02,Murder and nonnegligent manslaughter,35
+2025,2025-02,Rape,417
+2025,2025-02,Robbery,555
+2025,2025-03,Aggravated assault,1413
+2025,2025-03,Murder and nonnegligent manslaughter,50
+2025,2025-03,Rape,468
+2025,2025-03,Robbery,563
+2025,2025-04,Aggravated assault,1476
+2025,2025-04,Murder and nonnegligent manslaughter,41
+2025,2025-04,Rape,466
+2025,2025-04,Robbery,591
+2025,2025-05,Aggravated assault,1592
+2025,2025-05,Murder and nonnegligent manslaughter,41
+2025,2025-05,Rape,490
+2025,2025-05,Robbery,693
+2025,2025-06,Aggravated assault,1509
+2025,2025-06,Murder and nonnegligent manslaughter,49
+2025,2025-06,Rape,467
+2025,2025-06,Robbery,761
+2025,2025-07,Aggravated assault,1678
+2025,2025-07,Murder and nonnegligent manslaughter,57
+2025,2025-07,Rape,512
+2025,2025-07,Robbery,736
+2025,2025-08,Aggravated assault,1697
+2025,2025-08,Murder and nonnegligent manslaughter,48
+2025,2025-08,Rape,506
+2025,2025-08,Robbery,751
+2025,2025-09,Aggravated assault,1584
+2025,2025-09,Murder and nonnegligent manslaughter,50
+2025,2025-09,Rape,441
+2025,2025-09,Robbery,618
+2025,2025-10,Aggravated assault,1361
+2025,2025-10,Murder and nonnegligent manslaughter,52
+2025,2025-10,Rape,472
+2025,2025-10,Robbery,589
+2025,2025-11,Aggravated assault,1339
+2025,2025-11,Murder and nonnegligent manslaughter,38
+2025,2025-11,Rape,424
+2025,2025-11,Robbery,576
+2025,2025-12,Aggravated assault,1131
+2025,2025-12,Murder and nonnegligent manslaughter,34
+2025,2025-12,Rape,402
+2025,2025-12,Robbery,492

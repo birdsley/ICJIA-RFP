@@ -1,0 +1,6 @@
+offense,ets_mape,ets_bias_pct,coverage80,best_rule,best_rule_mape,ets_form,reliable
+Aggravated assault,5.8099806405464385,1.632700175757955,80,Seasonal naive (same month last year),7.413146530666599,"ETS(A,A,A)",TRUE
+All violent offenses,6.644429165082137,5.913359361284582,83.33333333333334,Naive (last month),12.205122714365924,"ETS(A,N,A)",TRUE
+Murder and nonnegligent manslaughter,26.328456414887885,0.9376195361422294,86.66666666666667,Naive (last month),28.23255156303357,"ETS(A,N,N)",FALSE
+Rape,7.909607031659993,-2.085089571145246,93.33333333333333,Naive (last month),8.332547092755696,"ETS(A,N,A)",FALSE
+Robbery,17.991849730430857,5.014970997778816,70,Naive (last month),17.798247544162653,"ETS(M,N,N)",FALSE

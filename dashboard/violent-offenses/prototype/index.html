@@ -1,0 +1,268 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<link rel="stylesheet" href="style.css">
+
+<div class="vo">
+  <nav class="vo-tabs" id="tabs" role="tablist" aria-label="Dashboard sections">
+    <button type="button" class="vo-tab" role="tab" id="tab-overview" data-view="overview" aria-selected="true">Offenses by county</button>
+    <button type="button" class="vo-tab" role="tab" id="tab-forecast" data-view="forecast" aria-selected="false">Three-month forecast</button>
+  </nav>
+
+  <section class="vo-view" id="overview-view">
+    <header id="overview">
+      <h1 class="vo-title">Reported violent offenses in Illinois</h1>
+      <p class="vo-lede">Agencies reported <b data-draw="total-lede" data-source="kpis" data-field="total" data-row="0">—</b> violent offenses in the selected years. Agencies that reported all 12 months served <b data-draw="cov-lede" data-source="kpis" data-field="coverage_pct" data-row="0">—</b> of the population covered by NIBRS agencies, so these are reported offenses, not all crime.</p>
+    </header>
+
+    <section class="vo-kpis" id="kpis" aria-label="Key figures">
+      <div class="vo-card" id="kpi-total">
+        <h3>Reported violent offenses, selected years</h3>
+        <div class="vo-big" data-draw="total" data-source="kpis" data-field="total" data-row="0">—</div>
+        <div class="vo-sub">All reporting agencies; changes with every filter</div>
+      </div>
+      <div class="vo-card" id="kpi-rate">
+        <h3>Rate per 100,000 residents, per year</h3>
+        <div class="vo-big" data-draw="rate" data-source="kpis" data-field="rate" data-row="0">—</div>
+        <div class="vo-sub">Agencies that reported all 12 months</div>
+      </div>
+      <div class="vo-card" id="kpi-change">
+        <h3>Last 12 months vs the 12 before</h3>
+        <div class="vo-big" data-draw="change" data-source="kpis" data-field="change_pct" data-row="0">—</div>
+        <div class="vo-sub"><span data-draw="last12" data-source="kpis" data-field="last12" data-row="0">—</span> vs <span data-draw="prev12" data-source="kpis" data-field="prev12" data-row="0">—</span>, counting only the <span data-draw="agencies24" data-source="kpis" data-field="agencies24" data-row="0">—</span> agencies that reported all 24 months; <span data-draw="window">—</span></div>
+      </div>
+      <div class="vo-card" id="kpi-coverage">
+        <h3>Population covered by full-year reporters</h3>
+        <div class="vo-big" data-draw="coverage" data-source="kpis" data-field="coverage_pct" data-row="0">—</div>
+        <div class="vo-sub">Share of the population that NIBRS agencies serve, selected years</div>
+      </div>
+    </section>
+
+    <section class="vo-main">
+      <div class="vo-panel vo-filters" id="filters">
+        <fieldset>
+          <legend>Years</legend>
+          <div class="vo-years" data-draw="years" data-source="agency_month" data-field="year"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Offense</legend>
+          <div class="vo-checks" data-draw="offenses"></div>
+        </fieldset>
+      </div>
+
+      <div class="vo-panel" id="map">
+        <h2>Rate by county</h2>
+        <div class="vo-mapbox" data-draw="map" data-source="county_table counties"></div>
+        <ul class="vo-maplegend" data-draw="map-legend" data-source="county_table"></ul>
+        <p class="vo-note">Reported offenses per 100,000 residents per year, from agencies that reported all 12 months. Hatched counties had no agency that did. Click a county to open it.</p>
+      </div>
+
+      <div class="vo-panel" id="trend">
+        <h2>Reported offenses by month</h2>
+        <ul class="vo-legend" data-draw="trend-legend"></ul>
+        <div class="vo-trendbox" data-draw="trend" data-source="monthly_total monthly_offense"></div>
+        <div class="vo-stripbox" data-draw="strip" data-source="monthly_agencies"></div>
+        <p class="vo-note">Bars: all selected offenses each month; lines: each offense. The strip below counts the agencies that reported each month. Part of any rise in 2021 and 2022 is agencies joining NIBRS.</p>
+      </div>
+    </section>
+
+    <section class="vo-bottom">
+      <div class="vo-panel" id="county-table">
+        <h2>Reported offenses by county</h2>
+        <div class="vo-tablebox">
+          <p class="vo-note" style="margin:0 0 8px">Select a county to see its agencies and trend.</p>
+          <table class="vo-table" data-source="county_table" data-row-key="county">
+            <thead><tr>
+              <th data-field="county">County</th>
+              <th data-field="offenses" class="num">Reported offenses</th>
+              <th data-field="rate" class="num">Rate per 100,000</th>
+              <th data-field="top_offense">Most common offense</th>
+              <th data-field="full_agencies" class="num">Agencies reporting all year, last selected year</th>
+              <th data-field="coverage_pct" class="num">Population covered</th>
+            </tr></thead>
+            <tbody data-draw="county-rows"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <section class="vo-view" id="county-view" hidden>
+    <header id="county-head" style="display:grid;gap:8px">
+      <button type="button" class="vo-back" id="vo-back">&larr; All counties</button>
+      <h1 class="vo-fac-title"><span data-draw="county-name" data-source="kpis" data-field="scope" data-row="0">—</span> County</h1>
+      <p class="vo-lede" style="margin:0">Violent offenses reported by the agencies in this county. Figures follow the filters on the left.</p>
+    </header>
+
+    <section class="vo-kpis vo-three" id="county-kpis" aria-label="County figures">
+      <div class="vo-card" id="county-kpi-total">
+        <h3>Reported violent offenses, selected years</h3>
+        <div class="vo-big" data-draw="total" data-source="kpis" data-field="total" data-row="0">—</div>
+        <div class="vo-sub"><span data-draw="coverage" data-source="kpis" data-field="coverage_pct" data-row="0">—</span> of the population covered by full-year reporters</div>
+      </div>
+      <div class="vo-card" id="county-kpi-rate">
+        <h3>Rate per 100,000 residents, per year</h3>
+        <div class="vo-big" data-draw="rate" data-source="kpis" data-field="rate" data-row="0">—</div>
+        <div class="vo-sub">Agencies that reported all 12 months</div>
+      </div>
+      <div class="vo-card" id="county-kpi-change">
+        <h3>Last 12 months vs the 12 before</h3>
+        <div class="vo-big" data-draw="change" data-source="kpis" data-field="change_pct" data-row="0">—</div>
+        <div class="vo-sub"><span data-draw="last12" data-source="kpis" data-field="last12" data-row="0">—</span> vs <span data-draw="prev12" data-source="kpis" data-field="prev12" data-row="0">—</span>, from the <span data-draw="agencies24" data-source="kpis" data-field="agencies24" data-row="0">—</span> agencies here that reported all 24 months</div>
+      </div>
+    </section>
+
+    <section class="vo-main vo-fac">
+      <div class="vo-panel vo-filters" id="county-filters">
+        <fieldset>
+          <legend>Years</legend>
+          <div class="vo-years" data-draw="years" data-source="agency_month" data-field="year"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Offense</legend>
+          <div class="vo-checks" data-draw="offenses"></div>
+        </fieldset>
+      </div>
+
+      <div class="vo-panel" id="county-trend">
+        <h2>Reported offenses by quarter</h2>
+        <div class="vo-trendbox" data-draw="qtrend" data-source="quarterly"></div>
+        <div class="vo-stripbox" data-draw="strip" data-source="monthly_agencies"></div>
+        <p class="vo-note">Each bar is all selected offenses in one quarter. The strip counts the county's agencies that reported each month.</p>
+      </div>
+
+      <div class="vo-panel" id="county-mix" data-source="offense_mix" style="display:grid;gap:14px;align-content:start">
+        <h2 style="margin:0">Offenses by type</h2>
+        <div class="vo-bars" data-draw="mix"></div>
+        <p class="vo-note" style="margin:0">Share of reported offenses in this county, selected years. Victim demographics are not available by county.</p>
+      </div>
+    </section>
+
+    <section class="vo-bottom">
+      <div class="vo-panel" id="agency-table">
+        <h2>Agencies in this county</h2>
+        <div class="vo-tablebox" style="max-height:560px">
+          <table class="vo-table" data-source="agencies" data-row-key="ori">
+            <thead><tr>
+              <th data-field="agency">Agency</th>
+              <th data-field="population" class="num">Population served</th>
+              <th data-field="months" class="num">Months reported</th>
+              <th data-field="offenses" class="num">Reported offenses</th>
+              <th data-field="Aggravated assault" class="num">Aggravated assault</th>
+              <th data-field="Robbery" class="num">Robbery</th>
+              <th data-field="Rape" class="num">Rape</th>
+              <th data-field="Murder and nonnegligent manslaughter" class="num">Murder</th>
+            </tr></thead>
+            <tbody data-draw="agency-rows"></tbody>
+          </table>
+        </div>
+        <p class="vo-note">Population is the latest selected year's, as the FBI lists it. "Months reported" is out of the months in the selected years. Offense columns ignore the offense filter.</p>
+      </div>
+    </section>
+  </section>
+
+  <section class="vo-view" id="forecast-view" hidden>
+    <header id="forecast-head">
+      <h1 class="vo-title">Three-month forecast</h1>
+      <p class="vo-lede">Reported violent offenses for the next three months, for the <b data-source="fc_notes" data-field="value" data-where="key=panel_agencies" data-draw="fc-agencies">—</b> agencies that reported every month from 2022 to 2025. They account for <b data-source="fc_notes" data-field="value" data-where="key=panel_share_pct" data-draw="fc-share">—</b>% of reported violent offenses in those years and serve <b data-source="fc_notes" data-field="value" data-where="key=panel_population" data-draw="fc-pop">—</b> people. It is not a forecast for all of Illinois.</p>
+    </header>
+
+    <div class="vo-alert vo-off" id="fc-alert" data-draw="fc-alert" data-source="fc_card"></div>
+
+    <section class="vo-fc-main">
+      <div class="vo-panel vo-filters" id="fc-filters">
+        <fieldset>
+          <legend>Offense</legend>
+          <div class="vo-radios" data-draw="fc-offenses" data-source="fc_summary"></div>
+        </fieldset>
+        <fieldset>
+          <legend>Past forecasts shown, made</legend>
+          <div class="vo-radios" data-draw="fc-horizon"></div>
+        </fieldset>
+      </div>
+
+      <div style="display:grid;gap:var(--cds-gap-md);min-width:0">
+        <section class="vo-kpis" id="fc-cards" aria-label="Model figures">
+          <div class="vo-card" id="fc-card-verdict">
+            <h3>Reliable enough to use?</h3>
+            <div data-draw="fc-verdict" data-source="fc_card" data-field="reliable" data-row="0">—</div>
+            <div class="vo-sub">Must beat the better simple rule by 10% and keep its 80% range honest</div>
+          </div>
+          <div class="vo-card" id="fc-card-error">
+            <h3>Average miss in the 2025 test</h3>
+            <div class="vo-big"><span data-draw="fc-mape" data-source="fc_card" data-field="ets_mape" data-row="0">—</span>%</div>
+            <div class="vo-sub">vs <span data-draw="fc-rule-mape" data-source="fc_card" data-field="best_rule_mape" data-row="0">—</span>% for the better simple rule: <span data-draw="fc-rule" data-source="fc_card" data-field="best_rule" data-row="0">—</span></div>
+          </div>
+          <div class="vo-card" id="fc-card-range">
+            <h3>80% range held the actual count</h3>
+            <div class="vo-big"><span data-draw="fc-cov" data-source="fc_card" data-field="coverage80" data-row="0">—</span>%</div>
+            <div class="vo-sub">of 2025 test forecasts (near 80% is honest)</div>
+          </div>
+          <div class="vo-card" id="fc-card-model">
+            <h3>Model</h3>
+            <div class="vo-big" data-draw="fc-form" data-source="fc_card" data-field="ets_form" data-row="0">—</div>
+            <div class="vo-sub" data-draw="fc-form-words">—</div>
+          </div>
+        </section>
+
+        <div class="vo-panel" id="fc-chart">
+          <h2 data-draw="fc-chart-title">—</h2>
+          <ul class="vo-legend" data-draw="fc-legend"></ul>
+          <div class="vo-fcbox" data-draw="fc-chart" data-source="fc_series fc_backtest fc_forecast"></div>
+          <p class="vo-note">Solid line: reported offenses. In 2025, the dashed line is what the model forecast before each month happened, with its 80% range. After the last month of data, it is the forecast, with 80% and 95% ranges. Hover for numbers.</p>
+        </div>
+
+        <section class="vo-pair">
+          <div class="vo-panel" id="fc-next">
+            <h2>Next three months</h2>
+            <table class="vo-table" data-source="fc_next" data-row-key="month">
+              <thead><tr>
+                <th data-field="month">Month</th>
+                <th data-field="forecast" class="num">Forecast</th>
+                <th data-field="lower80" class="num">80% range</th>
+                <th data-field="lower95" class="num">95% range</th>
+              </tr></thead>
+              <tbody data-draw="fc-next-rows"></tbody>
+            </table>
+          </div>
+          <div class="vo-panel" id="fc-models">
+            <h2>How the models compared in the 2025 test</h2>
+            <table class="vo-table" data-source="fc_models" data-row-key="model">
+              <thead><tr>
+                <th data-field="model">Model</th>
+                <th data-field="mape" class="num">Average miss</th>
+                <th data-field="bias_pct" class="num">Bias</th>
+                <th data-field="coverage80" class="num">80% range held</th>
+              </tr></thead>
+              <tbody data-draw="fc-model-rows"></tbody>
+            </table>
+            <p class="vo-note">Average miss: the gap between forecast and actual as a share of the actual, averaged over 1 to 3 months ahead. Bias: positive means forecasts ran high. The two naive rows are the simple rules a model has to beat.</p>
+          </div>
+        </section>
+
+        <div class="vo-panel vo-explain" id="fc-how">
+          <h2>How this forecast works</h2>
+          <h3>What it covers</h3>
+          <p>Only agencies that sent NIBRS data for every month from January 2022 to December 2025. Agencies joined NIBRS throughout this period, so counting every agency would make the joining look like a rise in offenses. Holding the same agencies fixed means the series measures reported offenses, not reporting.</p>
+          <h3>The model</h3>
+          <p>Exponential smoothing (ETS) builds each forecast from three parts it learns from the history: the current level, any trend, and the usual pattern across the year (for example, more aggravated assaults in summer). Recent months count more than older ones. The software tries the combinations and keeps the one that fits best; the Model card says which it kept for this offense.</p>
+          <h3>How it was tested</h3>
+          <p>For each month from January to October 2025, the model was fit only on the months before it and asked for the next one, two and three months. Those forecasts were then compared with what agencies actually reported. The same was done for seasonal ARIMA, a second standard model, and for two simple rules: "same as last month" and "same as this month last year". A forecast that cannot beat the simple rules adds nothing.</p>
+          <h3>The ranges</h3>
+          <p>The 80% range should hold the actual count in about 8 of 10 months, the 95% range in about 19 of 20. The test checks this for the 80% range. A range that holds far more often is too wide to be useful; one that holds far less often is overconfident.</p>
+          <h3>Limits</h3>
+          <ul>
+            <li>Four years of monthly data is a short history, so the model cannot learn rare events or sudden changes in policy or reporting.</li>
+            <li>Monthly murder counts are small, so their forecast is too uncertain to rely on.</li>
+            <li>The forecast is refit and retested each time a new year of NIBRS data arrives.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </section>
+
+  <details class="vo-foot" id="notes">
+    <summary>About these numbers</summary>
+    <p>Source: FBI Crime Data Explorer, National Incident-Based Reporting System (NIBRS) files for Illinois, 2021 to 2025, processed by this project's notebook. Violent offenses follow the FBI definition: murder and nonnegligent manslaughter, rape, robbery and aggravated assault. Murder, rape and aggravated assault count one offense per victim; robbery counts one per offense. An offense is counted in the month it happened. Counties come from each agency's ORI code; state agencies such as the Illinois State Police are in statewide totals but not on the map or in the county table. Rates use only agencies that reported all 12 months of a year, divided by the population those agencies serve. 2020 is left out: only one Illinois agency reported to NIBRS that year.</p>
+  </details>
+</div>
+<script src="app.js"></script>

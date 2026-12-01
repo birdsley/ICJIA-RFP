@@ -1,0 +1,336 @@
+year,sex,race,ethnicity,age_group,n,suppressed
+2016,Female,Black,Not Hispanic or Latino,25-34,,TRUE
+2016,Female,Black,Not Hispanic or Latino,35-44,,TRUE
+2016,Female,Black,Not Hispanic or Latino,45-54,,TRUE
+2016,Female,Black,Not Hispanic or Latino,55-64,,TRUE
+2016,Female,White,Not Hispanic or Latino,35-44,,TRUE
+2016,Female,White,Not Hispanic or Latino,45-54,,TRUE
+2016,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2016,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2016,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2016,Male,Black,Not Hispanic or Latino,45-54,14,FALSE
+2016,Male,Black,Not Hispanic or Latino,55-64,13,FALSE
+2016,Male,Black,Not Hispanic or Latino,65+,11,FALSE
+2016,Male,Black,Unknown,55-64,,TRUE
+2016,Male,Unknown,Hispanic or Latino,18-24,,TRUE
+2016,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2016,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2016,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2016,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2016,Male,Unknown,Unknown,18-24,,TRUE
+2016,Male,Unknown,Unknown,25-34,,TRUE
+2016,Male,White,Hispanic or Latino,25-34,,TRUE
+2016,Male,White,Hispanic or Latino,35-44,,TRUE
+2016,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2016,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2016,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2016,Male,White,Not Hispanic or Latino,55-64,14,FALSE
+2016,Male,White,Not Hispanic or Latino,65+,11,FALSE
+2016,Male,White,Unknown,25-34,,TRUE
+2016,Male,White,Unknown,45-54,,TRUE
+2017,Female,Black,Not Hispanic or Latino,55-64,,TRUE
+2017,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2017,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2017,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2017,Male,Black,Not Hispanic or Latino,45-54,12,FALSE
+2017,Male,Black,Not Hispanic or Latino,55-64,12,FALSE
+2017,Male,Black,Not Hispanic or Latino,65+,18,FALSE
+2017,Male,Unknown,Hispanic or Latino,25-34,,TRUE
+2017,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2017,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2017,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2017,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2017,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2017,Male,White,Not Hispanic or Latino,55-64,16,FALSE
+2017,Male,White,Not Hispanic or Latino,65+,20,FALSE
+2017,Male,White,Unknown,45-54,,TRUE
+2017,Unknown,Black,Not Hispanic or Latino,35-44,,TRUE
+2018,Female,Asian,Not Hispanic or Latino,45-54,,TRUE
+2018,Female,Black,Not Hispanic or Latino,25-34,,TRUE
+2018,Female,Black,Not Hispanic or Latino,45-54,,TRUE
+2018,Female,Black,Not Hispanic or Latino,65+,,TRUE
+2018,Female,White,Not Hispanic or Latino,25-34,,TRUE
+2018,Female,White,Not Hispanic or Latino,35-44,,TRUE
+2018,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2018,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2018,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2018,Male,Black,Not Hispanic or Latino,45-54,10,FALSE
+2018,Male,Black,Not Hispanic or Latino,55-64,15,FALSE
+2018,Male,Black,Not Hispanic or Latino,65+,11,FALSE
+2018,Male,Black,Not Hispanic or Latino,Under 18,,TRUE
+2018,Male,Unknown,Hispanic or Latino,18-24,,TRUE
+2018,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2018,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2018,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2018,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2018,Male,White,Hispanic or Latino,25-34,,TRUE
+2018,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2018,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2018,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2018,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2018,Male,White,Not Hispanic or Latino,55-64,,TRUE
+2018,Male,White,Not Hispanic or Latino,65+,13,FALSE
+2018,Unknown,Unknown,Unknown,35-44,,TRUE
+2018,Unknown,Unknown,Unknown,45-54,,TRUE
+2018,Unknown,Unknown,Unknown,65+,,TRUE
+2019,Female,White,Not Hispanic or Latino,25-34,,TRUE
+2019,Female,White,Not Hispanic or Latino,35-44,,TRUE
+2019,Female,White,Unknown,35-44,,TRUE
+2019,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2019,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2019,Male,Black,Not Hispanic or Latino,35-44,11,FALSE
+2019,Male,Black,Not Hispanic or Latino,45-54,,TRUE
+2019,Male,Black,Not Hispanic or Latino,55-64,10,FALSE
+2019,Male,Black,Not Hispanic or Latino,65+,12,FALSE
+2019,Male,Black,Not Hispanic or Latino,Under 18,,TRUE
+2019,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2019,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2019,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2019,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2019,Male,Unknown,Unknown,25-34,,TRUE
+2019,Male,Unknown,Unknown,55-64,,TRUE
+2019,Male,White,Hispanic or Latino,35-44,,TRUE
+2019,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2019,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2019,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2019,Male,White,Not Hispanic or Latino,55-64,14,FALSE
+2019,Male,White,Not Hispanic or Latino,65+,19,FALSE
+2019,Male,White,Unknown,25-34,,TRUE
+2019,Male,White,Unknown,35-44,,TRUE
+2019,Male,White,Unknown,45-54,,TRUE
+2019,Unknown,Unknown,Not Hispanic or Latino,18-24,,TRUE
+2019,Unknown,Unknown,Not Hispanic or Latino,25-34,,TRUE
+2019,Unknown,Unknown,Not Hispanic or Latino,45-54,,TRUE
+2019,Unknown,Unknown,Not Hispanic or Latino,55-64,,TRUE
+2019,Unknown,Unknown,Not Hispanic or Latino,65+,,TRUE
+2019,Unknown,Unknown,Unknown,25-34,,TRUE
+2019,Unknown,Unknown,Unknown,35-44,,TRUE
+2019,Unknown,Unknown,Unknown,45-54,,TRUE
+2019,Unknown,White,Hispanic or Latino,25-34,,TRUE
+2019,Unknown,White,Hispanic or Latino,35-44,,TRUE
+2019,Unknown,White,Hispanic or Latino,45-54,,TRUE
+2019,Unknown,White,Not Hispanic or Latino,18-24,,TRUE
+2019,Unknown,White,Not Hispanic or Latino,25-34,,TRUE
+2019,Unknown,White,Not Hispanic or Latino,35-44,,TRUE
+2019,Unknown,White,Not Hispanic or Latino,55-64,,TRUE
+2019,Unknown,White,Unknown,45-54,,TRUE
+2019,Unknown,White,Unknown,55-64,,TRUE
+2020,Female,Black,Not Hispanic or Latino,35-44,,TRUE
+2020,Female,Black,Not Hispanic or Latino,55-64,,TRUE
+2020,Female,Black,Not Hispanic or Latino,65+,,TRUE
+2020,Female,White,Hispanic or Latino,25-34,,TRUE
+2020,Female,White,Not Hispanic or Latino,25-34,,TRUE
+2020,Female,White,Not Hispanic or Latino,45-54,,TRUE
+2020,Female,White,Not Hispanic or Latino,55-64,,TRUE
+2020,Female,White,Unknown,25-34,,TRUE
+2020,Female,White,Unknown,35-44,,TRUE
+2020,Male,Asian,Not Hispanic or Latino,35-44,,TRUE
+2020,Male,Asian,Not Hispanic or Latino,55-64,,TRUE
+2020,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2020,Male,Black,Not Hispanic or Latino,25-34,16,FALSE
+2020,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2020,Male,Black,Not Hispanic or Latino,45-54,21,FALSE
+2020,Male,Black,Not Hispanic or Latino,55-64,33,FALSE
+2020,Male,Black,Not Hispanic or Latino,65+,24,FALSE
+2020,Male,Black,Not Hispanic or Latino,Unknown,,TRUE
+2020,Male,Black,Unknown,25-34,,TRUE
+2020,Male,Black,Unknown,35-44,,TRUE
+2020,Male,Black,Unknown,55-64,,TRUE
+2020,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2020,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2020,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2020,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2020,Male,White,Hispanic or Latino,18-24,,TRUE
+2020,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2020,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2020,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2020,Male,White,Not Hispanic or Latino,45-54,14,FALSE
+2020,Male,White,Not Hispanic or Latino,55-64,21,FALSE
+2020,Male,White,Not Hispanic or Latino,65+,33,FALSE
+2020,Male,White,Not Hispanic or Latino,Unknown,,TRUE
+2020,Male,White,Unknown,25-34,,TRUE
+2020,Male,White,Unknown,35-44,,TRUE
+2020,Male,White,Unknown,45-54,,TRUE
+2020,Male,White,Unknown,Under 18,,TRUE
+2020,Unknown,Unknown,Hispanic or Latino,18-24,,TRUE
+2020,Unknown,Unknown,Not Hispanic or Latino,18-24,,TRUE
+2020,Unknown,Unknown,Unknown,18-24,,TRUE
+2021,Female,Black,Hispanic or Latino,25-34,,TRUE
+2021,Female,Black,Not Hispanic or Latino,18-24,,TRUE
+2021,Female,Black,Not Hispanic or Latino,35-44,,TRUE
+2021,Female,Black,Not Hispanic or Latino,55-64,,TRUE
+2021,Female,Black,Not Hispanic or Latino,65+,,TRUE
+2021,Female,White,Not Hispanic or Latino,65+,,TRUE
+2021,Male,Asian,Not Hispanic or Latino,25-34,,TRUE
+2021,Male,Asian,Not Hispanic or Latino,65+,,TRUE
+2021,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2021,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2021,Male,Black,Not Hispanic or Latino,35-44,14,FALSE
+2021,Male,Black,Not Hispanic or Latino,45-54,,TRUE
+2021,Male,Black,Not Hispanic or Latino,55-64,21,FALSE
+2021,Male,Black,Not Hispanic or Latino,65+,23,FALSE
+2021,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2021,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2021,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2021,Male,White,Hispanic or Latino,35-44,,TRUE
+2021,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2021,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2021,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2021,Male,White,Not Hispanic or Latino,55-64,11,FALSE
+2021,Male,White,Not Hispanic or Latino,65+,28,FALSE
+2021,Male,White,Not Hispanic or Latino,Unknown,,TRUE
+2021,Male,White,Unknown,55-64,,TRUE
+2022,Female,Asian,Not Hispanic or Latino,55-64,,TRUE
+2022,Female,Black,Not Hispanic or Latino,18-24,,TRUE
+2022,Female,Black,Not Hispanic or Latino,25-34,,TRUE
+2022,Female,Black,Not Hispanic or Latino,55-64,,TRUE
+2022,Female,White,Not Hispanic or Latino,25-34,,TRUE
+2022,Female,White,Unknown,45-54,,TRUE
+2022,Female,White,Unknown,Unknown,,TRUE
+2022,Male,Asian,Not Hispanic or Latino,45-54,,TRUE
+2022,Male,Asian,Not Hispanic or Latino,55-64,,TRUE
+2022,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2022,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2022,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2022,Male,Black,Not Hispanic or Latino,45-54,,TRUE
+2022,Male,Black,Not Hispanic or Latino,55-64,17,FALSE
+2022,Male,Black,Not Hispanic or Latino,65+,11,FALSE
+2022,Male,Black,Not Hispanic or Latino,Under 18,,TRUE
+2022,Male,Black,Unknown,25-34,,TRUE
+2022,Male,Unknown,Hispanic or Latino,18-24,,TRUE
+2022,Male,Unknown,Hispanic or Latino,25-34,,TRUE
+2022,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2022,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2022,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2022,Male,Unknown,Unknown,25-34,,TRUE
+2022,Male,Unknown,Unknown,35-44,,TRUE
+2022,Male,White,Hispanic or Latino,25-34,,TRUE
+2022,Male,White,Hispanic or Latino,45-54,,TRUE
+2022,Male,White,Hispanic or Latino,65+,,TRUE
+2022,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2022,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2022,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2022,Male,White,Not Hispanic or Latino,45-54,11,FALSE
+2022,Male,White,Not Hispanic or Latino,55-64,,TRUE
+2022,Male,White,Not Hispanic or Latino,65+,17,FALSE
+2022,Male,White,Unknown,35-44,,TRUE
+2022,Male,White,Unknown,45-54,,TRUE
+2022,Unknown,Unknown,Unknown,18-24,,TRUE
+2023,Female,Black,Not Hispanic or Latino,35-44,,TRUE
+2023,Female,Unknown,Unknown,25-34,,TRUE
+2023,Female,Unknown,Unknown,35-44,,TRUE
+2023,Female,White,Hispanic or Latino,45-54,,TRUE
+2023,Female,White,Not Hispanic or Latino,18-24,,TRUE
+2023,Female,White,Not Hispanic or Latino,35-44,,TRUE
+2023,Female,White,Not Hispanic or Latino,55-64,,TRUE
+2023,Male,Black,Hispanic or Latino,25-34,,TRUE
+2023,Male,Black,Hispanic or Latino,35-44,,TRUE
+2023,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2023,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2023,Male,Black,Not Hispanic or Latino,35-44,10,FALSE
+2023,Male,Black,Not Hispanic or Latino,45-54,14,FALSE
+2023,Male,Black,Not Hispanic or Latino,55-64,,TRUE
+2023,Male,Black,Not Hispanic or Latino,65+,,TRUE
+2023,Male,Black,Not Hispanic or Latino,Under 18,,TRUE
+2023,Male,Black,Unknown,35-44,,TRUE
+2023,Male,Unknown,Hispanic or Latino,25-34,,TRUE
+2023,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2023,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2023,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2023,Male,Unknown,Unknown,25-34,,TRUE
+2023,Male,Unknown,Unknown,35-44,,TRUE
+2023,Male,Unknown,Unknown,65+,,TRUE
+2023,Male,White,Hispanic or Latino,25-34,,TRUE
+2023,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2023,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2023,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2023,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2023,Male,White,Not Hispanic or Latino,55-64,10,FALSE
+2023,Male,White,Not Hispanic or Latino,65+,25,FALSE
+2023,Male,White,Unknown,18-24,,TRUE
+2023,Male,White,Unknown,25-34,,TRUE
+2023,Male,White,Unknown,35-44,,TRUE
+2024,Female,Black,Not Hispanic or Latino,35-44,,TRUE
+2024,Female,Black,Not Hispanic or Latino,55-64,,TRUE
+2024,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2024,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2024,Male,Black,Not Hispanic or Latino,35-44,13,FALSE
+2024,Male,Black,Not Hispanic or Latino,45-54,14,FALSE
+2024,Male,Black,Not Hispanic or Latino,55-64,12,FALSE
+2024,Male,Black,Not Hispanic or Latino,65+,17,FALSE
+2024,Male,Black,Unknown,55-64,,TRUE
+2024,Male,Unknown,Hispanic or Latino,25-34,,TRUE
+2024,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2024,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2024,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2024,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2024,Male,Unknown,Unknown,45-54,,TRUE
+2024,Male,White,Hispanic or Latino,18-24,,TRUE
+2024,Male,White,Hispanic or Latino,25-34,,TRUE
+2024,Male,White,Hispanic or Latino,35-44,,TRUE
+2024,Male,White,Hispanic or Latino,45-54,,TRUE
+2024,Male,White,Hispanic or Latino,65+,,TRUE
+2024,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2024,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2024,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2024,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2024,Male,White,Not Hispanic or Latino,55-64,10,FALSE
+2024,Male,White,Not Hispanic or Latino,65+,16,FALSE
+2024,Male,White,Not Hispanic or Latino,Under 18,,TRUE
+2024,Male,White,Unknown,45-54,,TRUE
+2025,Female,Black,Unknown,25-34,,TRUE
+2025,Female,White,Hispanic or Latino,35-44,,TRUE
+2025,Female,White,Not Hispanic or Latino,35-44,,TRUE
+2025,Female,White,Not Hispanic or Latino,65+,,TRUE
+2025,Female,White,Unknown,25-34,,TRUE
+2025,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2025,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2025,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2025,Male,Black,Not Hispanic or Latino,45-54,15,FALSE
+2025,Male,Black,Not Hispanic or Latino,55-64,12,FALSE
+2025,Male,Black,Not Hispanic or Latino,65+,21,FALSE
+2025,Male,Black,Unknown,25-34,,TRUE
+2025,Male,Black,Unknown,35-44,,TRUE
+2025,Male,Black,Unknown,45-54,,TRUE
+2025,Male,Black,Unknown,55-64,,TRUE
+2025,Male,Unknown,Hispanic or Latino,18-24,,TRUE
+2025,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2025,Male,Unknown,Hispanic or Latino,45-54,,TRUE
+2025,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2025,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2025,Male,Unknown,Not Hispanic or Latino,35-44,,TRUE
+2025,Male,White,Hispanic or Latino,18-24,,TRUE
+2025,Male,White,Hispanic or Latino,25-34,,TRUE
+2025,Male,White,Hispanic or Latino,35-44,,TRUE
+2025,Male,White,Hispanic or Latino,45-54,,TRUE
+2025,Male,White,Not Hispanic or Latino,18-24,,TRUE
+2025,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2025,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2025,Male,White,Not Hispanic or Latino,45-54,13,FALSE
+2025,Male,White,Not Hispanic or Latino,55-64,19,FALSE
+2025,Male,White,Not Hispanic or Latino,65+,22,FALSE
+2025,Male,White,Not Hispanic or Latino,Under 18,,TRUE
+2026,Female,Black,Hispanic or Latino,25-34,,TRUE
+2026,Female,Black,Not Hispanic or Latino,45-54,,TRUE
+2026,Female,White,Not Hispanic or Latino,35-44,,TRUE
+2026,Female,White,Not Hispanic or Latino,65+,,TRUE
+2026,Male,Black,Not Hispanic or Latino,18-24,,TRUE
+2026,Male,Black,Not Hispanic or Latino,25-34,,TRUE
+2026,Male,Black,Not Hispanic or Latino,35-44,,TRUE
+2026,Male,Black,Not Hispanic or Latino,45-54,,TRUE
+2026,Male,Black,Not Hispanic or Latino,55-64,11,FALSE
+2026,Male,Black,Not Hispanic or Latino,65+,,TRUE
+2026,Male,Black,Unknown,25-34,,TRUE
+2026,Male,Black,Unknown,45-54,,TRUE
+2026,Male,Black,Unknown,55-64,,TRUE
+2026,Male,Unknown,Hispanic or Latino,35-44,,TRUE
+2026,Male,Unknown,Hispanic or Latino,55-64,,TRUE
+2026,Male,Unknown,Hispanic or Latino,65+,,TRUE
+2026,Male,Unknown,Not Hispanic or Latino,25-34,,TRUE
+2026,Male,White,Not Hispanic or Latino,25-34,,TRUE
+2026,Male,White,Not Hispanic or Latino,35-44,,TRUE
+2026,Male,White,Not Hispanic or Latino,45-54,,TRUE
+2026,Male,White,Not Hispanic or Latino,55-64,,TRUE
+2026,Male,White,Not Hispanic or Latino,65+,22,FALSE
+2026,Male,White,Not Hispanic or Latino,Unknown,,TRUE
+2026,Male,White,Unknown,18-24,,TRUE

@@ -1,0 +1,739 @@
+<meta name="dash-one-writer">
+<meta name="dash-form" content="dashboard">
+<style>
+.dic{display:grid;gap:var(--cds-gap-lg);font-family:var(--font-anthropic-sans)}
+.dic-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.1}
+.dic-lede{margin:6px 0 0;color:var(--color-fg-muted);max-width:75ch}
+.dic-lede b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.dic-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:var(--cds-gap-md)}
+.dic-card{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-lg);display:grid;gap:4px;align-content:start}
+.dic-card h3{margin:0;font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted)}
+.dic-big{font-family:var(--font-anthropic-serif);font-size:var(--cds-font-size-title);line-height:1.1;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.dic-sub{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.dic-up{color:var(--color-bad)}.dic-down{color:var(--color-ok)}
+.dic-main{display:grid;gap:var(--cds-gap-md);grid-template-columns:minmax(0,1fr)}
+@media (min-width:760px){.dic-main{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.dic-filters{grid-column:1/-1}}
+@media (min-width:1180px){.dic-main{grid-template-columns:230px minmax(0,1fr) minmax(0,1.25fr)}.dic-filters{grid-column:auto}}
+.dic-panel{background:var(--color-panel);border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:var(--cds-pad-md);min-width:0}
+.dic-panel h2{margin:0 0 8px;font-size:var(--cds-font-size-body);font-weight:var(--cds-font-weight-medium)}
+.dic-filters{display:grid;gap:var(--cds-gap-md);align-content:start}
+@media (min-width:760px) and (max-width:1179px){.dic-filters{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.dic-filters fieldset{border:0;margin:0;padding:0;min-width:0}
+.dic-filters legend{font-size:var(--cds-font-size-caption);font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);margin-bottom:6px;padding:0}
+.dic-years{display:grid;gap:2px}
+.dic-yearval{font-variant-numeric:tabular-nums;font-weight:var(--cds-font-weight-medium)}
+.dic-range{position:relative;height:36px}
+.dic-track{position:absolute;left:10px;right:10px;top:16px;height:4px;border-radius:2px;background:var(--color-border-line)}
+.dic-fill{position:absolute;top:0;bottom:0;border-radius:2px;background:var(--color-fg)}
+.dic-range input{position:absolute;left:0;top:0;width:100%;height:36px;margin:0;padding:0;border:0;outline:none;background:none;pointer-events:none;-webkit-appearance:none;appearance:none}
+.dic-range input::-webkit-slider-runnable-track{background:none;border:0}
+.dic-range input::-moz-range-track{background:none;border:0}
+.dic-range input::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;pointer-events:auto;width:20px;height:20px;border-radius:50%;background:var(--color-fg);border:3px solid var(--color-panel);box-shadow:0 0 0 1px var(--color-fg);cursor:grab}
+.dic-range input::-moz-range-thumb{pointer-events:auto;width:14px;height:14px;border-radius:50%;background:var(--color-fg);border:3px solid var(--color-panel);box-shadow:0 0 0 1px var(--color-fg);cursor:grab}
+.dic-range input:focus-visible::-webkit-slider-thumb{outline:2px solid var(--color-fg);outline-offset:2px}
+.dic-range input:focus-visible::-moz-range-thumb{outline:2px solid var(--color-fg);outline-offset:2px}
+.dic-ends{display:flex;justify-content:space-between;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);font-variant-numeric:tabular-nums}
+.dic-checks{display:grid;gap:2px}
+.dic-checks label{display:flex;gap:8px;align-items:flex-start;font-size:var(--cds-font-size-caption);padding:4px 2px;cursor:pointer;line-height:1.35}
+.dic-checks input{margin:1px 0 0;flex:none;width:16px;height:16px;accent-color:var(--color-fg)}
+.dic-checks .dic-all{border-bottom:1px solid var(--color-border-line);padding-bottom:6px;margin-bottom:2px;font-weight:var(--cds-font-weight-medium)}
+.dic-mapbox{position:relative;min-height:520px}
+.dic-mapbox svg{display:block;width:100%;height:520px}
+.dic-mapbox .dic-county{fill:var(--color-bg);stroke:var(--color-border-line);stroke-width:.7}
+.dic-mapbox text{font-size:12px;fill:var(--cds-text-secondary)}
+.dic-tip{position:absolute;pointer-events:none;background:var(--cds-surface-popover);border:1px solid var(--cds-border);box-shadow:var(--cds-shadow-popover);border-radius:var(--cds-radius);padding:8px 10px;font-size:var(--cds-font-size-caption);max-width:240px;z-index:2}
+.dic-tip strong{display:block;margin-bottom:2px}
+.dic-note{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:8px 0 0}
+.dic-trendbox{position:relative;min-height:440px}
+.dic-trendbox svg{display:block;width:100%;height:440px}
+.dic-trendbox text{font-size:12px;fill:var(--cds-text-secondary)}
+.dic-trendbox .dic-grid line{stroke:var(--cds-chart-grid)}
+.dic-trendbox .dic-grid path,.dic-trendbox .dic-axis path{display:none}
+.dic-trendbox .dic-axis line{stroke:var(--cds-chart-axis)}
+.dic-legend{display:flex;flex-wrap:wrap;gap:4px 14px;margin:0 0 8px;padding:0;list-style:none;font-size:var(--cds-font-size-caption)}
+.dic-legend li{display:flex;align-items:center;gap:6px}
+.dic-legend i{display:inline-block;width:14px;height:3px;border-radius:2px}
+.dic-legend .dic-bar{width:10px;height:10px;border-radius:2px}
+.dic-tip table{border-collapse:collapse;margin-top:4px}
+.dic-tip td{padding:1px 0}.dic-tip td+td{padding-left:12px;text-align:right;font-variant-numeric:tabular-nums}
+.dic-tablebox{max-height:440px;overflow:auto;border-top:1px solid var(--color-border-line)}
+.dic-table{width:100%;border-collapse:collapse;font-size:var(--cds-font-size-caption)}
+.dic-table th{position:sticky;top:0;background:var(--color-panel);text-align:left;font-weight:var(--cds-font-weight-medium);color:var(--color-fg-muted);padding:6px;border-bottom:1px solid var(--color-border-line)}
+.dic-table td{padding:6px;border-bottom:1px solid var(--color-border-line);vertical-align:top}
+.dic-table .num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.dic-table .date{white-space:nowrap;font-variant-numeric:tabular-nums}
+.dic-bottom{display:grid}
+.dic-view{display:grid;gap:var(--cds-gap-lg)}
+.dic-view[hidden]{display:none}
+.dic-back{justify-self:start;font:inherit;font-size:var(--cds-font-size-caption);background:none;border:1px solid var(--color-border-line);border-radius:var(--cds-radius);padding:8px 12px;min-height:36px;cursor:pointer;color:var(--color-fg)}
+.dic-back:hover{background:var(--color-panel)}
+.dic-fac-title{font-family:var(--font-anthropic-serif);font-weight:400;font-size:var(--cds-font-size-title);margin:0;line-height:1.1}
+.dic-kpis.dic-two{grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.dic-link{font:inherit;color:inherit;background:none;border:0;padding:0;text-align:left;cursor:pointer;text-decoration:underline;text-decoration-color:var(--color-border-line);text-underline-offset:3px}
+.dic-link:hover{text-decoration-color:currentColor}
+.dic-table tbody tr.dic-click{cursor:pointer}
+.dic-table tbody tr.dic-click:hover td{background:var(--color-bg)}
+.dic-demo{display:flex;flex-direction:column;justify-content:space-between;gap:var(--cds-gap-lg)}
+.dic-demo h3{margin:0 0 12px;padding-bottom:6px;border-bottom:1px solid var(--color-border-line);font-size:var(--cds-font-size-body);font-weight:700;color:var(--color-fg)}
+.dic-bars{display:grid;gap:14px;font-size:var(--cds-font-size-caption)}
+.dic-barrow{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px}
+.dic-barrow .lab{overflow-wrap:anywhere}
+.dic-barrow .val{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--color-fg-muted)}
+.dic-barrow .val b{color:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.dic-barrow .trk{grid-column:1/-1;height:14px;border-radius:3px;background:var(--color-bg);overflow:hidden}
+.dic-barrow .bar{height:100%;border-radius:3px}
+.dic-narr{min-width:320px;max-width:60ch}
+.dic-narr summary{cursor:pointer}
+.dic-narr p{margin:6px 0 0;white-space:pre-line}
+.dic-none{color:var(--color-fg-muted)}
+@media (min-width:1180px){.dic-main.dic-fac{grid-template-columns:230px minmax(0,1.5fr) minmax(0,1fr)}}
+.dic-foot{font-size:var(--cds-font-size-caption);color:var(--color-fg-muted)}
+.dic-foot summary{cursor:pointer}
+</style>
+
+<div class="dic">
+  <section class="dic-view" id="overview-view">
+  <header id="overview">
+    <h1 class="dic-title">Illinois deaths in custody</h1>
+    <p class="dic-lede"><b data-draw="total-lede" data-source="kpis" data-field="total" data-row="0" class="dash-skeleton">—</b> people died in custody in the selected years and categories. The last 12 months had <b data-draw="last12-lede" data-source="kpis" data-field="last12" data-row="0" class="dash-skeleton">—</b> deaths, <b data-draw="change-lede" data-source="kpis" data-field="change_pct" data-row="0" class="dash-skeleton">—</b> compared with the average 12 months before them.</p>
+  </header>
+
+  <section class="dic-kpis" id="kpis" aria-label="Key figures">
+    <div class="dic-card" id="kpi-total">
+      <h3>Total deaths, selected years</h3>
+      <div class="dic-big" data-draw="total" data-source="kpis" data-field="total" data-row="0">—</div>
+      <div class="dic-sub">Changes with every filter</div>
+    </div>
+    <div class="dic-card" id="kpi-change">
+      <h3>Last 12 months vs average 12 months</h3>
+      <div class="dic-big" data-draw="change" data-source="kpis" data-field="change_pct" data-row="0">—</div>
+      <div class="dic-sub"><span data-draw="last12" data-source="kpis" data-field="last12" data-row="0">—</span> deaths vs an average of <span data-draw="avg12" data-source="kpis" data-field="avg12" data-row="0">—</span>; <span data-draw="window">—</span></div>
+    </div>
+    <div class="dic-card" id="kpi-manner">
+      <h3>Most common manner of death, last 12 months</h3>
+      <div class="dic-big" data-draw="topmanner" data-source="kpis" data-field="top_manner" data-row="0">—</div>
+      <div class="dic-sub"><span data-draw="topmanner-n" data-source="kpis" data-field="top_manner_n" data-row="0">—</span> deaths</div>
+    </div>
+    <div class="dic-card" id="kpi-age">
+      <h3>Median age at death</h3>
+      <div class="dic-big" data-draw="age" data-source="kpis" data-field="median_age" data-row="0">—</div>
+      <div class="dic-sub">Selected years and categories</div>
+    </div>
+  </section>
+
+  <section class="dic-main">
+    <div class="dic-panel dic-filters" id="filters">
+      <fieldset>
+        <legend>Years</legend>
+        <div class="dic-years" data-draw="years" data-source="deaths" data-field="year"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Manner of death</legend>
+        <div class="dic-checks" data-draw="manners" data-source="deaths" data-field="manner"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Agency type</legend>
+        <div class="dic-checks" data-draw="types" data-source="deaths" data-field="agency_type"></div>
+      </fieldset>
+    </div>
+
+    <div class="dic-panel" id="map">
+      <h2>Where people died</h2>
+      <div class="dic-mapbox" data-draw="map" data-source="facilities counties"></div>
+      <p class="dic-note">Each circle is a facility or agency; size and shade show its deaths. Click one to open it. Locations are town-level, not exact addresses. <span data-draw="unmapped" data-source="kpis" data-field="unmapped" data-row="0">—</span> deaths with no known location count in the figures and the table but are not drawn.</p>
+    </div>
+
+    <div class="dic-panel" id="trend">
+      <h2>Deaths by month</h2>
+      <ul class="dic-legend" data-draw="trend-legend" data-source="deaths" data-field="manner"></ul>
+      <div class="dic-trendbox" data-draw="trend" data-source="monthly_total monthly_manner"></div>
+      <p class="dic-note">Bars show all deaths in each month for the selected filters; each line is one manner of death. Hover for a month's numbers.</p>
+    </div>
+  </section>
+
+  <section class="dic-bottom">
+    <div class="dic-panel" id="facility-table">
+      <h2>Deaths by facility</h2>
+      <div class="dic-tablebox">
+        <p class="dic-note" style="margin:0 0 8px">Select a facility to see each death there.</p>
+        <table class="dic-table" data-source="facilities" data-row-key="facility">
+          <thead><tr>
+            <th data-field="facility">Facility or agency</th>
+            <th data-field="deaths" class="num">Deaths</th>
+            <th data-field="top_manner">Most common manner</th>
+            <th data-field="agency_type">Agency type</th>
+            <th data-field="last_death">Most recent death</th>
+          </tr></thead>
+          <tbody data-draw="table"></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+  </section>
+
+  <section class="dic-view" id="facility-view" hidden>
+    <header id="facility-head" style="display:grid;gap:8px">
+      <button type="button" class="dic-back" id="dic-back">&larr; All facilities</button>
+      <h1 class="dic-fac-title" data-draw="fac-name" data-source="fac_kpis" data-field="facility" data-row="0">—</h1>
+      <p class="dic-lede" style="margin:0"><span data-draw="fac-type" data-source="fac_kpis" data-field="agency_type" data-row="0">—</span> in <span data-draw="fac-county" data-source="fac_kpis" data-field="county" data-row="0">—</span> County. Figures follow the filters on the left.</p>
+    </header>
+
+    <section class="dic-kpis dic-two" id="fac-kpis" aria-label="Facility figures">
+      <div class="dic-card" id="fac-kpi-total">
+        <h3>Total deaths at this facility, selected years</h3>
+        <div class="dic-big" data-draw="fac-total" data-source="fac_kpis" data-field="total" data-row="0">—</div>
+        <div class="dic-sub">Changes with every filter</div>
+      </div>
+      <div class="dic-card" id="fac-kpi-change">
+        <h3>Last 12 months vs average 12 months</h3>
+        <div class="dic-big" data-draw="fac-change" data-source="fac_kpis" data-field="change_pct" data-row="0">—</div>
+        <div class="dic-sub"><span data-draw="fac-last12" data-source="fac_kpis" data-field="last12" data-row="0">—</span> deaths vs an average of <span data-draw="fac-avg12" data-source="fac_kpis" data-field="avg12" data-row="0">—</span>; same 12-month window as the overview</div>
+      </div>
+    </section>
+
+    <section class="dic-main dic-fac">
+    <div class="dic-panel dic-filters" id="fac-filters">
+      <fieldset>
+        <legend>Years</legend>
+        <div class="dic-years" data-draw="years" data-source="deaths" data-field="year"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Manner of death</legend>
+        <div class="dic-checks" data-draw="manners" data-source="deaths" data-field="manner"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Agency type</legend>
+        <div class="dic-checks" data-draw="types" data-source="deaths" data-field="agency_type"></div>
+      </fieldset>
+    </div>
+
+      <div class="dic-panel" id="fac-trend">
+        <h2>Deaths by quarter at this facility</h2>
+        <ul class="dic-legend" data-draw="trend-legend" data-source="deaths" data-field="manner"></ul>
+        <div class="dic-trendbox" data-draw="trend" data-source="monthly_total monthly_manner"></div>
+        <p class="dic-note">Each bar is all deaths at this facility in one quarter, for the selected filters. Hover for a quarter's count.</p>
+      </div>
+
+      <div class="dic-panel dic-demo" id="fac-demographics" data-source="fac_demo">
+        <h2 style="margin:0">Who died here</h2>
+        <div>
+          <h3>Sex</h3>
+          <div class="dic-bars" data-draw="demo-sex"></div>
+        </div>
+        <div>
+          <h3>Race</h3>
+          <div class="dic-bars" data-draw="demo-race"></div>
+        </div>
+        <p class="dic-note" style="margin:0">Share of deaths at this facility in the selected years and categories. Counts, not rates.</p>
+      </div>
+    </section>
+
+    <section class="dic-bottom">
+      <div class="dic-panel" id="fac-deaths">
+        <h2>Each death at this facility</h2>
+        <div class="dic-tablebox" style="max-height:640px">
+          <table class="dic-table" data-source="fac_deaths" data-row-key="record_id">
+            <thead><tr>
+              <th data-field="death_date">Date of death</th>
+              <th data-field="manner">Manner of death</th>
+              <th data-field="location">Where the event happened</th>
+              <th data-field="age" class="num">Age</th>
+              <th data-field="sex">Sex</th>
+              <th data-field="race">Race</th>
+              <th data-field="ethnicity">Ethnicity</th>
+              <th data-field="narrative">Narrative from the report</th>
+              <th data-field="record_id" class="num">ICJIA record</th>
+            </tr></thead>
+            <tbody data-draw="fac-deaths"></tbody>
+          </table>
+        </div>
+        <p class="dic-note">Narratives are as ICJIA published them, with names and other details already redacted. Most reports before 2022 have none.</p>
+      </div>
+    </section>
+  </section>
+
+  <details class="dic-foot" id="notes">
+    <summary>About these numbers</summary>
+    <p>Source: ICJIA's public Reporting of Deaths in Custody Act file (downloaded 2026-07-28), standardized and checked by this project's notebook. Records with no date of death (12) and one test record are left out. Category labels follow the project's recode table; "Not reported" means the manner of death field was blank. The 12-month comparison always uses the latest 12 months in the data, whatever years are selected, and follows the manner and agency type filters. 2026 is a partial year. Counts, not rates: no custody population is available.</p>
+  </details>
+</div>
+
+<script>
+{
+  const fmt = d3.format(',');
+  const day = d3.utcParse('%Y-%m-%d');
+  const fmtDay = d3.utcFormat('%b %-d, %Y');
+
+  // Filters are page settings: the year range, plus what is unchecked (so new categories start checked).
+  dash.calc('kpis', {
+    title: 'Headline figures',
+    description: 'Total, last 12 months vs the average 12 months before, most common manner in the last 12 months, median age, and deaths with no map location.',
+    inputs: ['deaths'],
+    fn: (deaths) => {
+      const p = dash.params();
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      const inCats = deaths.filter((r) => !offM.includes(r.manner) && !offT.includes(r.agency_type));
+      const sel = inCats.filter((r) => +r.year >= +p.y0 && +r.year <= +p.y1);
+      const dates = deaths.map((r) => r.death_date).sort();
+      const first = new Date(dates[0] + 'T00:00:00Z'), end = new Date(dates[dates.length - 1] + 'T00:00:00Z');
+      const start = new Date(Date.UTC(end.getUTCFullYear() - 1, end.getUTCMonth(), end.getUTCDate() + 1));
+      const iso = (d) => d.toISOString().slice(0, 10);
+      const last = inCats.filter((r) => r.death_date >= iso(start));
+      const histMonths = (start - first) / (86400000 * 30.4375);
+      const avg = inCats.filter((r) => r.death_date < iso(start)).length / histMonths * 12;
+      const top = d3.rollups(last, (v) => v.length, (r) => r.manner).sort((a, b) => b[1] - a[1])[0] || ['None', 0];
+      return [{
+        total: sel.length,
+        last12: last.length,
+        avg12: Math.round(avg * 10) / 10,
+        change_pct: avg > 0 ? Math.round((last.length / avg - 1) * 1000) / 10 : null,
+        top_manner: top[0],
+        top_manner_n: top[1],
+        median_age: sel.length ? d3.median(sel.filter((r) => r.age !== null && r.age !== '').map((r) => +r.age)) : null,
+        window_start: iso(start),
+        window_end: iso(end),
+        unmapped: sel.filter((r) => r.lat === null || r.lat === '').length
+      }];
+    }
+  });
+
+  dash.calc('facilities', {
+    title: 'Deaths by facility',
+    description: 'Deaths in the selected years and categories for each facility or agency, with its most common manner of death and most recent date of death.',
+    inputs: ['deaths'],
+    fn: (deaths) => {
+      const p = dash.params();
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      const sel = deaths.filter((r) => +r.year >= +p.y0 && +r.year <= +p.y1 && !offM.includes(r.manner) && !offT.includes(r.agency_type));
+      return d3.rollups(sel, (v) => {
+        const top = d3.rollups(v, (w) => w.length, (r) => r.manner).sort((a, b) => b[1] - a[1] || d3.ascending(a[0], b[0]))[0];
+        const type = d3.rollups(v, (w) => w.length, (r) => r.agency_type).sort((a, b) => b[1] - a[1])[0][0];
+        return {deaths: v.length, top_manner: top[0], agency_type: type, last_death: d3.max(v, (r) => r.death_date),
+                lat: v[0].lat === null || v[0].lat === '' ? null : +v[0].lat, lon: v[0].lon === null || v[0].lon === '' ? null : +v[0].lon};
+      }, (r) => r.facility)
+        .map(([facility, s]) => ({facility, ...s}))
+        .sort((a, b) => b.deaths - a.deaths || d3.ascending(a.facility, b.facility));
+    }
+  });
+
+  // Facility view: which facility is open lives in the "facility" filter ('' = overview).
+  const openFacility = (name) => {
+    dash.setParams({facility: name || ''});
+    const top = document.querySelector('.dic'); if (top) top.scrollIntoView({block: 'start'});
+  };
+  for (const b of document.querySelectorAll('#dic-back')) b.addEventListener('click', () => openFacility(''));
+  dash.onData(() => {
+    const f = dash.params().facility || '';
+    for (const el of document.querySelectorAll('#overview-view')) el.hidden = !!f;
+    for (const el of document.querySelectorAll('#facility-view')) el.hidden = !f;
+  });
+
+  dash.calc('fac_kpis', {
+    title: 'Facility figures',
+    description: 'For the open facility: deaths in the selected years and categories, and the last 12 months vs the average 12 months before (same window as the overview).',
+    inputs: ['deaths'],
+    fn: (deaths) => {
+      const p = dash.params();
+      if (!p.facility) return [];
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      const all = deaths.filter((r) => r.facility === p.facility);
+      const inCats = all.filter((r) => !offM.includes(r.manner) && !offT.includes(r.agency_type));
+      const dates = deaths.map((r) => r.death_date).sort();
+      const first = new Date(dates[0] + 'T00:00:00Z'), end = new Date(dates[dates.length - 1] + 'T00:00:00Z');
+      const start = new Date(Date.UTC(end.getUTCFullYear() - 1, end.getUTCMonth(), end.getUTCDate() + 1)).toISOString().slice(0, 10);
+      const histMonths = (new Date(start + 'T00:00:00Z') - first) / (86400000 * 30.4375);
+      const last = inCats.filter((r) => r.death_date >= start).length;
+      const avg = inCats.filter((r) => r.death_date < start).length / histMonths * 12;
+      const mode = (k) => (d3.rollups(all, (v) => v.length, (r) => r[k]).sort((a, b) => b[1] - a[1])[0] || ['Unknown'])[0];
+      return [{
+        facility: p.facility,
+        agency_type: mode('agency_type'),
+        county: mode('county') || 'unknown',
+        total: inCats.filter((r) => +r.year >= +p.y0 && +r.year <= +p.y1).length,
+        last12: last,
+        avg12: Math.round(avg * 10) / 10,
+        change_pct: avg > 0 ? Math.round((last / avg - 1) * 1000) / 10 : null
+      }];
+    }
+  });
+
+  dash.calc('fac_demo', {
+    title: 'Facility demographics',
+    description: 'Deaths at the open facility by sex and by race, with each group\'s share, for the selected years and categories.',
+    inputs: ['deaths'],
+    fn: (deaths) => {
+      const p = dash.params();
+      if (!p.facility) return [];
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      const sel = deaths.filter((r) => r.facility === p.facility && +r.year >= +p.y0 && +r.year <= +p.y1 && !offM.includes(r.manner) && !offT.includes(r.agency_type));
+      const rows = (dimension, key, always) => {
+        const n = d3.rollup(sel, (v) => v.length, (r) => r[key] || 'Unknown');
+        for (const a of always) if (!n.has(a)) n.set(a, 0);
+        return [...n].sort((a, b) => (a[0] === 'Unknown') - (b[0] === 'Unknown') || b[1] - a[1])
+          .map(([category, k]) => ({dimension, category, deaths: k, share: sel.length ? Math.round(k / sel.length * 1000) / 10 : 0}));
+      };
+      return [...rows('Sex', 'sex', ['Male', 'Female', 'Unknown']), ...rows('Race', 'race', ['Unknown'])];
+    }
+  });
+
+  dash.calc('fac_deaths', {
+    title: 'Each death at the facility',
+    description: 'One row per death at the open facility in the selected years and categories, newest first.',
+    inputs: ['deaths'],
+    fn: (deaths) => {
+      const p = dash.params();
+      if (!p.facility) return [];
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      return deaths.filter((r) => r.facility === p.facility && +r.year >= +p.y0 && +r.year <= +p.y1 && !offM.includes(r.manner) && !offT.includes(r.agency_type))
+        .map((r) => ({record_id: r.record_id, death_date: r.death_date, manner: r.manner, location: r.location,
+                      age: r.age === null || r.age === '' ? null : +r.age, sex: r.sex, race: r.race, ethnicity: r.ethnicity, narrative: r.narrative}))
+        .sort((a, b) => d3.descending(a.death_date, b.death_date));
+    }
+  });
+
+  const kpi = () => { const k = dash.data('kpis'); return k.status === 'ok' && k.data && k.data[0] ? k.data[0] : null; };
+  const text = (name, f) => dash.draw(name, (el) => {
+    const k = kpi();
+    el.textContent = k ? f(k) : '—';
+    el.classList.toggle('dash-skeleton', !k && dash.data('kpis').status === 'loading');
+  });
+  const signed = (v) => v === null ? 'n/a' : (v > 0 ? '+' : '') + v.toFixed(1) + '%';
+
+  text('total', (k) => fmt(k.total));
+  text('total-lede', (k) => fmt(k.total));
+  text('last12', (k) => fmt(k.last12));
+  text('last12-lede', (k) => fmt(k.last12));
+  text('avg12', (k) => k.avg12.toFixed(1));
+  text('topmanner', (k) => k.top_manner);
+  text('topmanner-n', (k) => fmt(k.top_manner_n));
+  text('age', (k) => k.median_age === null ? 'n/a' : String(k.median_age));
+  text('unmapped', (k) => fmt(k.unmapped));
+  text('window', (k) => fmtDay(day(k.window_start)) + ' to ' + fmtDay(day(k.window_end)));
+  for (const name of ['change', 'change-lede']) {
+    dash.draw(name, (el) => {
+      const k = kpi();
+      el.textContent = k ? signed(k.change_pct) : '—';
+      el.classList.toggle('dic-up', !!k && k.change_pct > 0);
+      el.classList.toggle('dic-down', !!k && k.change_pct < 0);
+      el.classList.toggle('dash-skeleton', !k && dash.data('kpis').status === 'loading');
+    });
+  }
+
+  // Year range: one track with a handle at each end; bounds come from the data.
+  dash.draw('years', {
+    mount: (el) => {
+      const val = document.createElement('div'); val.className = 'dic-yearval'; val.setAttribute('aria-live', 'polite');
+      const box = document.createElement('div'); box.className = 'dic-range';
+      const track = document.createElement('div'); track.className = 'dic-track';
+      const fill = document.createElement('div'); fill.className = 'dic-fill'; track.append(fill);
+      const ends = document.createElement('div'); ends.className = 'dic-ends';
+      const lo = document.createElement('span'), hi = document.createElement('span'); ends.append(lo, hi);
+      const make = (key, label) => {
+        const input = document.createElement('input'); input.type = 'range'; input.step = 1; input.id = 'dic-' + key + (el.closest('#facility-view') ? '-fac' : '');
+        input.setAttribute('aria-label', label);
+        input.addEventListener('input', () => {
+          const p = dash.params(); let v = +input.value;
+          if (key === 'y0' && v > +p.y1) v = +p.y1;
+          if (key === 'y1' && v < +p.y0) v = +p.y0;
+          input.value = v;
+          dash.setParams({[key]: v});
+        });
+        return input;
+      };
+      const from = make('y0', 'Start year'), to = make('y1', 'End year');
+      box.append(track, from, to); el.append(val, box, ends);
+      return {val, fill, lo, hi, from, to};
+    },
+    update: (el, m) => {
+      const d = dash.data('deaths');
+      const years = d.status === 'ok' ? d.data.map((r) => +r.year) : [];
+      const lo = years.length ? d3.min(years) : 2016, hi = years.length ? d3.max(years) : 2026;
+      const p = dash.params(), y0 = +p.y0, y1 = +p.y1;
+      for (const [x, v] of [[m.from, y0], [m.to, y1]]) {
+        x.min = lo; x.max = hi;
+        if (document.activeElement !== x) x.value = v;
+      }
+      // When both handles sit at the top end, the start handle must be the one you can grab.
+      m.from.style.zIndex = y0 >= hi ? 3 : 1; m.to.style.zIndex = 2;
+      const pct = (v) => hi > lo ? (v - lo) / (hi - lo) * 100 : 0;
+      m.fill.style.left = pct(y0) + '%'; m.fill.style.width = (pct(y1) - pct(y0)) + '%';
+      m.val.textContent = y0 === y1 ? String(y0) : y0 + ' to ' + y1;
+      m.lo.textContent = lo; m.hi.textContent = hi;
+    }
+  });
+
+  // Multi-select lists with a Select all box. Unknown categories stay in the list.
+  const checklist = (name, field, key) => dash.draw(name, (el) => {
+    const d = dash.data('deaths');
+    if (d.status !== 'ok') { el.textContent = d.status === 'loading' ? '' : 'Could not load the categories.'; return; }
+    const counts = d3.rollups(d.data, (v) => v.length, (r) => r[field]).sort((a, b) => b[1] - a[1]);
+    const cats = counts.map((c) => c[0]);
+    const off = dash.params()[key] || [];
+    const row = (labelText, checked, onChange, cls) => {
+      const lab = document.createElement('label'); if (cls) lab.className = cls;
+      const box = document.createElement('input'); box.type = 'checkbox'; box.checked = checked;
+      box.addEventListener('change', () => onChange(box.checked));
+      const span = document.createElement('span'); span.textContent = labelText;
+      lab.append(box, span); return [lab, box];
+    };
+    const [allLab, allBox] = row('Select all', off.length === 0, (on) => dash.setParams({[key]: on ? [] : cats}), 'dic-all');
+    allBox.indeterminate = off.length > 0 && off.length < cats.length;
+    const items = cats.map((c) => row(c, !off.includes(c), (on) => {
+      const cur = new Set(dash.params()[key] || []);
+      on ? cur.delete(c) : cur.add(c);
+      dash.setParams({[key]: [...cur]});
+    })[0]);
+    el.replaceChildren(allLab, ...items);
+  });
+  checklist('manners', 'manner', 'manners_off');
+  checklist('types', 'agency_type', 'types_off');
+
+  // Map: county outlines, one circle per located facility; size and shade both encode deaths.
+  dash.draw('map', (el) => {
+    const f = dash.data('facilities'), g = dash.data('counties');
+    if (f.status !== 'ok' || g.status !== 'ok' || !g.data || !g.data.features) {
+      el.replaceChildren(); el.textContent = f.status === 'error' || g.status === 'error' ? 'The map could not load.' : '—'; return;
+    }
+    const W = el.clientWidth || 400, H = 520;
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+      .attr('aria-label', 'Map of Illinois with a circle for each facility, sized and shaded by deaths in custody');
+    const proj = d3.geoMercator().fitExtent([[6, 6], [W - 6, H - 6]], g.data);
+    const path = d3.geoPath(proj);
+    svg.append('g').selectAll('path').data(g.data.features).join('path').attr('class', 'dic-county').attr('d', path);
+    const pts = f.data.filter((r) => r.lat !== null && r.lon !== null && r.deaths > 0);
+    const max = d3.max(pts, (r) => r.deaths) || 1;
+    const r = d3.scaleSqrt().domain([0, max]).range([0, Math.max(10, Math.min(26, W / 16))]);
+    const shade = (n) => `color-mix(in oklab, ${dash.colors[0]} ${Math.round(35 + 65 * n / max)}%, var(--color-bg))`;
+    const tip = document.createElement('div'); tip.className = 'dic-tip'; tip.hidden = true;
+    svg.append('g').selectAll('circle').data(pts.slice().sort((a, b) => b.deaths - a.deaths)).join('circle')
+      .attr('cx', (d) => proj([d.lon, d.lat])[0]).attr('cy', (d) => proj([d.lon, d.lat])[1])
+      .attr('r', (d) => Math.max(3, r(d.deaths)))
+      .style('fill', (d) => shade(d.deaths)).style('stroke', 'var(--color-fg)').style('stroke-opacity', .35).style('stroke-width', 1)
+      .on('pointerenter pointermove', (ev, d) => {
+        tip.replaceChildren();
+        const s = document.createElement('strong'); s.textContent = d.facility;
+        const a = document.createElement('div'); a.textContent = fmt(d.deaths) + (d.deaths === 1 ? ' death' : ' deaths') + ' · ' + d.agency_type;
+        const b = document.createElement('div'); b.textContent = 'Most common: ' + d.top_manner;
+        const c = document.createElement('div'); c.className = 'dic-none'; c.textContent = 'Click for this facility';
+        tip.append(s, a, b, c); tip.hidden = false;
+        const [x, y] = d3.pointer(ev, el);
+        tip.style.left = Math.min(x + 12, W - 250) + 'px'; tip.style.top = Math.max(0, y - 10) + 'px';
+      })
+      .on('pointerleave', () => { tip.hidden = true; })
+      .on('click', (ev, d) => openFacility(d.facility))
+      .style('cursor', 'pointer');
+    // Size legend in the empty lower-left corner (west of the southern tip).
+    const big = Math.max(3, r(max)), leg = svg.append('g');
+    let y = H - 10;
+    for (const n of [max, Math.max(1, Math.round(max / 4))]) {
+      const rr = Math.max(3, r(n)), cy = y - rr;
+      leg.append('circle').attr('cx', 8 + big).attr('cy', cy).attr('r', rr)
+        .style('fill', shade(n)).style('stroke', 'var(--color-fg)').style('stroke-opacity', .35);
+      leg.append('text').attr('x', 16 + 2 * big).attr('y', cy).attr('dominant-baseline', 'middle')
+        .text(fmt(n) + (n === 1 ? ' death' : ' deaths'));
+      y = cy - rr - 10;
+    }
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  // Monthly totals and monthly counts by manner, for the selected filters. Months with no deaths are 0.
+  dash.calc('monthly_total', {
+    title: 'Deaths by month',
+    description: 'Deaths in each month of the selected years, for the selected manners and agency types (and the open facility, if one is open).',
+    inputs: ['deaths'],
+    fn: (deaths) => {
+      const p = dash.params();
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      const last = deaths.map((r) => r.death_date).sort().pop().slice(0, 7);
+      const sel = deaths.filter((r) => +r.year >= +p.y0 && +r.year <= +p.y1 && !offM.includes(r.manner) && !offT.includes(r.agency_type)
+        && (!p.facility || r.facility === p.facility));
+      const n = d3.rollup(sel, (v) => v.length, (r) => r.death_date.slice(0, 7));
+      const months = d3.utcMonths(new Date(Date.UTC(+p.y0, 0, 1)), new Date(Date.UTC(+p.y1 + 1, 0, 1)))
+        .map((d) => d.toISOString().slice(0, 7)).filter((m) => m <= last);
+      return months.map((month) => ({month, deaths: n.get(month) || 0}));
+    }
+  });
+  dash.calc('monthly_manner', {
+    title: 'Deaths by month and manner',
+    description: 'Deaths in each month of the selected years for each selected manner of death, within the selected agency types (and the open facility, if one is open).',
+    inputs: ['deaths', 'monthly_total'],
+    fn: (deaths, monthlyTotal) => {
+      const p = dash.params();
+      const offM = p.manners_off || [], offT = p.types_off || [];
+      const sel = deaths.filter((r) => +r.year >= +p.y0 && +r.year <= +p.y1 && !offM.includes(r.manner) && !offT.includes(r.agency_type)
+        && (!p.facility || r.facility === p.facility));
+      const n = d3.rollup(sel, (v) => v.length, (r) => r.manner, (r) => r.death_date.slice(0, 7));
+      const manners = [...new Set(deaths.map((r) => r.manner))].filter((m) => !offM.includes(m));
+      return manners.flatMap((manner) => (monthlyTotal || []).map(({month}) => ({month, manner, deaths: (n.get(manner) && n.get(manner).get(month)) || 0})));
+    }
+  });
+
+  // One color per manner, fixed by overall frequency so a manner keeps its color when others are unchecked.
+  const mannerColor = () => {
+    const d = dash.data('deaths');
+    const order = d.status === 'ok' ? d3.rollups(d.data, (v) => v.length, (r) => r.manner).sort((a, b) => b[1] - a[1]).map((x) => x[0]) : [];
+    return (m) => dash.colors[Math.max(0, order.indexOf(m)) % dash.colors.length];
+  };
+
+  dash.draw('trend-legend', (ul) => {
+    const d = dash.data('deaths');
+    ul.replaceChildren();
+    if (d.status !== 'ok') return;
+    const col = mannerColor(), off = dash.params().manners_off || [];
+    const item = (label, cls, color) => {
+      const li = document.createElement('li'); const sw = document.createElement('i');
+      if (cls) sw.className = cls; sw.style.background = color;
+      const t = document.createElement('span'); t.textContent = label; li.append(sw, t); return li;
+    };
+    if (ul.closest('#facility-view')) { ul.append(item('All selected deaths', 'dic-bar', dash.colors[0])); return; }
+    ul.append(item('All selected deaths', 'dic-bar', 'var(--cds-chart-muted)'));
+    for (const m of d3.rollups(d.data, (v) => v.length, (r) => r.manner).sort((a, b) => b[1] - a[1]).map((x) => x[0]))
+      if (!off.includes(m)) ul.append(item(m, '', col(m)));
+  });
+
+  dash.draw('trend', (el) => {
+    const t = dash.data('monthly_total'), mm = dash.data('monthly_manner');
+    if (t.status !== 'ok' || mm.status !== 'ok') {
+      el.replaceChildren(); el.textContent = t.status === 'error' ? 'The chart could not load.' : '—'; return;
+    }
+    const W = el.clientWidth || 500, H = 440, M = {top: 8, right: 8, bottom: 26, left: 32};
+    const single = !!el.closest('#facility-view'); // facility page: quarterly bars of all deaths, no manner lines
+    const parse = d3.utcParse('%Y-%m');
+    const monthly = t.data.map((r) => ({date: parse(r.month), month: r.month, deaths: r.deaths}));
+    // Quarters are keyed by their first month (2020-01, 2020-04, ...) so the year ticks still line up.
+    const qKey = (m) => m.slice(0, 5) + String(Math.floor((+m.slice(5) - 1) / 3) * 3 + 1).padStart(2, '0');
+    const rows = single
+      ? d3.rollups(monthly, (v) => d3.sum(v, (r) => r.deaths), (r) => qKey(r.month)).map(([month, deaths]) => ({date: parse(month), month, deaths}))
+      : monthly;
+    const x = d3.scaleBand().domain(rows.map((r) => r.month)).range([M.left, W - M.right]).paddingInner(rows.length > 60 ? 0.15 : 0.25);
+    const y = d3.scaleLinear().domain([0, d3.max(rows, (r) => r.deaths) || 1]).nice().range([H - M.bottom, M.top]);
+    const svg = d3.create('svg').attr('viewBox', `0 0 ${W} ${H}`).attr('role', 'img')
+      .attr('aria-label', single ? 'Bar chart of deaths in custody at this facility per quarter' : 'Bar chart of deaths in custody per month, with a line for each manner of death');
+    svg.append('g').attr('class', 'dic-grid').attr('transform', `translate(${M.left},0)`)
+      .call(d3.axisLeft(y).ticks(5).tickSize(-(W - M.left - M.right)).tickFormat(d3.format('d')))
+      .call((g) => g.selectAll('text').attr('x', -6));
+    const years = [...new Set(rows.map((r) => r.month.slice(0, 4)))];
+    const step = Math.ceil(years.length / Math.max(1, Math.floor((W - M.left) / 46)));
+    svg.append('g').attr('class', 'dic-axis').attr('transform', `translate(0,${H - M.bottom})`)
+      .call(d3.axisBottom(x).tickValues(years.filter((_, i) => i % step === 0).map((yr) => yr + '-01').filter((m) => x.domain().includes(m)))
+        .tickFormat((m) => m.slice(0, 4)).tickSizeOuter(0));
+    svg.append('g').selectAll('rect').data(rows).join('rect')
+      .attr('x', (r) => x(r.month)).attr('width', x.bandwidth())
+      .attr('y', (r) => y(r.deaths)).attr('height', (r) => y(0) - y(r.deaths))
+      .style('fill', single ? dash.colors[0] : 'var(--cds-chart-muted)');
+    const col = mannerColor();
+    const byManner = d3.groups(mm.data, (r) => r.manner);
+    const line = d3.line().x((r) => x(r.month) + x.bandwidth() / 2).y((r) => y(r.deaths));
+    svg.append('g').selectAll('path').data(single ? [] : byManner).join('path')
+      .attr('d', ([, v]) => line(v)).style('fill', 'none').style('stroke', ([m]) => col(m))
+      .style('stroke-width', 1.5).style('stroke-linejoin', 'round');
+    // Hover: a guide line and a tooltip with the month's total and each manner.
+    const guide = svg.append('line').attr('y1', M.top).attr('y2', H - M.bottom).style('stroke', 'var(--cds-chart-reference)').style('visibility', 'hidden');
+    const tip = document.createElement('div'); tip.className = 'dic-tip'; tip.hidden = true;
+    const fmtMonth = d3.utcFormat('%B %Y');
+    svg.append('rect').attr('x', M.left).attr('y', M.top).attr('width', W - M.left - M.right).attr('height', H - M.top - M.bottom)
+      .style('fill', 'transparent')
+      .on('pointermove', (ev) => {
+        const [px, py] = d3.pointer(ev);
+        const i = Math.max(0, Math.min(rows.length - 1, Math.floor((px - M.left) / x.step())));
+        const r = rows[i], cx = x(r.month) + x.bandwidth() / 2;
+        guide.attr('x1', cx).attr('x2', cx).style('visibility', 'visible');
+        tip.replaceChildren();
+        const head = document.createElement('strong'); head.textContent = (single ? 'Q' + ((r.date.getUTCMonth() / 3) + 1) + ' ' + r.date.getUTCFullYear() : fmtMonth(r.date)) + ': ' + fmt(r.deaths) + (r.deaths === 1 ? ' death' : ' deaths');
+        const tbl = document.createElement('table');
+        for (const [m, v] of (single ? [] : byManner)) {
+          const n = v[i] ? v[i].deaths : 0; if (!n) continue;
+          const tr = tbl.insertRow(); const a = tr.insertCell(); const b = tr.insertCell();
+          const sw = document.createElement('i'); sw.style.cssText = 'display:inline-block;width:10px;height:3px;margin-right:6px;vertical-align:middle;background:' + col(m);
+          a.append(sw, document.createTextNode(m)); b.textContent = fmt(n);
+        }
+        tip.append(head); if (tbl.rows.length) tip.append(tbl);
+        tip.hidden = false;
+        tip.style.left = (cx > W / 2 ? Math.max(0, cx - 250) : cx + 12) + 'px'; tip.style.top = Math.max(0, py - 20) + 'px';
+      })
+      .on('pointerleave', () => { guide.style('visibility', 'hidden'); tip.hidden = true; });
+    el.replaceChildren(svg.node(), tip);
+  });
+
+  const fk = () => { const k = dash.data('fac_kpis'); return k.status === 'ok' && k.data && k.data[0] ? k.data[0] : null; };
+  const ftext = (name, f) => dash.draw(name, (el) => { const k = fk(); el.textContent = k ? f(k) : '—'; });
+  ftext('fac-name', (k) => k.facility);
+  ftext('fac-type', (k) => k.agency_type);
+  ftext('fac-county', (k) => k.county);
+  ftext('fac-total', (k) => fmt(k.total));
+  ftext('fac-last12', (k) => fmt(k.last12));
+  ftext('fac-avg12', (k) => k.avg12.toFixed(1));
+  dash.draw('fac-change', (el) => {
+    const k = fk();
+    el.textContent = k ? signed(k.change_pct) : '—';
+    el.classList.toggle('dic-up', !!k && k.change_pct > 0);
+    el.classList.toggle('dic-down', !!k && k.change_pct < 0);
+  });
+
+  // Demographics as labelled bars: length is the share, the count and percent are printed beside it.
+  const enc = (v) => String(v).replace(/%/g, '%25').replace(/&/g, '%26').replace(/=/g, '%3D');
+  const demo = (name, dimension) => dash.draw(name, (el) => {
+    const d = dash.data('fac_demo');
+    el.replaceChildren();
+    if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'Could not load.' : '—'; return; }
+    const rows = d.data.filter((r) => r.dimension === dimension);
+    for (const r of rows) {
+      const row = document.createElement('div'); row.className = 'dic-barrow';
+      const lab = document.createElement('span'); lab.className = 'lab'; lab.textContent = r.category;
+      const val = document.createElement('span'); val.className = 'val';
+      const n = document.createElement('b'); n.textContent = fmt(r.deaths);
+      n.dataset.source = 'fac_demo'; n.dataset.field = 'deaths'; n.dataset.where = 'dimension=' + enc(r.dimension) + '&category=' + enc(r.category);
+      val.append(n, document.createTextNode(' · ' + r.share.toFixed(1) + '%'));
+      const trk = document.createElement('div'); trk.className = 'trk';
+      const bar = document.createElement('div'); bar.className = 'bar';
+      bar.style.width = r.share + '%';
+      bar.style.background = r.category === 'Unknown' ? 'var(--cds-chart-muted)' : dash.colors[0];
+      trk.append(bar); row.append(lab, val, trk); el.append(row);
+    }
+  });
+  demo('demo-sex', 'Sex');
+  demo('demo-race', 'Race');
+
+  dash.draw('fac-deaths', (tb) => {
+    const f = dash.data('fac_deaths');
+    tb.replaceChildren();
+    if (f.status !== 'ok') { const td = tb.insertRow().insertCell(); td.colSpan = 9; td.textContent = f.status === 'error' ? 'The table could not load.' : 'Loading…'; return; }
+    if (!f.data.length) { const td = tb.insertRow().insertCell(); td.colSpan = 9; td.textContent = 'No deaths at this facility match these filters.'; return; }
+    for (const d of f.data) {
+      const tr = tb.insertRow(); tr.dataset.key = d.record_id;
+      const cell = (v, cls) => { const td = tr.insertCell(); td.textContent = v; if (cls) td.className = cls; return td; };
+      cell(fmtDay(day(d.death_date)), 'date');
+      cell(d.manner); cell(d.location);
+      cell(d.age === null ? '—' : String(d.age), 'num');
+      cell(d.sex); cell(d.race); cell(d.ethnicity);
+      const td = tr.insertCell(); td.className = 'dic-narr';
+      if (d.narrative) {
+        const det = document.createElement('details'); const sum = document.createElement('summary');
+        sum.textContent = 'Read narrative (' + fmt(d.narrative.length) + ' characters)';
+        const para = document.createElement('p'); para.textContent = d.narrative;
+        det.append(sum, para); td.append(det);
+      } else { td.textContent = 'None in the report'; td.classList.add('dic-none'); }
+      cell(String(d.record_id), 'num');
+    }
+  });
+
+  // Table: every facility, sorted by deaths.
+  dash.draw('table', (tb) => {
+    const f = dash.data('facilities');
+    tb.replaceChildren();
+    if (f.status !== 'ok') {
+      const tr = tb.insertRow(); const td = tr.insertCell(); td.colSpan = 5;
+      td.textContent = f.status === 'error' ? 'The table could not load.' : 'Loading…'; return;
+    }
+    if (!f.data.length) { const td = tb.insertRow().insertCell(); td.colSpan = 5; td.textContent = 'No deaths match these filters.'; return; }
+    for (const d of f.data) {
+      const tr = tb.insertRow(); tr.dataset.key = d.facility; tr.className = 'dic-click';
+      tr.addEventListener('click', () => openFacility(d.facility));
+      const first = tr.insertCell(); const btn = document.createElement('button'); btn.type = 'button'; btn.className = 'dic-link';
+      btn.textContent = d.facility; first.append(btn);
+      const cells = [[fmt(d.deaths), 'num'], [d.top_manner, ''], [d.agency_type, ''], [fmtDay(day(d.last_death)), 'date']];
+      for (const [v, cls] of cells) { const td = tr.insertCell(); td.textContent = v; if (cls) td.className = cls; }
+    }
+  });
+}
+</script>

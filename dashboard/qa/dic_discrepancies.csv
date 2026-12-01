@@ -1,0 +1,231 @@
+record_id,issue
+,3 completely blank rows in source; excluded
+1530,test record (agency name contains 'Test Agency'); excluded
+1536,no date of death; excluded from time-based views
+1537,no date of death; excluded from time-based views
+1530,no date of death; excluded from time-based views
+1534,no date of death; excluded from time-based views
+1532,no date of death; excluded from time-based views
+1531,no date of death; excluded from time-based views
+1535,no date of death; excluded from time-based views
+576,no date of death; excluded from time-based views
+577,no date of death; excluded from time-based views
+1528,no date of death; excluded from time-based views
+1529,no date of death; excluded from time-based views
+1533,no date of death; excluded from time-based views
+1538,no date of death; excluded from time-based views
+1284,incident date after date of death (possible typo)
+1308,incident date after date of death (possible typo)
+22,incident date after date of death (possible typo)
+36,incident date after date of death (possible typo)
+1411,age under 14; confirm (0 may mean missing)
+1536,age under 14; confirm (0 may mean missing)
+1418,no responsible agency
+1473,no responsible agency
+1477,no responsible agency
+1481,no responsible agency
+1483,no responsible agency
+1487,no responsible agency
+1488,no responsible agency
+1490,no responsible agency
+1491,no responsible agency
+1494,no responsible agency
+1495,no responsible agency
+449,no responsible agency
+1496,no responsible agency
+1500,no responsible agency
+1506,no responsible agency
+1516,no responsible agency
+1522,no responsible agency
+576,no responsible agency
+577,no responsible agency
+1538,no responsible agency
+1283,manner of death not reported
+1284,manner of death not reported
+1285,manner of death not reported
+1287,manner of death not reported
+1289,manner of death not reported
+1291,manner of death not reported
+1293,manner of death not reported
+1292,manner of death not reported
+1294,manner of death not reported
+1295,manner of death not reported
+1297,manner of death not reported
+3,manner of death not reported
+1298,manner of death not reported
+1299,manner of death not reported
+1300,manner of death not reported
+1302,manner of death not reported
+1303,manner of death not reported
+644,manner of death not reported
+648,manner of death not reported
+1306,manner of death not reported
+1308,manner of death not reported
+1309,manner of death not reported
+763,manner of death not reported
+767,manner of death not reported
+1312,manner of death not reported
+1313,manner of death not reported
+1314,manner of death not reported
+805,manner of death not reported
+810,manner of death not reported
+1323,manner of death not reported
+8,manner of death not reported
+831,manner of death not reported
+1327,manner of death not reported
+1332,manner of death not reported
+1333,manner of death not reported
+1335,manner of death not reported
+862,manner of death not reported
+1339,manner of death not reported
+871,manner of death not reported
+1342,manner of death not reported
+14,manner of death not reported
+1344,manner of death not reported
+15,manner of death not reported
+1346,manner of death not reported
+881,manner of death not reported
+1347,manner of death not reported
+1349,manner of death not reported
+18,manner of death not reported
+1350,manner of death not reported
+1351,manner of death not reported
+1353,manner of death not reported
+1354,manner of death not reported
+1355,manner of death not reported
+1356,manner of death not reported
+1357,manner of death not reported
+28,manner of death not reported
+1358,manner of death not reported
+30,manner of death not reported
+32,manner of death not reported
+926,manner of death not reported
+930,manner of death not reported
+932,manner of death not reported
+36,manner of death not reported
+37,manner of death not reported
+957,manner of death not reported
+40,manner of death not reported
+971,manner of death not reported
+978,manner of death not reported
+980,manner of death not reported
+1366,manner of death not reported
+1368,manner of death not reported
+1375,manner of death not reported
+1019,manner of death not reported
+64,manner of death not reported
+63,manner of death not reported
+1065,manner of death not reported
+1387,manner of death not reported
+1388,manner of death not reported
+1389,manner of death not reported
+1391,manner of death not reported
+1393,manner of death not reported
+75,manner of death not reported
+77,manner of death not reported
+1167,manner of death not reported
+1400,manner of death not reported
+1402,manner of death not reported
+80,manner of death not reported
+1406,manner of death not reported
+1409,manner of death not reported
+1410,manner of death not reported
+1250,manner of death not reported
+1418,manner of death not reported
+1420,manner of death not reported
+1421,manner of death not reported
+1258,manner of death not reported
+1422,manner of death not reported
+1423,manner of death not reported
+1424,manner of death not reported
+120,manner of death not reported
+1431,manner of death not reported
+1434,manner of death not reported
+1435,manner of death not reported
+1436,manner of death not reported
+1438,manner of death not reported
+1439,manner of death not reported
+1442,manner of death not reported
+1443,manner of death not reported
+168,manner of death not reported
+1444,manner of death not reported
+1446,manner of death not reported
+199,manner of death not reported
+1448,manner of death not reported
+212,manner of death not reported
+214,manner of death not reported
+226,manner of death not reported
+1457,manner of death not reported
+1458,manner of death not reported
+1263,manner of death not reported
+1463,manner of death not reported
+258,manner of death not reported
+280,manner of death not reported
+1466,manner of death not reported
+287,manner of death not reported
+299,manner of death not reported
+305,manner of death not reported
+315,manner of death not reported
+317,manner of death not reported
+319,manner of death not reported
+321,manner of death not reported
+326,manner of death not reported
+328,manner of death not reported
+353,manner of death not reported
+1264,manner of death not reported
+363,manner of death not reported
+366,manner of death not reported
+372,manner of death not reported
+388,manner of death not reported
+393,manner of death not reported
+399,manner of death not reported
+408,manner of death not reported
+436,manner of death not reported
+438,manner of death not reported
+450,manner of death not reported
+451,manner of death not reported
+454,manner of death not reported
+456,manner of death not reported
+461,manner of death not reported
+466,manner of death not reported
+468,manner of death not reported
+473,manner of death not reported
+478,manner of death not reported
+483,manner of death not reported
+495,manner of death not reported
+1503,manner of death not reported
+502,manner of death not reported
+511,manner of death not reported
+513,manner of death not reported
+516,manner of death not reported
+520,manner of death not reported
+521,manner of death not reported
+525,manner of death not reported
+1512,manner of death not reported
+532,manner of death not reported
+536,manner of death not reported
+1513,manner of death not reported
+543,manner of death not reported
+544,manner of death not reported
+546,manner of death not reported
+552,manner of death not reported
+1517,manner of death not reported
+1518,manner of death not reported
+1519,manner of death not reported
+556,manner of death not reported
+1520,manner of death not reported
+557,manner of death not reported
+1521,manner of death not reported
+561,manner of death not reported
+1524,manner of death not reported
+562,manner of death not reported
+564,manner of death not reported
+575,manner of death not reported
+1537,manner of death not reported
+1532,manner of death not reported
+576,manner of death not reported
+577,manner of death not reported
+1528,manner of death not reported
+1529,manner of death not reported
+1533,manner of death not reported
+1538,manner of death not reported

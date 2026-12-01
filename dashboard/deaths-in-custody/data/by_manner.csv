@@ -1,0 +1,142 @@
+year,agency_type,manner,n,suppressed
+2016,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2016,Police department,Not reported,,TRUE
+2016,Sheriff's office,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2016,Sheriff's office,Not reported,15,FALSE
+2016,Sheriff's office,Suicide,,TRUE
+2016,State prison,Accident,,TRUE
+2016,State prison,Natural causes,79,FALSE
+2016,State prison,Not reported,,TRUE
+2016,State prison,Suicide,,TRUE
+2016,Unknown,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2016,Unknown,Not reported,,TRUE
+2017,Sheriff's office,Not reported,,TRUE
+2017,State prison,Accident,,TRUE
+2017,State prison,Natural causes,97,FALSE
+2017,State prison,Not reported,,TRUE
+2017,State prison,Suicide,,TRUE
+2018,Police department,Death attributed to use of force by a law enforcement or corrections officer,12,FALSE
+2018,Police department,Not reported,,TRUE
+2018,Police department,Suicide,,TRUE
+2018,Sheriff's office,Not reported,,TRUE
+2018,Sheriff's office,Suicide,,TRUE
+2018,Sheriff's office,"Unavailable, investigation pending",,TRUE
+2018,State prison,Accident,,TRUE
+2018,State prison,Natural causes,68,FALSE
+2018,State prison,Not reported,,TRUE
+2018,State prison,Suicide,,TRUE
+2019,Police department,Accident,,TRUE
+2019,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2019,Police department,Not reported,,TRUE
+2019,Police department,Suicide,,TRUE
+2019,Sheriff's office,Accident,,TRUE
+2019,Sheriff's office,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2019,Sheriff's office,Natural causes,,TRUE
+2019,Sheriff's office,Not reported,16,FALSE
+2019,Sheriff's office,Suicide,,TRUE
+2019,Sheriff's office,"Unavailable, investigation pending",,TRUE
+2019,State prison,Accident,,TRUE
+2019,State prison,Natural causes,81,FALSE
+2019,State prison,Not reported,,TRUE
+2019,State prison,Suicide,,TRUE
+2019,Unknown,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2020,Police department,Accident,,TRUE
+2020,Police department,Death attributed to use of force by a law enforcement or corrections officer,11,FALSE
+2020,Police department,Natural causes,,TRUE
+2020,Police department,Not reported,,TRUE
+2020,Police department,Suicide,,TRUE
+2020,Sheriff's office,Accident,,TRUE
+2020,Sheriff's office,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2020,Sheriff's office,Natural causes,12,FALSE
+2020,Sheriff's office,Not reported,,TRUE
+2020,Sheriff's office,Suicide,,TRUE
+2020,Sheriff's office,"Unavailable, investigation pending",,TRUE
+2020,State prison,Accident,,TRUE
+2020,State prison,Natural causes,152,FALSE
+2020,State prison,Not reported,,TRUE
+2020,State prison,Suicide,,TRUE
+2020,Unknown,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2021,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2021,Police department,Not reported,,TRUE
+2021,Police department,Suicide,,TRUE
+2021,Sheriff's office,Natural causes,,TRUE
+2021,Sheriff's office,Not reported,,TRUE
+2021,Sheriff's office,Suicide,,TRUE
+2021,State prison,Accident,,TRUE
+2021,State prison,Natural causes,115,FALSE
+2021,State prison,Not reported,,TRUE
+2021,State prison,Suicide,,TRUE
+2022,Police department,Accident,,TRUE
+2022,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2022,Police department,Not reported,,TRUE
+2022,Police department,Suicide,,TRUE
+2022,Sheriff's office,Natural causes,,TRUE
+2022,Sheriff's office,Not reported,,TRUE
+2022,Sheriff's office,Suicide,,TRUE
+2022,Sheriff's office,"Unavailable, investigation pending",15,FALSE
+2022,State prison,Accident,,TRUE
+2022,State prison,Natural causes,59,FALSE
+2022,State prison,Not reported,,TRUE
+2022,State prison,Suicide,13,FALSE
+2022,Unknown,Not reported,,TRUE
+2023,Police department,Accident,,TRUE
+2023,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2023,Police department,Natural causes,,TRUE
+2023,Police department,Not reported,,TRUE
+2023,Sheriff's office,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2023,Sheriff's office,Natural causes,,TRUE
+2023,Sheriff's office,Not reported,11,FALSE
+2023,Sheriff's office,Suicide,,TRUE
+2023,Sheriff's office,"Unavailable, investigation pending",20,FALSE
+2023,State prison,Accident,,TRUE
+2023,State prison,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2023,State prison,Natural causes,67,FALSE
+2023,State prison,Not reported,,TRUE
+2023,State prison,Suicide,,TRUE
+2024,Police department,Accident,,TRUE
+2024,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2024,Police department,Not reported,,TRUE
+2024,Police department,Suicide,,TRUE
+2024,Sheriff's office,Accident,,TRUE
+2024,Sheriff's office,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2024,Sheriff's office,Natural causes,,TRUE
+2024,Sheriff's office,Not reported,,TRUE
+2024,Sheriff's office,Suicide,,TRUE
+2024,Sheriff's office,"Unavailable, investigation pending",,TRUE
+2024,State prison,Accident,,TRUE
+2024,State prison,Natural causes,69,FALSE
+2024,State prison,Not reported,10,FALSE
+2024,State prison,Suicide,12,FALSE
+2024,Unknown,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2025,Police department,Accident,,TRUE
+2025,Police department,Death attributed to use of force by a law enforcement or corrections officer,12,FALSE
+2025,Police department,Natural causes,,TRUE
+2025,Police department,Not reported,,TRUE
+2025,Police department,Suicide,,TRUE
+2025,Police department,"Unavailable, investigation pending",,TRUE
+2025,Sheriff's office,Natural causes,,TRUE
+2025,Sheriff's office,Not reported,,TRUE
+2025,Sheriff's office,Suicide,,TRUE
+2025,Sheriff's office,"Unavailable, investigation pending",,TRUE
+2025,State prison,Accident,10,FALSE
+2025,State prison,Natural causes,82,FALSE
+2025,State prison,Not reported,19,FALSE
+2025,State prison,Suicide,12,FALSE
+2025,Unknown,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2025,Unknown,Natural causes,,TRUE
+2025,Unknown,Suicide,,TRUE
+2025,Unknown,"Unavailable, investigation pending",,TRUE
+2026,Police department,Accident,,TRUE
+2026,Police department,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2026,Police department,"Unavailable, investigation pending",,TRUE
+2026,Sheriff's office,Natural causes,,TRUE
+2026,Sheriff's office,Not reported,,TRUE
+2026,Sheriff's office,Suicide,,TRUE
+2026,Sheriff's office,"Unavailable, investigation pending",,TRUE
+2026,State prison,Accident,,TRUE
+2026,State prison,Natural causes,43,FALSE
+2026,State prison,Not reported,18,FALSE
+2026,State prison,Suicide,,TRUE
+2026,Unknown,Death attributed to use of force by a law enforcement or corrections officer,,TRUE
+2026,Unknown,Suicide,,TRUE
+2026,Unknown,"Unavailable, investigation pending",,TRUE

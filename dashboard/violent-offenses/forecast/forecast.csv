@@ -1,0 +1,16 @@
+offense,month,forecast,lower80,upper80,lower95,upper95
+Aggravated assault,2026-01,894,810,977,766,1022
+Aggravated assault,2026-02,834,750,917,706,961
+Aggravated assault,2026-03,978,894,1061,850,1106
+All violent offenses,2026-01,1676,1490,1862,1391,1961
+All violent offenses,2026-02,1414,1206,1622,1096,1732
+All violent offenses,2026-03,1663,1435,1890,1314,2011
+Murder and nonnegligent manslaughter,2026-01,34,20,49,12,57
+Murder and nonnegligent manslaughter,2026-02,34,16,52,7,62
+Murder and nonnegligent manslaughter,2026-03,34,13,56,2,67
+Rape,2026-01,339,301,377,281,397
+Rape,2026-02,330,291,369,270,390
+Rape,2026-03,353,313,394,291,416
+Robbery,2026-01,465,394,536,357,573
+Robbery,2026-02,465,365,565,312,618
+Robbery,2026-03,465,342,588,277,653

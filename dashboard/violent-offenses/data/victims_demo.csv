@@ -1,0 +1,2018 @@
+year,offense,sex,age_group,race,ethnicity,n,suppressed
+2020,Aggravated assault,Female,18-24,Black or African American,Not Hispanic or Latino,134,FALSE
+2020,Aggravated assault,Female,18-24,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,18-24,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Female,18-24,White,Hispanic or Latino,33,FALSE
+2020,Aggravated assault,Female,18-24,White,Not Hispanic or Latino,50,FALSE
+2020,Aggravated assault,Female,18-24,White,Unknown,,TRUE
+2020,Aggravated assault,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,25-34,Black or African American,Not Hispanic or Latino,185,FALSE
+2020,Aggravated assault,Female,25-34,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,25-34,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Female,25-34,White,Hispanic or Latino,24,FALSE
+2020,Aggravated assault,Female,25-34,White,Not Hispanic or Latino,95,FALSE
+2020,Aggravated assault,Female,25-34,White,Unknown,,TRUE
+2020,Aggravated assault,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,35-44,Black or African American,Not Hispanic or Latino,74,FALSE
+2020,Aggravated assault,Female,35-44,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,35-44,White,Hispanic or Latino,17,FALSE
+2020,Aggravated assault,Female,35-44,White,Not Hispanic or Latino,46,FALSE
+2020,Aggravated assault,Female,35-44,White,Unknown,,TRUE
+2020,Aggravated assault,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,45-54,Black or African American,Not Hispanic or Latino,26,FALSE
+2020,Aggravated assault,Female,45-54,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,45-54,White,Not Hispanic or Latino,39,FALSE
+2020,Aggravated assault,Female,45-54,White,Unknown,,TRUE
+2020,Aggravated assault,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,55-64,Black or African American,Not Hispanic or Latino,23,FALSE
+2020,Aggravated assault,Female,55-64,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Female,55-64,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,55-64,White,Not Hispanic or Latino,16,FALSE
+2020,Aggravated assault,Female,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,65+,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,65+,White,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,65+,White,Unknown,,TRUE
+2020,Aggravated assault,Female,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,Under 18,Black or African American,Not Hispanic or Latino,59,FALSE
+2020,Aggravated assault,Female,Under 18,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Female,Under 18,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,Under 18,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Female,Under 18,White,Hispanic or Latino,14,FALSE
+2020,Aggravated assault,Female,Under 18,White,Not Hispanic or Latino,29,FALSE
+2020,Aggravated assault,Female,Under 18,White,Unknown,,TRUE
+2020,Aggravated assault,Female,Unknown,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,Unknown,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Female,Unknown,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Female,Unknown,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Female,Unknown,White,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,18-24,Black or African American,Not Hispanic or Latino,103,FALSE
+2020,Aggravated assault,Male,18-24,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Male,18-24,Unknown,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,18-24,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Male,18-24,White,Hispanic or Latino,22,FALSE
+2020,Aggravated assault,Male,18-24,White,Not Hispanic or Latino,38,FALSE
+2020,Aggravated assault,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,25-34,Asian,Unknown,,TRUE
+2020,Aggravated assault,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,25-34,Black or African American,Not Hispanic or Latino,126,FALSE
+2020,Aggravated assault,Male,25-34,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,25-34,Unknown,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,25-34,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Male,25-34,White,Hispanic or Latino,27,FALSE
+2020,Aggravated assault,Male,25-34,White,Not Hispanic or Latino,68,FALSE
+2020,Aggravated assault,Male,25-34,White,Unknown,,TRUE
+2020,Aggravated assault,Male,35-44,Black or African American,Not Hispanic or Latino,70,FALSE
+2020,Aggravated assault,Male,35-44,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Male,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,35-44,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Male,35-44,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,35-44,White,Not Hispanic or Latino,48,FALSE
+2020,Aggravated assault,Male,35-44,White,Unknown,,TRUE
+2020,Aggravated assault,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,45-54,Black or African American,Not Hispanic or Latino,24,FALSE
+2020,Aggravated assault,Male,45-54,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Male,45-54,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,45-54,White,Not Hispanic or Latino,41,FALSE
+2020,Aggravated assault,Male,55-64,Black or African American,Not Hispanic or Latino,21,FALSE
+2020,Aggravated assault,Male,55-64,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,55-64,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,55-64,White,Not Hispanic or Latino,15,FALSE
+2020,Aggravated assault,Male,65+,Black or African American,Not Hispanic or Latino,10,FALSE
+2020,Aggravated assault,Male,65+,White,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,65+,White,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,Under 18,Black or African American,Not Hispanic or Latino,92,FALSE
+2020,Aggravated assault,Male,Under 18,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,Under 18,Unknown,Unknown,,TRUE
+2020,Aggravated assault,Male,Under 18,White,Hispanic or Latino,14,FALSE
+2020,Aggravated assault,Male,Under 18,White,Not Hispanic or Latino,20,FALSE
+2020,Aggravated assault,Male,Under 18,White,Unknown,,TRUE
+2020,Aggravated assault,Male,Unknown,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,Unknown,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Male,Unknown,White,Not Hispanic or Latino,,TRUE
+2020,Aggravated assault,Male,Unknown,White,Unknown,,TRUE
+2020,Aggravated assault,Unknown,18-24,Black or African American,Unknown,,TRUE
+2020,Aggravated assault,Unknown,Unknown,Unknown,Unknown,25,FALSE
+2020,Aggravated assault,Unknown,Unknown,White,Unknown,,TRUE
+2020,Murder and nonnegligent manslaughter,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Female,35-44,White,Unknown,,TRUE
+2020,Murder and nonnegligent manslaughter,Female,45-54,White,Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,18-24,White,Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,65+,White,Not Hispanic or Latino,,TRUE
+2020,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,18-24,Unknown,Unknown,,TRUE
+2020,Rape,Female,18-24,White,Hispanic or Latino,,TRUE
+2020,Rape,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,18-24,White,Unknown,,TRUE
+2020,Rape,Female,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,25-34,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,25-34,White,Hispanic or Latino,,TRUE
+2020,Rape,Female,25-34,White,Not Hispanic or Latino,10,FALSE
+2020,Rape,Female,35-44,Unknown,Unknown,,TRUE
+2020,Rape,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,35-44,White,Unknown,,TRUE
+2020,Rape,Female,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,45-54,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,55-64,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,65+,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,Under 18,Black or African American,Not Hispanic or Latino,17,FALSE
+2020,Rape,Female,Under 18,Unknown,Unknown,,TRUE
+2020,Rape,Female,Under 18,White,Hispanic or Latino,,TRUE
+2020,Rape,Female,Under 18,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Female,Under 18,White,Unknown,,TRUE
+2020,Rape,Male,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Male,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Male,25-34,White,Not Hispanic or Latino,,TRUE
+2020,Rape,Male,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2020,Rape,Male,Under 18,Unknown,Unknown,,TRUE
+2020,Rape,Male,Under 18,White,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,18-24,Asian,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,18-24,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,18-24,Black or African American,Not Hispanic or Latino,552,FALSE
+2021,Aggravated assault,Female,18-24,Black or African American,Unknown,70,FALSE
+2021,Aggravated assault,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,18-24,Unknown,Unknown,12,FALSE
+2021,Aggravated assault,Female,18-24,White,Hispanic or Latino,66,FALSE
+2021,Aggravated assault,Female,18-24,White,Not Hispanic or Latino,228,FALSE
+2021,Aggravated assault,Female,18-24,White,Unknown,80,FALSE
+2021,Aggravated assault,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,25-34,Black or African American,Not Hispanic or Latino,709,FALSE
+2021,Aggravated assault,Female,25-34,Black or African American,Unknown,96,FALSE
+2021,Aggravated assault,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,25-34,Unknown,Unknown,10,FALSE
+2021,Aggravated assault,Female,25-34,White,Hispanic or Latino,107,FALSE
+2021,Aggravated assault,Female,25-34,White,Not Hispanic or Latino,359,FALSE
+2021,Aggravated assault,Female,25-34,White,Unknown,96,FALSE
+2021,Aggravated assault,Female,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,35-44,Black or African American,Not Hispanic or Latino,371,FALSE
+2021,Aggravated assault,Female,35-44,Black or African American,Unknown,33,FALSE
+2021,Aggravated assault,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,35-44,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Female,35-44,White,Hispanic or Latino,62,FALSE
+2021,Aggravated assault,Female,35-44,White,Not Hispanic or Latino,303,FALSE
+2021,Aggravated assault,Female,35-44,White,Unknown,86,FALSE
+2021,Aggravated assault,Female,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,45-54,Asian,Unknown,,TRUE
+2021,Aggravated assault,Female,45-54,Black or African American,Not Hispanic or Latino,171,FALSE
+2021,Aggravated assault,Female,45-54,Black or African American,Unknown,14,FALSE
+2021,Aggravated assault,Female,45-54,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,45-54,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Female,45-54,White,Hispanic or Latino,31,FALSE
+2021,Aggravated assault,Female,45-54,White,Not Hispanic or Latino,154,FALSE
+2021,Aggravated assault,Female,45-54,White,Unknown,55,FALSE
+2021,Aggravated assault,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,55-64,Black or African American,Not Hispanic or Latino,69,FALSE
+2021,Aggravated assault,Female,55-64,Black or African American,Unknown,,TRUE
+2021,Aggravated assault,Female,55-64,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Female,55-64,White,Hispanic or Latino,13,FALSE
+2021,Aggravated assault,Female,55-64,White,Not Hispanic or Latino,78,FALSE
+2021,Aggravated assault,Female,55-64,White,Unknown,31,FALSE
+2021,Aggravated assault,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,65+,Asian,Unknown,,TRUE
+2021,Aggravated assault,Female,65+,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,65+,Black or African American,Not Hispanic or Latino,61,FALSE
+2021,Aggravated assault,Female,65+,Black or African American,Unknown,,TRUE
+2021,Aggravated assault,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,65+,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Female,65+,White,Hispanic or Latino,10,FALSE
+2021,Aggravated assault,Female,65+,White,Not Hispanic or Latino,70,FALSE
+2021,Aggravated assault,Female,65+,White,Unknown,21,FALSE
+2021,Aggravated assault,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,Under 18,Black or African American,Not Hispanic or Latino,262,FALSE
+2021,Aggravated assault,Female,Under 18,Black or African American,Unknown,43,FALSE
+2021,Aggravated assault,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Female,Under 18,Unknown,Unknown,19,FALSE
+2021,Aggravated assault,Female,Under 18,White,Hispanic or Latino,41,FALSE
+2021,Aggravated assault,Female,Under 18,White,Not Hispanic or Latino,86,FALSE
+2021,Aggravated assault,Female,Under 18,White,Unknown,51,FALSE
+2021,Aggravated assault,Male,18-24,Asian,Not Hispanic or Latino,12,FALSE
+2021,Aggravated assault,Male,18-24,Asian,Unknown,,TRUE
+2021,Aggravated assault,Male,18-24,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,18-24,Black or African American,Not Hispanic or Latino,575,FALSE
+2021,Aggravated assault,Male,18-24,Black or African American,Unknown,60,FALSE
+2021,Aggravated assault,Male,18-24,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,18-24,Unknown,Not Hispanic or Latino,23,FALSE
+2021,Aggravated assault,Male,18-24,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Male,18-24,White,Hispanic or Latino,155,FALSE
+2021,Aggravated assault,Male,18-24,White,Not Hispanic or Latino,206,FALSE
+2021,Aggravated assault,Male,18-24,White,Unknown,58,FALSE
+2021,Aggravated assault,Male,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,25-34,Asian,Unknown,,TRUE
+2021,Aggravated assault,Male,25-34,Black or African American,Hispanic or Latino,10,FALSE
+2021,Aggravated assault,Male,25-34,Black or African American,Not Hispanic or Latino,857,FALSE
+2021,Aggravated assault,Male,25-34,Black or African American,Unknown,75,FALSE
+2021,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2021,Aggravated assault,Male,25-34,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,25-34,Unknown,Unknown,15,FALSE
+2021,Aggravated assault,Male,25-34,White,Hispanic or Latino,190,FALSE
+2021,Aggravated assault,Male,25-34,White,Not Hispanic or Latino,372,FALSE
+2021,Aggravated assault,Male,25-34,White,Unknown,129,FALSE
+2021,Aggravated assault,Male,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,35-44,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,35-44,Asian,Unknown,,TRUE
+2021,Aggravated assault,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,35-44,Black or African American,Not Hispanic or Latino,451,FALSE
+2021,Aggravated assault,Male,35-44,Black or African American,Unknown,48,FALSE
+2021,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2021,Aggravated assault,Male,35-44,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,35-44,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Male,35-44,White,Hispanic or Latino,101,FALSE
+2021,Aggravated assault,Male,35-44,White,Not Hispanic or Latino,264,FALSE
+2021,Aggravated assault,Male,35-44,White,Unknown,101,FALSE
+2021,Aggravated assault,Male,45-54,Asian,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,45-54,Asian,Unknown,,TRUE
+2021,Aggravated assault,Male,45-54,Black or African American,Not Hispanic or Latino,268,FALSE
+2021,Aggravated assault,Male,45-54,Black or African American,Unknown,37,FALSE
+2021,Aggravated assault,Male,45-54,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,45-54,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Male,45-54,White,Hispanic or Latino,69,FALSE
+2021,Aggravated assault,Male,45-54,White,Not Hispanic or Latino,194,FALSE
+2021,Aggravated assault,Male,45-54,White,Unknown,49,FALSE
+2021,Aggravated assault,Male,55-64,Asian,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,55-64,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,55-64,Asian,Unknown,,TRUE
+2021,Aggravated assault,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,55-64,Black or African American,Not Hispanic or Latino,163,FALSE
+2021,Aggravated assault,Male,55-64,Black or African American,Unknown,15,FALSE
+2021,Aggravated assault,Male,55-64,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,55-64,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2021,Aggravated assault,Male,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,55-64,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Male,55-64,White,Hispanic or Latino,26,FALSE
+2021,Aggravated assault,Male,55-64,White,Not Hispanic or Latino,155,FALSE
+2021,Aggravated assault,Male,55-64,White,Unknown,51,FALSE
+2021,Aggravated assault,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,65+,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,65+,Black or African American,Not Hispanic or Latino,77,FALSE
+2021,Aggravated assault,Male,65+,Black or African American,Unknown,,TRUE
+2021,Aggravated assault,Male,65+,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,65+,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Male,65+,White,Hispanic or Latino,19,FALSE
+2021,Aggravated assault,Male,65+,White,Not Hispanic or Latino,79,FALSE
+2021,Aggravated assault,Male,65+,White,Unknown,17,FALSE
+2021,Aggravated assault,Male,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,Under 18,Black or African American,Not Hispanic or Latino,433,FALSE
+2021,Aggravated assault,Male,Under 18,Black or African American,Unknown,66,FALSE
+2021,Aggravated assault,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Male,Under 18,Unknown,Unknown,17,FALSE
+2021,Aggravated assault,Male,Under 18,White,Hispanic or Latino,75,FALSE
+2021,Aggravated assault,Male,Under 18,White,Not Hispanic or Latino,138,FALSE
+2021,Aggravated assault,Male,Under 18,White,Unknown,68,FALSE
+2021,Aggravated assault,Unknown,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Unknown,18-24,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Unknown,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Unknown,25-34,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Unknown,25-34,White,Not Hispanic or Latino,,TRUE
+2021,Aggravated assault,Unknown,45-54,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Unknown,55-64,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Unknown,65+,Unknown,Unknown,,TRUE
+2021,Aggravated assault,Unknown,Under 18,Unknown,Not Hispanic or Latino,23,FALSE
+2021,Aggravated assault,Unknown,Under 18,Unknown,Unknown,77,FALSE
+2021,Aggravated assault,Unknown,Under 18,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,18-24,Asian,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,18-24,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Not Hispanic or Latino,10,FALSE
+2021,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,25-34,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,25-34,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,35-44,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,45-54,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,55-64,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,55-64,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,55-64,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,65+,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,65+,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,Under 18,Unknown,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,Under 18,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Female,Under 18,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,18-24,Asian,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Not Hispanic or Latino,76,FALSE
+2021,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,18-24,Unknown,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,18-24,White,Hispanic or Latino,20,FALSE
+2021,Murder and nonnegligent manslaughter,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,18-24,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Not Hispanic or Latino,149,FALSE
+2021,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,25-34,Unknown,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,25-34,White,Hispanic or Latino,21,FALSE
+2021,Murder and nonnegligent manslaughter,Male,25-34,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Not Hispanic or Latino,59,FALSE
+2021,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,35-44,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,35-44,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,35-44,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Not Hispanic or Latino,25,FALSE
+2021,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,45-54,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,45-54,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,55-64,Asian,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Not Hispanic or Latino,11,FALSE
+2021,Murder and nonnegligent manslaughter,Male,55-64,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,55-64,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,65+,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,65+,White,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,65+,White,Unknown,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Not Hispanic or Latino,26,FALSE
+2021,Murder and nonnegligent manslaughter,Male,Under 18,White,Hispanic or Latino,,TRUE
+2021,Murder and nonnegligent manslaughter,Male,Under 18,White,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,18-24,Asian,Not Hispanic or Latino,11,FALSE
+2021,Rape,Female,18-24,Asian,Unknown,,TRUE
+2021,Rape,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2021,Rape,Female,18-24,Black or African American,Not Hispanic or Latino,138,FALSE
+2021,Rape,Female,18-24,Black or African American,Unknown,26,FALSE
+2021,Rape,Female,18-24,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,18-24,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2021,Rape,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2021,Rape,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,18-24,Unknown,Unknown,22,FALSE
+2021,Rape,Female,18-24,White,Hispanic or Latino,68,FALSE
+2021,Rape,Female,18-24,White,Not Hispanic or Latino,216,FALSE
+2021,Rape,Female,18-24,White,Unknown,84,FALSE
+2021,Rape,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,25-34,Black or African American,Not Hispanic or Latino,125,FALSE
+2021,Rape,Female,25-34,Black or African American,Unknown,,TRUE
+2021,Rape,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2021,Rape,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,25-34,Unknown,Unknown,20,FALSE
+2021,Rape,Female,25-34,White,Hispanic or Latino,49,FALSE
+2021,Rape,Female,25-34,White,Not Hispanic or Latino,177,FALSE
+2021,Rape,Female,25-34,White,Unknown,62,FALSE
+2021,Rape,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2021,Rape,Female,35-44,Black or African American,Not Hispanic or Latino,69,FALSE
+2021,Rape,Female,35-44,Black or African American,Unknown,,TRUE
+2021,Rape,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2021,Rape,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,35-44,Unknown,Unknown,,TRUE
+2021,Rape,Female,35-44,White,Hispanic or Latino,14,FALSE
+2021,Rape,Female,35-44,White,Not Hispanic or Latino,122,FALSE
+2021,Rape,Female,35-44,White,Unknown,49,FALSE
+2021,Rape,Female,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,45-54,Black or African American,Not Hispanic or Latino,38,FALSE
+2021,Rape,Female,45-54,Black or African American,Unknown,,TRUE
+2021,Rape,Female,45-54,Unknown,Unknown,,TRUE
+2021,Rape,Female,45-54,White,Hispanic or Latino,13,FALSE
+2021,Rape,Female,45-54,White,Not Hispanic or Latino,56,FALSE
+2021,Rape,Female,45-54,White,Unknown,10,FALSE
+2021,Rape,Female,55-64,Black or African American,Not Hispanic or Latino,39,FALSE
+2021,Rape,Female,55-64,Black or African American,Unknown,,TRUE
+2021,Rape,Female,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,55-64,Unknown,Unknown,,TRUE
+2021,Rape,Female,55-64,White,Hispanic or Latino,,TRUE
+2021,Rape,Female,55-64,White,Not Hispanic or Latino,24,FALSE
+2021,Rape,Female,55-64,White,Unknown,,TRUE
+2021,Rape,Female,65+,Black or African American,Not Hispanic or Latino,22,FALSE
+2021,Rape,Female,65+,Black or African American,Unknown,,TRUE
+2021,Rape,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,65+,Unknown,Unknown,,TRUE
+2021,Rape,Female,65+,White,Hispanic or Latino,,TRUE
+2021,Rape,Female,65+,White,Not Hispanic or Latino,13,FALSE
+2021,Rape,Female,65+,White,Unknown,,TRUE
+2021,Rape,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2021,Rape,Female,Under 18,Asian,Unknown,,TRUE
+2021,Rape,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2021,Rape,Female,Under 18,Black or African American,Not Hispanic or Latino,188,FALSE
+2021,Rape,Female,Under 18,Black or African American,Unknown,54,FALSE
+2021,Rape,Female,Under 18,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2021,Rape,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2021,Rape,Female,Under 18,Unknown,Not Hispanic or Latino,20,FALSE
+2021,Rape,Female,Under 18,Unknown,Unknown,52,FALSE
+2021,Rape,Female,Under 18,White,Hispanic or Latino,116,FALSE
+2021,Rape,Female,Under 18,White,Not Hispanic or Latino,363,FALSE
+2021,Rape,Female,Under 18,White,Unknown,182,FALSE
+2021,Rape,Male,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,18-24,White,Hispanic or Latino,,TRUE
+2021,Rape,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,18-24,White,Unknown,,TRUE
+2021,Rape,Male,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,25-34,Black or African American,Unknown,,TRUE
+2021,Rape,Male,25-34,Unknown,Hispanic or Latino,,TRUE
+2021,Rape,Male,25-34,Unknown,Unknown,,TRUE
+2021,Rape,Male,25-34,White,Hispanic or Latino,,TRUE
+2021,Rape,Male,25-34,White,Not Hispanic or Latino,13,FALSE
+2021,Rape,Male,25-34,White,Unknown,,TRUE
+2021,Rape,Male,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,35-44,White,Hispanic or Latino,,TRUE
+2021,Rape,Male,35-44,White,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,45-54,Black or African American,Unknown,,TRUE
+2021,Rape,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2021,Rape,Male,Under 18,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2021,Rape,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2021,Rape,Male,Under 18,Black or African American,Not Hispanic or Latino,16,FALSE
+2021,Rape,Male,Under 18,Black or African American,Unknown,10,FALSE
+2021,Rape,Male,Under 18,Unknown,Unknown,,TRUE
+2021,Rape,Male,Under 18,White,Hispanic or Latino,,TRUE
+2021,Rape,Male,Under 18,White,Not Hispanic or Latino,42,FALSE
+2021,Rape,Male,Under 18,White,Unknown,21,FALSE
+2022,Aggravated assault,Female,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,18-24,Asian,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,18-24,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,18-24,Asian,Unknown,,TRUE
+2022,Aggravated assault,Female,18-24,Black or African American,Hispanic or Latino,10,FALSE
+2022,Aggravated assault,Female,18-24,Black or African American,Not Hispanic or Latino,673,FALSE
+2022,Aggravated assault,Female,18-24,Black or African American,Unknown,106,FALSE
+2022,Aggravated assault,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,18-24,Unknown,Unknown,15,FALSE
+2022,Aggravated assault,Female,18-24,White,Hispanic or Latino,160,FALSE
+2022,Aggravated assault,Female,18-24,White,Not Hispanic or Latino,291,FALSE
+2022,Aggravated assault,Female,18-24,White,Unknown,104,FALSE
+2022,Aggravated assault,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,25-34,Asian,Unknown,,TRUE
+2022,Aggravated assault,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,25-34,Black or African American,Not Hispanic or Latino,939,FALSE
+2022,Aggravated assault,Female,25-34,Black or African American,Unknown,152,FALSE
+2022,Aggravated assault,Female,25-34,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,25-34,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,25-34,Unknown,Not Hispanic or Latino,10,FALSE
+2022,Aggravated assault,Female,25-34,Unknown,Unknown,13,FALSE
+2022,Aggravated assault,Female,25-34,White,Hispanic or Latino,200,FALSE
+2022,Aggravated assault,Female,25-34,White,Not Hispanic or Latino,488,FALSE
+2022,Aggravated assault,Female,25-34,White,Unknown,144,FALSE
+2022,Aggravated assault,Female,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,35-44,Asian,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,35-44,Asian,Unknown,,TRUE
+2022,Aggravated assault,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,35-44,Black or African American,Not Hispanic or Latino,516,FALSE
+2022,Aggravated assault,Female,35-44,Black or African American,Unknown,72,FALSE
+2022,Aggravated assault,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,35-44,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Female,35-44,White,Hispanic or Latino,131,FALSE
+2022,Aggravated assault,Female,35-44,White,Not Hispanic or Latino,450,FALSE
+2022,Aggravated assault,Female,35-44,White,Unknown,128,FALSE
+2022,Aggravated assault,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,45-54,Black or African American,Not Hispanic or Latino,225,FALSE
+2022,Aggravated assault,Female,45-54,Black or African American,Unknown,36,FALSE
+2022,Aggravated assault,Female,45-54,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,45-54,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Female,45-54,White,Hispanic or Latino,54,FALSE
+2022,Aggravated assault,Female,45-54,White,Not Hispanic or Latino,219,FALSE
+2022,Aggravated assault,Female,45-54,White,Unknown,84,FALSE
+2022,Aggravated assault,Female,55-64,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,55-64,Asian,Unknown,,TRUE
+2022,Aggravated assault,Female,55-64,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,55-64,Black or African American,Not Hispanic or Latino,121,FALSE
+2022,Aggravated assault,Female,55-64,Black or African American,Unknown,23,FALSE
+2022,Aggravated assault,Female,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,55-64,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Female,55-64,White,Hispanic or Latino,23,FALSE
+2022,Aggravated assault,Female,55-64,White,Not Hispanic or Latino,128,FALSE
+2022,Aggravated assault,Female,55-64,White,Unknown,31,FALSE
+2022,Aggravated assault,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,65+,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,65+,Black or African American,Not Hispanic or Latino,83,FALSE
+2022,Aggravated assault,Female,65+,Black or African American,Unknown,10,FALSE
+2022,Aggravated assault,Female,65+,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,65+,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Female,65+,White,Hispanic or Latino,21,FALSE
+2022,Aggravated assault,Female,65+,White,Not Hispanic or Latino,107,FALSE
+2022,Aggravated assault,Female,65+,White,Unknown,28,FALSE
+2022,Aggravated assault,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,Under 18,Asian,Unknown,,TRUE
+2022,Aggravated assault,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,Under 18,Black or African American,Not Hispanic or Latino,360,FALSE
+2022,Aggravated assault,Female,Under 18,Black or African American,Unknown,91,FALSE
+2022,Aggravated assault,Female,Under 18,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Female,Under 18,Unknown,Unknown,17,FALSE
+2022,Aggravated assault,Female,Under 18,White,Hispanic or Latino,91,FALSE
+2022,Aggravated assault,Female,Under 18,White,Not Hispanic or Latino,150,FALSE
+2022,Aggravated assault,Female,Under 18,White,Unknown,64,FALSE
+2022,Aggravated assault,Male,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,18-24,American Indian or Alaska Native,Unknown,,TRUE
+2022,Aggravated assault,Male,18-24,Asian,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,18-24,Asian,Not Hispanic or Latino,14,FALSE
+2022,Aggravated assault,Male,18-24,Asian,Unknown,,TRUE
+2022,Aggravated assault,Male,18-24,Black or African American,Hispanic or Latino,10,FALSE
+2022,Aggravated assault,Male,18-24,Black or African American,Not Hispanic or Latino,817,FALSE
+2022,Aggravated assault,Male,18-24,Black or African American,Unknown,96,FALSE
+2022,Aggravated assault,Male,18-24,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,18-24,Unknown,Unknown,15,FALSE
+2022,Aggravated assault,Male,18-24,White,Hispanic or Latino,288,FALSE
+2022,Aggravated assault,Male,18-24,White,Not Hispanic or Latino,242,FALSE
+2022,Aggravated assault,Male,18-24,White,Unknown,101,FALSE
+2022,Aggravated assault,Male,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,25-34,Asian,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,25-34,Asian,Not Hispanic or Latino,21,FALSE
+2022,Aggravated assault,Male,25-34,Asian,Unknown,,TRUE
+2022,Aggravated assault,Male,25-34,Black or African American,Hispanic or Latino,13,FALSE
+2022,Aggravated assault,Male,25-34,Black or African American,Not Hispanic or Latino,1089,FALSE
+2022,Aggravated assault,Male,25-34,Black or African American,Unknown,129,FALSE
+2022,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,25-34,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,25-34,Unknown,Unknown,18,FALSE
+2022,Aggravated assault,Male,25-34,White,Hispanic or Latino,326,FALSE
+2022,Aggravated assault,Male,25-34,White,Not Hispanic or Latino,495,FALSE
+2022,Aggravated assault,Male,25-34,White,Unknown,158,FALSE
+2022,Aggravated assault,Male,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,35-44,Asian,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,35-44,Asian,Not Hispanic or Latino,14,FALSE
+2022,Aggravated assault,Male,35-44,Asian,Unknown,,TRUE
+2022,Aggravated assault,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,35-44,Black or African American,Not Hispanic or Latino,619,FALSE
+2022,Aggravated assault,Male,35-44,Black or African American,Unknown,90,FALSE
+2022,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,35-44,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,35-44,Unknown,Unknown,12,FALSE
+2022,Aggravated assault,Male,35-44,White,Hispanic or Latino,216,FALSE
+2022,Aggravated assault,Male,35-44,White,Not Hispanic or Latino,374,FALSE
+2022,Aggravated assault,Male,35-44,White,Unknown,158,FALSE
+2022,Aggravated assault,Male,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,45-54,Black or African American,Not Hispanic or Latino,324,FALSE
+2022,Aggravated assault,Male,45-54,Black or African American,Unknown,42,FALSE
+2022,Aggravated assault,Male,45-54,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,45-54,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Male,45-54,White,Hispanic or Latino,135,FALSE
+2022,Aggravated assault,Male,45-54,White,Not Hispanic or Latino,279,FALSE
+2022,Aggravated assault,Male,45-54,White,Unknown,118,FALSE
+2022,Aggravated assault,Male,55-64,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,55-64,Asian,Unknown,,TRUE
+2022,Aggravated assault,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,55-64,Black or African American,Not Hispanic or Latino,240,FALSE
+2022,Aggravated assault,Male,55-64,Black or African American,Unknown,36,FALSE
+2022,Aggravated assault,Male,55-64,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,55-64,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Male,55-64,White,Hispanic or Latino,58,FALSE
+2022,Aggravated assault,Male,55-64,White,Not Hispanic or Latino,205,FALSE
+2022,Aggravated assault,Male,55-64,White,Unknown,63,FALSE
+2022,Aggravated assault,Male,65+,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,65+,Asian,Not Hispanic or Latino,13,FALSE
+2022,Aggravated assault,Male,65+,Black or African American,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,65+,Black or African American,Not Hispanic or Latino,108,FALSE
+2022,Aggravated assault,Male,65+,Black or African American,Unknown,10,FALSE
+2022,Aggravated assault,Male,65+,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,65+,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Male,65+,White,Hispanic or Latino,25,FALSE
+2022,Aggravated assault,Male,65+,White,Not Hispanic or Latino,139,FALSE
+2022,Aggravated assault,Male,65+,White,Unknown,32,FALSE
+2022,Aggravated assault,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,Under 18,Asian,Unknown,,TRUE
+2022,Aggravated assault,Male,Under 18,Black or African American,Hispanic or Latino,11,FALSE
+2022,Aggravated assault,Male,Under 18,Black or African American,Not Hispanic or Latino,598,FALSE
+2022,Aggravated assault,Male,Under 18,Black or African American,Unknown,148,FALSE
+2022,Aggravated assault,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Male,Under 18,Unknown,Unknown,37,FALSE
+2022,Aggravated assault,Male,Under 18,White,Hispanic or Latino,164,FALSE
+2022,Aggravated assault,Male,Under 18,White,Not Hispanic or Latino,232,FALSE
+2022,Aggravated assault,Male,Under 18,White,Unknown,130,FALSE
+2022,Aggravated assault,Unknown,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,18-24,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Unknown,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,25-34,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Unknown,25-34,White,Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,35-44,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Unknown,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,45-54,Black or African American,Unknown,,TRUE
+2022,Aggravated assault,Unknown,45-54,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Unknown,55-64,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Unknown,65+,Unknown,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,65+,Unknown,Unknown,,TRUE
+2022,Aggravated assault,Unknown,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Aggravated assault,Unknown,Under 18,Unknown,Not Hispanic or Latino,13,FALSE
+2022,Aggravated assault,Unknown,Under 18,Unknown,Unknown,129,FALSE
+2022,Aggravated assault,Unknown,Under 18,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Not Hispanic or Latino,14,FALSE
+2022,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,18-24,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Not Hispanic or Latino,29,FALSE
+2022,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,25-34,Unknown,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,25-34,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,25-34,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,25-34,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Not Hispanic or Latino,13,FALSE
+2022,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,35-44,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,35-44,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,45-54,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,45-54,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,55-64,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,65+,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,65+,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,65+,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Not Hispanic or Latino,11,FALSE
+2022,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,Under 18,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,Under 18,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Female,Under 18,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,18-24,Asian,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Not Hispanic or Latino,115,FALSE
+2022,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,18-24,White,Hispanic or Latino,28,FALSE
+2022,Murder and nonnegligent manslaughter,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,18-24,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Not Hispanic or Latino,185,FALSE
+2022,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Unknown,16,FALSE
+2022,Murder and nonnegligent manslaughter,Male,25-34,Unknown,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,25-34,White,Hispanic or Latino,33,FALSE
+2022,Murder and nonnegligent manslaughter,Male,25-34,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,25-34,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,35-44,Asian,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Not Hispanic or Latino,98,FALSE
+2022,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,35-44,White,Hispanic or Latino,20,FALSE
+2022,Murder and nonnegligent manslaughter,Male,35-44,White,Not Hispanic or Latino,16,FALSE
+2022,Murder and nonnegligent manslaughter,Male,35-44,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Not Hispanic or Latino,28,FALSE
+2022,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,45-54,Unknown,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,45-54,White,Hispanic or Latino,11,FALSE
+2022,Murder and nonnegligent manslaughter,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,45-54,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Not Hispanic or Latino,19,FALSE
+2022,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,55-64,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,55-64,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,65+,White,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,65+,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,65+,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Not Hispanic or Latino,43,FALSE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,Unknown,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,White,Hispanic or Latino,11,FALSE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,White,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Male,Under 18,White,Unknown,,TRUE
+2022,Murder and nonnegligent manslaughter,Unknown,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Unknown,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Unknown,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Murder and nonnegligent manslaughter,Unknown,Under 18,Unknown,Unknown,,TRUE
+2022,Rape,Female,18-24,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2022,Rape,Female,18-24,Asian,Not Hispanic or Latino,12,FALSE
+2022,Rape,Female,18-24,Asian,Unknown,,TRUE
+2022,Rape,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2022,Rape,Female,18-24,Black or African American,Not Hispanic or Latino,229,FALSE
+2022,Rape,Female,18-24,Black or African American,Unknown,47,FALSE
+2022,Rape,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2022,Rape,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,18-24,Unknown,Unknown,41,FALSE
+2022,Rape,Female,18-24,White,Hispanic or Latino,116,FALSE
+2022,Rape,Female,18-24,White,Not Hispanic or Latino,349,FALSE
+2022,Rape,Female,18-24,White,Unknown,136,FALSE
+2022,Rape,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,25-34,Asian,Not Hispanic or Latino,14,FALSE
+2022,Rape,Female,25-34,Asian,Unknown,,TRUE
+2022,Rape,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2022,Rape,Female,25-34,Black or African American,Not Hispanic or Latino,215,FALSE
+2022,Rape,Female,25-34,Black or African American,Unknown,29,FALSE
+2022,Rape,Female,25-34,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2022,Rape,Female,25-34,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2022,Rape,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2022,Rape,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,25-34,Unknown,Unknown,22,FALSE
+2022,Rape,Female,25-34,White,Hispanic or Latino,99,FALSE
+2022,Rape,Female,25-34,White,Not Hispanic or Latino,292,FALSE
+2022,Rape,Female,25-34,White,Unknown,85,FALSE
+2022,Rape,Female,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2022,Rape,Female,35-44,Black or African American,Not Hispanic or Latino,97,FALSE
+2022,Rape,Female,35-44,Black or African American,Unknown,14,FALSE
+2022,Rape,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2022,Rape,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,35-44,Unknown,Unknown,16,FALSE
+2022,Rape,Female,35-44,White,Hispanic or Latino,51,FALSE
+2022,Rape,Female,35-44,White,Not Hispanic or Latino,166,FALSE
+2022,Rape,Female,35-44,White,Unknown,56,FALSE
+2022,Rape,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,45-54,Asian,Unknown,,TRUE
+2022,Rape,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2022,Rape,Female,45-54,Black or African American,Not Hispanic or Latino,70,FALSE
+2022,Rape,Female,45-54,Black or African American,Unknown,,TRUE
+2022,Rape,Female,45-54,Unknown,Hispanic or Latino,,TRUE
+2022,Rape,Female,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,45-54,Unknown,Unknown,,TRUE
+2022,Rape,Female,45-54,White,Hispanic or Latino,29,FALSE
+2022,Rape,Female,45-54,White,Not Hispanic or Latino,92,FALSE
+2022,Rape,Female,45-54,White,Unknown,32,FALSE
+2022,Rape,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,55-64,Black or African American,Not Hispanic or Latino,46,FALSE
+2022,Rape,Female,55-64,Black or African American,Unknown,17,FALSE
+2022,Rape,Female,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,55-64,Unknown,Unknown,,TRUE
+2022,Rape,Female,55-64,White,Hispanic or Latino,,TRUE
+2022,Rape,Female,55-64,White,Not Hispanic or Latino,55,FALSE
+2022,Rape,Female,55-64,White,Unknown,10,FALSE
+2022,Rape,Female,65+,Black or African American,Not Hispanic or Latino,27,FALSE
+2022,Rape,Female,65+,Black or African American,Unknown,,TRUE
+2022,Rape,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,65+,Unknown,Unknown,,TRUE
+2022,Rape,Female,65+,White,Hispanic or Latino,,TRUE
+2022,Rape,Female,65+,White,Not Hispanic or Latino,34,FALSE
+2022,Rape,Female,65+,White,Unknown,,TRUE
+2022,Rape,Female,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,Under 18,American Indian or Alaska Native,Unknown,,TRUE
+2022,Rape,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2022,Rape,Female,Under 18,Asian,Unknown,,TRUE
+2022,Rape,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2022,Rape,Female,Under 18,Black or African American,Not Hispanic or Latino,351,FALSE
+2022,Rape,Female,Under 18,Black or African American,Unknown,87,FALSE
+2022,Rape,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2022,Rape,Female,Under 18,Unknown,Not Hispanic or Latino,21,FALSE
+2022,Rape,Female,Under 18,Unknown,Unknown,93,FALSE
+2022,Rape,Female,Under 18,White,Hispanic or Latino,229,FALSE
+2022,Rape,Female,Under 18,White,Not Hispanic or Latino,544,FALSE
+2022,Rape,Female,Under 18,White,Unknown,315,FALSE
+2022,Rape,Male,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,18-24,Black or African American,Unknown,,TRUE
+2022,Rape,Male,18-24,Unknown,Unknown,,TRUE
+2022,Rape,Male,18-24,White,Hispanic or Latino,,TRUE
+2022,Rape,Male,18-24,White,Not Hispanic or Latino,19,FALSE
+2022,Rape,Male,18-24,White,Unknown,,TRUE
+2022,Rape,Male,25-34,Black or African American,Not Hispanic or Latino,10,FALSE
+2022,Rape,Male,25-34,Black or African American,Unknown,,TRUE
+2022,Rape,Male,25-34,Unknown,Hispanic or Latino,,TRUE
+2022,Rape,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,25-34,Unknown,Unknown,,TRUE
+2022,Rape,Male,25-34,White,Hispanic or Latino,,TRUE
+2022,Rape,Male,25-34,White,Not Hispanic or Latino,20,FALSE
+2022,Rape,Male,25-34,White,Unknown,,TRUE
+2022,Rape,Male,35-44,Black or African American,Not Hispanic or Latino,15,FALSE
+2022,Rape,Male,35-44,Black or African American,Unknown,,TRUE
+2022,Rape,Male,35-44,Unknown,Unknown,,TRUE
+2022,Rape,Male,35-44,White,Hispanic or Latino,,TRUE
+2022,Rape,Male,35-44,White,Not Hispanic or Latino,13,FALSE
+2022,Rape,Male,35-44,White,Unknown,,TRUE
+2022,Rape,Male,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,45-54,White,Unknown,,TRUE
+2022,Rape,Male,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,65+,White,Hispanic or Latino,,TRUE
+2022,Rape,Male,65+,White,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,65+,White,Unknown,,TRUE
+2022,Rape,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2022,Rape,Male,Under 18,Black or African American,Not Hispanic or Latino,51,FALSE
+2022,Rape,Male,Under 18,Black or African American,Unknown,,TRUE
+2022,Rape,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2022,Rape,Male,Under 18,Unknown,Unknown,,TRUE
+2022,Rape,Male,Under 18,White,Hispanic or Latino,11,FALSE
+2022,Rape,Male,Under 18,White,Not Hispanic or Latino,52,FALSE
+2022,Rape,Male,Under 18,White,Unknown,35,FALSE
+2023,Aggravated assault,Female,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Black or African American,Not Hispanic or Latino,721,FALSE
+2023,Aggravated assault,Female,18-24,Black or African American,Unknown,164,FALSE
+2023,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2023,Aggravated assault,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,18-24,Unknown,Unknown,15,FALSE
+2023,Aggravated assault,Female,18-24,White,Hispanic or Latino,216,FALSE
+2023,Aggravated assault,Female,18-24,White,Not Hispanic or Latino,319,FALSE
+2023,Aggravated assault,Female,18-24,White,Unknown,124,FALSE
+2023,Aggravated assault,Female,25-34,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,25-34,Asian,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,25-34,Black or African American,Not Hispanic or Latino,974,FALSE
+2023,Aggravated assault,Female,25-34,Black or African American,Unknown,172,FALSE
+2023,Aggravated assault,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,25-34,Unknown,Unknown,14,FALSE
+2023,Aggravated assault,Female,25-34,White,Hispanic or Latino,282,FALSE
+2023,Aggravated assault,Female,25-34,White,Not Hispanic or Latino,573,FALSE
+2023,Aggravated assault,Female,25-34,White,Unknown,214,FALSE
+2023,Aggravated assault,Female,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,35-44,Asian,Not Hispanic or Latino,15,FALSE
+2023,Aggravated assault,Female,35-44,Asian,Unknown,,TRUE
+2023,Aggravated assault,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,35-44,Black or African American,Not Hispanic or Latino,506,FALSE
+2023,Aggravated assault,Female,35-44,Black or African American,Unknown,114,FALSE
+2023,Aggravated assault,Female,35-44,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,35-44,Unknown,Unknown,11,FALSE
+2023,Aggravated assault,Female,35-44,White,Hispanic or Latino,169,FALSE
+2023,Aggravated assault,Female,35-44,White,Not Hispanic or Latino,539,FALSE
+2023,Aggravated assault,Female,35-44,White,Unknown,153,FALSE
+2023,Aggravated assault,Female,45-54,Asian,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,45-54,Asian,Unknown,,TRUE
+2023,Aggravated assault,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,45-54,Black or African American,Not Hispanic or Latino,234,FALSE
+2023,Aggravated assault,Female,45-54,Black or African American,Unknown,51,FALSE
+2023,Aggravated assault,Female,45-54,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,45-54,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Female,45-54,White,Hispanic or Latino,91,FALSE
+2023,Aggravated assault,Female,45-54,White,Not Hispanic or Latino,249,FALSE
+2023,Aggravated assault,Female,45-54,White,Unknown,89,FALSE
+2023,Aggravated assault,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,55-64,Asian,Unknown,,TRUE
+2023,Aggravated assault,Female,55-64,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,55-64,Black or African American,Not Hispanic or Latino,121,FALSE
+2023,Aggravated assault,Female,55-64,Black or African American,Unknown,25,FALSE
+2023,Aggravated assault,Female,55-64,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2023,Aggravated assault,Female,55-64,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,55-64,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Female,55-64,White,Hispanic or Latino,33,FALSE
+2023,Aggravated assault,Female,55-64,White,Not Hispanic or Latino,125,FALSE
+2023,Aggravated assault,Female,55-64,White,Unknown,49,FALSE
+2023,Aggravated assault,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,65+,Black or African American,Not Hispanic or Latino,81,FALSE
+2023,Aggravated assault,Female,65+,Black or African American,Unknown,16,FALSE
+2023,Aggravated assault,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,65+,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Female,65+,White,Hispanic or Latino,30,FALSE
+2023,Aggravated assault,Female,65+,White,Not Hispanic or Latino,103,FALSE
+2023,Aggravated assault,Female,65+,White,Unknown,46,FALSE
+2023,Aggravated assault,Female,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,Under 18,Asian,Unknown,,TRUE
+2023,Aggravated assault,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,Under 18,Black or African American,Not Hispanic or Latino,347,FALSE
+2023,Aggravated assault,Female,Under 18,Black or African American,Unknown,105,FALSE
+2023,Aggravated assault,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Female,Under 18,Unknown,Unknown,12,FALSE
+2023,Aggravated assault,Female,Under 18,White,Hispanic or Latino,138,FALSE
+2023,Aggravated assault,Female,Under 18,White,Not Hispanic or Latino,167,FALSE
+2023,Aggravated assault,Female,Under 18,White,Unknown,78,FALSE
+2023,Aggravated assault,Male,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,18-24,American Indian or Alaska Native,Unknown,,TRUE
+2023,Aggravated assault,Male,18-24,Asian,Not Hispanic or Latino,13,FALSE
+2023,Aggravated assault,Male,18-24,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,18-24,Black or African American,Hispanic or Latino,15,FALSE
+2023,Aggravated assault,Male,18-24,Black or African American,Not Hispanic or Latino,624,FALSE
+2023,Aggravated assault,Male,18-24,Black or African American,Unknown,117,FALSE
+2023,Aggravated assault,Male,18-24,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,18-24,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,18-24,Unknown,Unknown,16,FALSE
+2023,Aggravated assault,Male,18-24,White,Hispanic or Latino,354,FALSE
+2023,Aggravated assault,Male,18-24,White,Not Hispanic or Latino,283,FALSE
+2023,Aggravated assault,Male,18-24,White,Unknown,152,FALSE
+2023,Aggravated assault,Male,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,25-34,American Indian or Alaska Native,Unknown,,TRUE
+2023,Aggravated assault,Male,25-34,Asian,Not Hispanic or Latino,28,FALSE
+2023,Aggravated assault,Male,25-34,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,25-34,Black or African American,Hispanic or Latino,15,FALSE
+2023,Aggravated assault,Male,25-34,Black or African American,Not Hispanic or Latino,979,FALSE
+2023,Aggravated assault,Male,25-34,Black or African American,Unknown,160,FALSE
+2023,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,25-34,Unknown,Hispanic or Latino,12,FALSE
+2023,Aggravated assault,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,25-34,Unknown,Unknown,24,FALSE
+2023,Aggravated assault,Male,25-34,White,Hispanic or Latino,415,FALSE
+2023,Aggravated assault,Male,25-34,White,Not Hispanic or Latino,516,FALSE
+2023,Aggravated assault,Male,25-34,White,Unknown,248,FALSE
+2023,Aggravated assault,Male,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,American Indian or Alaska Native,Unknown,,TRUE
+2023,Aggravated assault,Male,35-44,Asian,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,Asian,Not Hispanic or Latino,16,FALSE
+2023,Aggravated assault,Male,35-44,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,Black or African American,Not Hispanic or Latino,670,FALSE
+2023,Aggravated assault,Male,35-44,Black or African American,Unknown,82,FALSE
+2023,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,35-44,Unknown,Unknown,20,FALSE
+2023,Aggravated assault,Male,35-44,White,Hispanic or Latino,298,FALSE
+2023,Aggravated assault,Male,35-44,White,Not Hispanic or Latino,472,FALSE
+2023,Aggravated assault,Male,35-44,White,Unknown,201,FALSE
+2023,Aggravated assault,Male,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,45-54,American Indian or Alaska Native,Unknown,,TRUE
+2023,Aggravated assault,Male,45-54,Asian,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,45-54,Asian,Not Hispanic or Latino,12,FALSE
+2023,Aggravated assault,Male,45-54,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,45-54,Black or African American,Not Hispanic or Latino,327,FALSE
+2023,Aggravated assault,Male,45-54,Black or African American,Unknown,58,FALSE
+2023,Aggravated assault,Male,45-54,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2023,Aggravated assault,Male,45-54,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,45-54,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Male,45-54,White,Hispanic or Latino,130,FALSE
+2023,Aggravated assault,Male,45-54,White,Not Hispanic or Latino,339,FALSE
+2023,Aggravated assault,Male,45-54,White,Unknown,127,FALSE
+2023,Aggravated assault,Male,55-64,American Indian or Alaska Native,Unknown,,TRUE
+2023,Aggravated assault,Male,55-64,Asian,Not Hispanic or Latino,10,FALSE
+2023,Aggravated assault,Male,55-64,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,55-64,Black or African American,Not Hispanic or Latino,197,FALSE
+2023,Aggravated assault,Male,55-64,Black or African American,Unknown,39,FALSE
+2023,Aggravated assault,Male,55-64,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,55-64,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,55-64,Unknown,Unknown,11,FALSE
+2023,Aggravated assault,Male,55-64,White,Hispanic or Latino,59,FALSE
+2023,Aggravated assault,Male,55-64,White,Not Hispanic or Latino,223,FALSE
+2023,Aggravated assault,Male,55-64,White,Unknown,88,FALSE
+2023,Aggravated assault,Male,65+,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,65+,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,65+,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,65+,Black or African American,Not Hispanic or Latino,123,FALSE
+2023,Aggravated assault,Male,65+,Black or African American,Unknown,13,FALSE
+2023,Aggravated assault,Male,65+,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,65+,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Male,65+,White,Hispanic or Latino,35,FALSE
+2023,Aggravated assault,Male,65+,White,Not Hispanic or Latino,143,FALSE
+2023,Aggravated assault,Male,65+,White,Unknown,48,FALSE
+2023,Aggravated assault,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,Under 18,Asian,Unknown,,TRUE
+2023,Aggravated assault,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,Under 18,Black or African American,Not Hispanic or Latino,563,FALSE
+2023,Aggravated assault,Male,Under 18,Black or African American,Unknown,153,FALSE
+2023,Aggravated assault,Male,Under 18,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,Under 18,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2023,Aggravated assault,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Male,Under 18,Unknown,Unknown,25,FALSE
+2023,Aggravated assault,Male,Under 18,White,Hispanic or Latino,204,FALSE
+2023,Aggravated assault,Male,Under 18,White,Not Hispanic or Latino,306,FALSE
+2023,Aggravated assault,Male,Under 18,White,Unknown,149,FALSE
+2023,Aggravated assault,Unknown,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Unknown,18-24,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Unknown,18-24,White,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Unknown,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Unknown,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Unknown,25-34,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Unknown,35-44,White,Hispanic or Latino,,TRUE
+2023,Aggravated assault,Unknown,45-54,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Unknown,55-64,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Unknown,65+,Unknown,Not Hispanic or Latino,,TRUE
+2023,Aggravated assault,Unknown,65+,Unknown,Unknown,,TRUE
+2023,Aggravated assault,Unknown,Under 18,Unknown,Unknown,139,FALSE
+2023,Aggravated assault,Unknown,Under 18,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,18-24,Asian,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Not Hispanic or Latino,14,FALSE
+2023,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,18-24,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,18-24,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Not Hispanic or Latino,12,FALSE
+2023,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,25-34,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,25-34,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,25-34,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Not Hispanic or Latino,13,FALSE
+2023,Murder and nonnegligent manslaughter,Female,35-44,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,35-44,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,45-54,Asian,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,45-54,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,45-54,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,45-54,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,55-64,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,55-64,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,55-64,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,65+,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Not Hispanic or Latino,10,FALSE
+2023,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,Under 18,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Female,Under 18,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,18-24,Asian,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Not Hispanic or Latino,102,FALSE
+2023,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Unknown,15,FALSE
+2023,Murder and nonnegligent manslaughter,Male,18-24,White,Hispanic or Latino,33,FALSE
+2023,Murder and nonnegligent manslaughter,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,18-24,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Not Hispanic or Latino,156,FALSE
+2023,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Unknown,16,FALSE
+2023,Murder and nonnegligent manslaughter,Male,25-34,White,Hispanic or Latino,28,FALSE
+2023,Murder and nonnegligent manslaughter,Male,25-34,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Not Hispanic or Latino,68,FALSE
+2023,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,35-44,Unknown,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,35-44,White,Hispanic or Latino,13,FALSE
+2023,Murder and nonnegligent manslaughter,Male,35-44,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,35-44,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Not Hispanic or Latino,45,FALSE
+2023,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,Unknown,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,Unknown,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,45-54,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Not Hispanic or Latino,12,FALSE
+2023,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,55-64,White,Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,55-64,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,65+,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,65+,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Not Hispanic or Latino,48,FALSE
+2023,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,Under 18,White,Hispanic or Latino,11,FALSE
+2023,Murder and nonnegligent manslaughter,Male,Under 18,White,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Male,Under 18,White,Unknown,,TRUE
+2023,Murder and nonnegligent manslaughter,Unknown,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Murder and nonnegligent manslaughter,Unknown,Under 18,Unknown,Unknown,,TRUE
+2023,Rape,Female,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,18-24,Asian,Not Hispanic or Latino,21,FALSE
+2023,Rape,Female,18-24,Asian,Unknown,,TRUE
+2023,Rape,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2023,Rape,Female,18-24,Black or African American,Not Hispanic or Latino,258,FALSE
+2023,Rape,Female,18-24,Black or African American,Unknown,51,FALSE
+2023,Rape,Female,18-24,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2023,Rape,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2023,Rape,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,18-24,Unknown,Unknown,46,FALSE
+2023,Rape,Female,18-24,White,Hispanic or Latino,121,FALSE
+2023,Rape,Female,18-24,White,Not Hispanic or Latino,322,FALSE
+2023,Rape,Female,18-24,White,Unknown,146,FALSE
+2023,Rape,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,25-34,Asian,Not Hispanic or Latino,22,FALSE
+2023,Rape,Female,25-34,Asian,Unknown,,TRUE
+2023,Rape,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2023,Rape,Female,25-34,Black or African American,Not Hispanic or Latino,267,FALSE
+2023,Rape,Female,25-34,Black or African American,Unknown,37,FALSE
+2023,Rape,Female,25-34,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2023,Rape,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2023,Rape,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,25-34,Unknown,Unknown,30,FALSE
+2023,Rape,Female,25-34,White,Hispanic or Latino,112,FALSE
+2023,Rape,Female,25-34,White,Not Hispanic or Latino,253,FALSE
+2023,Rape,Female,25-34,White,Unknown,100,FALSE
+2023,Rape,Female,35-44,American Indian or Alaska Native,Unknown,,TRUE
+2023,Rape,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,35-44,Asian,Unknown,,TRUE
+2023,Rape,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2023,Rape,Female,35-44,Black or African American,Not Hispanic or Latino,127,FALSE
+2023,Rape,Female,35-44,Black or African American,Unknown,19,FALSE
+2023,Rape,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2023,Rape,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,35-44,Unknown,Unknown,15,FALSE
+2023,Rape,Female,35-44,White,Hispanic or Latino,59,FALSE
+2023,Rape,Female,35-44,White,Not Hispanic or Latino,209,FALSE
+2023,Rape,Female,35-44,White,Unknown,65,FALSE
+2023,Rape,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,45-54,Black or African American,Not Hispanic or Latino,70,FALSE
+2023,Rape,Female,45-54,Black or African American,Unknown,14,FALSE
+2023,Rape,Female,45-54,Unknown,Unknown,11,FALSE
+2023,Rape,Female,45-54,White,Hispanic or Latino,37,FALSE
+2023,Rape,Female,45-54,White,Not Hispanic or Latino,120,FALSE
+2023,Rape,Female,45-54,White,Unknown,42,FALSE
+2023,Rape,Female,55-64,Asian,Hispanic or Latino,,TRUE
+2023,Rape,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,55-64,Black or African American,Hispanic or Latino,,TRUE
+2023,Rape,Female,55-64,Black or African American,Not Hispanic or Latino,39,FALSE
+2023,Rape,Female,55-64,Black or African American,Unknown,,TRUE
+2023,Rape,Female,55-64,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2023,Rape,Female,55-64,Unknown,Unknown,,TRUE
+2023,Rape,Female,55-64,White,Hispanic or Latino,,TRUE
+2023,Rape,Female,55-64,White,Not Hispanic or Latino,37,FALSE
+2023,Rape,Female,55-64,White,Unknown,12,FALSE
+2023,Rape,Female,65+,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,65+,Asian,Unknown,,TRUE
+2023,Rape,Female,65+,Black or African American,Hispanic or Latino,,TRUE
+2023,Rape,Female,65+,Black or African American,Not Hispanic or Latino,30,FALSE
+2023,Rape,Female,65+,Black or African American,Unknown,,TRUE
+2023,Rape,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,65+,Unknown,Unknown,,TRUE
+2023,Rape,Female,65+,White,Hispanic or Latino,,TRUE
+2023,Rape,Female,65+,White,Not Hispanic or Latino,39,FALSE
+2023,Rape,Female,65+,White,Unknown,11,FALSE
+2023,Rape,Female,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2023,Rape,Female,Under 18,Asian,Unknown,,TRUE
+2023,Rape,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2023,Rape,Female,Under 18,Black or African American,Not Hispanic or Latino,288,FALSE
+2023,Rape,Female,Under 18,Black or African American,Unknown,114,FALSE
+2023,Rape,Female,Under 18,Unknown,Hispanic or Latino,16,FALSE
+2023,Rape,Female,Under 18,Unknown,Not Hispanic or Latino,19,FALSE
+2023,Rape,Female,Under 18,Unknown,Unknown,122,FALSE
+2023,Rape,Female,Under 18,White,Hispanic or Latino,255,FALSE
+2023,Rape,Female,Under 18,White,Not Hispanic or Latino,496,FALSE
+2023,Rape,Female,Under 18,White,Unknown,335,FALSE
+2023,Rape,Male,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,18-24,Asian,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,18-24,Black or African American,Not Hispanic or Latino,12,FALSE
+2023,Rape,Male,18-24,Black or African American,Unknown,,TRUE
+2023,Rape,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,18-24,White,Hispanic or Latino,11,FALSE
+2023,Rape,Male,18-24,White,Not Hispanic or Latino,16,FALSE
+2023,Rape,Male,18-24,White,Unknown,,TRUE
+2023,Rape,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,25-34,Black or African American,Not Hispanic or Latino,14,FALSE
+2023,Rape,Male,25-34,Black or African American,Unknown,,TRUE
+2023,Rape,Male,25-34,Unknown,Unknown,,TRUE
+2023,Rape,Male,25-34,White,Hispanic or Latino,,TRUE
+2023,Rape,Male,25-34,White,Not Hispanic or Latino,18,FALSE
+2023,Rape,Male,25-34,White,Unknown,,TRUE
+2023,Rape,Male,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,35-44,Black or African American,Unknown,,TRUE
+2023,Rape,Male,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,35-44,Unknown,Unknown,,TRUE
+2023,Rape,Male,35-44,White,Hispanic or Latino,,TRUE
+2023,Rape,Male,35-44,White,Not Hispanic or Latino,11,FALSE
+2023,Rape,Male,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,45-54,Unknown,Unknown,,TRUE
+2023,Rape,Male,45-54,White,Hispanic or Latino,,TRUE
+2023,Rape,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,45-54,White,Unknown,,TRUE
+2023,Rape,Male,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,65+,Black or African American,Unknown,,TRUE
+2023,Rape,Male,65+,White,Hispanic or Latino,,TRUE
+2023,Rape,Male,65+,White,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,65+,White,Unknown,,TRUE
+2023,Rape,Male,Under 18,Asian,Unknown,,TRUE
+2023,Rape,Male,Under 18,Black or African American,Not Hispanic or Latino,52,FALSE
+2023,Rape,Male,Under 18,Black or African American,Unknown,15,FALSE
+2023,Rape,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2023,Rape,Male,Under 18,Unknown,Unknown,,TRUE
+2023,Rape,Male,Under 18,White,Hispanic or Latino,23,FALSE
+2023,Rape,Male,Under 18,White,Not Hispanic or Latino,50,FALSE
+2023,Rape,Male,Under 18,White,Unknown,41,FALSE
+2024,Aggravated assault,Female,18-24,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,18-24,American Indian or Alaska Native,Unknown,,TRUE
+2024,Aggravated assault,Female,18-24,Asian,Not Hispanic or Latino,10,FALSE
+2024,Aggravated assault,Female,18-24,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,18-24,Black or African American,Not Hispanic or Latino,713,FALSE
+2024,Aggravated assault,Female,18-24,Black or African American,Unknown,136,FALSE
+2024,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,18-24,Unknown,Hispanic or Latino,10,FALSE
+2024,Aggravated assault,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,18-24,Unknown,Unknown,14,FALSE
+2024,Aggravated assault,Female,18-24,White,Hispanic or Latino,208,FALSE
+2024,Aggravated assault,Female,18-24,White,Not Hispanic or Latino,338,FALSE
+2024,Aggravated assault,Female,18-24,White,Unknown,130,FALSE
+2024,Aggravated assault,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,25-34,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,25-34,Black or African American,Not Hispanic or Latino,928,FALSE
+2024,Aggravated assault,Female,25-34,Black or African American,Unknown,178,FALSE
+2024,Aggravated assault,Female,25-34,Unknown,Hispanic or Latino,11,FALSE
+2024,Aggravated assault,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,25-34,Unknown,Unknown,17,FALSE
+2024,Aggravated assault,Female,25-34,White,Hispanic or Latino,291,FALSE
+2024,Aggravated assault,Female,25-34,White,Not Hispanic or Latino,531,FALSE
+2024,Aggravated assault,Female,25-34,White,Unknown,203,FALSE
+2024,Aggravated assault,Female,35-44,Asian,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,35-44,Asian,Not Hispanic or Latino,10,FALSE
+2024,Aggravated assault,Female,35-44,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,35-44,Black or African American,Not Hispanic or Latino,594,FALSE
+2024,Aggravated assault,Female,35-44,Black or African American,Unknown,111,FALSE
+2024,Aggravated assault,Female,35-44,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,35-44,Unknown,Unknown,10,FALSE
+2024,Aggravated assault,Female,35-44,White,Hispanic or Latino,194,FALSE
+2024,Aggravated assault,Female,35-44,White,Not Hispanic or Latino,545,FALSE
+2024,Aggravated assault,Female,35-44,White,Unknown,165,FALSE
+2024,Aggravated assault,Female,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,45-54,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,45-54,Black or African American,Not Hispanic or Latino,240,FALSE
+2024,Aggravated assault,Female,45-54,Black or African American,Unknown,44,FALSE
+2024,Aggravated assault,Female,45-54,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,45-54,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Female,45-54,White,Hispanic or Latino,110,FALSE
+2024,Aggravated assault,Female,45-54,White,Not Hispanic or Latino,264,FALSE
+2024,Aggravated assault,Female,45-54,White,Unknown,93,FALSE
+2024,Aggravated assault,Female,55-64,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,55-64,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,55-64,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,55-64,Black or African American,Not Hispanic or Latino,130,FALSE
+2024,Aggravated assault,Female,55-64,Black or African American,Unknown,17,FALSE
+2024,Aggravated assault,Female,55-64,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,55-64,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,55-64,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Female,55-64,White,Hispanic or Latino,41,FALSE
+2024,Aggravated assault,Female,55-64,White,Not Hispanic or Latino,166,FALSE
+2024,Aggravated assault,Female,55-64,White,Unknown,54,FALSE
+2024,Aggravated assault,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,65+,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,65+,Black or African American,Not Hispanic or Latino,119,FALSE
+2024,Aggravated assault,Female,65+,Black or African American,Unknown,15,FALSE
+2024,Aggravated assault,Female,65+,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Female,65+,White,Hispanic or Latino,30,FALSE
+2024,Aggravated assault,Female,65+,White,Not Hispanic or Latino,120,FALSE
+2024,Aggravated assault,Female,65+,White,Unknown,30,FALSE
+2024,Aggravated assault,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,Under 18,Asian,Unknown,,TRUE
+2024,Aggravated assault,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,Under 18,Black or African American,Not Hispanic or Latino,318,FALSE
+2024,Aggravated assault,Female,Under 18,Black or African American,Unknown,93,FALSE
+2024,Aggravated assault,Female,Under 18,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Female,Under 18,Unknown,Unknown,15,FALSE
+2024,Aggravated assault,Female,Under 18,White,Hispanic or Latino,108,FALSE
+2024,Aggravated assault,Female,Under 18,White,Not Hispanic or Latino,180,FALSE
+2024,Aggravated assault,Female,Under 18,White,Unknown,78,FALSE
+2024,Aggravated assault,Male,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,18-24,Asian,Not Hispanic or Latino,19,FALSE
+2024,Aggravated assault,Male,18-24,Asian,Unknown,,TRUE
+2024,Aggravated assault,Male,18-24,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,18-24,Black or African American,Not Hispanic or Latino,622,FALSE
+2024,Aggravated assault,Male,18-24,Black or African American,Unknown,121,FALSE
+2024,Aggravated assault,Male,18-24,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,18-24,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2024,Aggravated assault,Male,18-24,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,18-24,Unknown,Unknown,15,FALSE
+2024,Aggravated assault,Male,18-24,White,Hispanic or Latino,341,FALSE
+2024,Aggravated assault,Male,18-24,White,Not Hispanic or Latino,283,FALSE
+2024,Aggravated assault,Male,18-24,White,Unknown,158,FALSE
+2024,Aggravated assault,Male,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,25-34,American Indian or Alaska Native,Unknown,,TRUE
+2024,Aggravated assault,Male,25-34,Asian,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,25-34,Asian,Not Hispanic or Latino,18,FALSE
+2024,Aggravated assault,Male,25-34,Asian,Unknown,,TRUE
+2024,Aggravated assault,Male,25-34,Black or African American,Hispanic or Latino,13,FALSE
+2024,Aggravated assault,Male,25-34,Black or African American,Not Hispanic or Latino,957,FALSE
+2024,Aggravated assault,Male,25-34,Black or African American,Unknown,144,FALSE
+2024,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,25-34,Unknown,Hispanic or Latino,11,FALSE
+2024,Aggravated assault,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,25-34,Unknown,Unknown,19,FALSE
+2024,Aggravated assault,Male,25-34,White,Hispanic or Latino,416,FALSE
+2024,Aggravated assault,Male,25-34,White,Not Hispanic or Latino,541,FALSE
+2024,Aggravated assault,Male,25-34,White,Unknown,236,FALSE
+2024,Aggravated assault,Male,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,35-44,American Indian or Alaska Native,Unknown,,TRUE
+2024,Aggravated assault,Male,35-44,Asian,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,35-44,Asian,Not Hispanic or Latino,10,FALSE
+2024,Aggravated assault,Male,35-44,Asian,Unknown,,TRUE
+2024,Aggravated assault,Male,35-44,Black or African American,Hispanic or Latino,12,FALSE
+2024,Aggravated assault,Male,35-44,Black or African American,Not Hispanic or Latino,685,FALSE
+2024,Aggravated assault,Male,35-44,Black or African American,Unknown,100,FALSE
+2024,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,35-44,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,35-44,Unknown,Hispanic or Latino,10,FALSE
+2024,Aggravated assault,Male,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,35-44,Unknown,Unknown,20,FALSE
+2024,Aggravated assault,Male,35-44,White,Hispanic or Latino,332,FALSE
+2024,Aggravated assault,Male,35-44,White,Not Hispanic or Latino,516,FALSE
+2024,Aggravated assault,Male,35-44,White,Unknown,190,FALSE
+2024,Aggravated assault,Male,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,45-54,Asian,Unknown,,TRUE
+2024,Aggravated assault,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,45-54,Black or African American,Not Hispanic or Latino,422,FALSE
+2024,Aggravated assault,Male,45-54,Black or African American,Unknown,59,FALSE
+2024,Aggravated assault,Male,45-54,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,45-54,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Male,45-54,White,Hispanic or Latino,175,FALSE
+2024,Aggravated assault,Male,45-54,White,Not Hispanic or Latino,368,FALSE
+2024,Aggravated assault,Male,45-54,White,Unknown,148,FALSE
+2024,Aggravated assault,Male,55-64,Asian,Not Hispanic or Latino,15,FALSE
+2024,Aggravated assault,Male,55-64,Asian,Unknown,,TRUE
+2024,Aggravated assault,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,55-64,Black or African American,Not Hispanic or Latino,242,FALSE
+2024,Aggravated assault,Male,55-64,Black or African American,Unknown,41,FALSE
+2024,Aggravated assault,Male,55-64,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,55-64,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,55-64,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Male,55-64,White,Hispanic or Latino,75,FALSE
+2024,Aggravated assault,Male,55-64,White,Not Hispanic or Latino,237,FALSE
+2024,Aggravated assault,Male,55-64,White,Unknown,82,FALSE
+2024,Aggravated assault,Male,65+,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,American Indian or Alaska Native,Unknown,,TRUE
+2024,Aggravated assault,Male,65+,Asian,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,Black or African American,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,Black or African American,Not Hispanic or Latino,108,FALSE
+2024,Aggravated assault,Male,65+,Black or African American,Unknown,15,FALSE
+2024,Aggravated assault,Male,65+,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,65+,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Male,65+,White,Hispanic or Latino,31,FALSE
+2024,Aggravated assault,Male,65+,White,Not Hispanic or Latino,172,FALSE
+2024,Aggravated assault,Male,65+,White,Unknown,46,FALSE
+2024,Aggravated assault,Male,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,Under 18,Asian,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,Under 18,Black or African American,Hispanic or Latino,13,FALSE
+2024,Aggravated assault,Male,Under 18,Black or African American,Not Hispanic or Latino,531,FALSE
+2024,Aggravated assault,Male,Under 18,Black or African American,Unknown,125,FALSE
+2024,Aggravated assault,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Male,Under 18,Unknown,Unknown,31,FALSE
+2024,Aggravated assault,Male,Under 18,White,Hispanic or Latino,199,FALSE
+2024,Aggravated assault,Male,Under 18,White,Not Hispanic or Latino,331,FALSE
+2024,Aggravated assault,Male,Under 18,White,Unknown,141,FALSE
+2024,Aggravated assault,Unknown,18-24,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,18-24,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Unknown,25-34,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,25-34,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Unknown,25-34,White,Unknown,,TRUE
+2024,Aggravated assault,Unknown,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,35-44,White,Unknown,,TRUE
+2024,Aggravated assault,Unknown,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,45-54,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Unknown,65+,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,65+,Unknown,Unknown,,TRUE
+2024,Aggravated assault,Unknown,Under 18,Black or African American,Unknown,,TRUE
+2024,Aggravated assault,Unknown,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2024,Aggravated assault,Unknown,Under 18,Unknown,Unknown,89,FALSE
+2024,Aggravated assault,Unknown,Under 18,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Not Hispanic or Latino,16,FALSE
+2024,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,18-24,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,18-24,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Not Hispanic or Latino,14,FALSE
+2024,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,25-34,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,25-34,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,35-44,Asian,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Not Hispanic or Latino,11,FALSE
+2024,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,35-44,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,35-44,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,35-44,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,45-54,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,45-54,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,45-54,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,45-54,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,55-64,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,55-64,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,55-64,White,Not Hispanic or Latino,11,FALSE
+2024,Murder and nonnegligent manslaughter,Female,55-64,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,65+,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,65+,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,65+,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,Under 18,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,Under 18,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Female,Under 18,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Not Hispanic or Latino,71,FALSE
+2024,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,18-24,White,Hispanic or Latino,33,FALSE
+2024,Murder and nonnegligent manslaughter,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,18-24,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,25-34,Asian,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Not Hispanic or Latino,115,FALSE
+2024,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,25-34,Unknown,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,25-34,White,Hispanic or Latino,34,FALSE
+2024,Murder and nonnegligent manslaughter,Male,25-34,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,35-44,Asian,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Not Hispanic or Latino,76,FALSE
+2024,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,35-44,White,Hispanic or Latino,20,FALSE
+2024,Murder and nonnegligent manslaughter,Male,35-44,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,35-44,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,American Indian or Alaska Native,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Not Hispanic or Latino,42,FALSE
+2024,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,45-54,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Not Hispanic or Latino,18,FALSE
+2024,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,55-64,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,55-64,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,65+,White,Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,65+,White,Not Hispanic or Latino,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,65+,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Not Hispanic or Latino,32,FALSE
+2024,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Male,Under 18,White,Hispanic or Latino,15,FALSE
+2024,Murder and nonnegligent manslaughter,Male,Under 18,White,Unknown,,TRUE
+2024,Murder and nonnegligent manslaughter,Unknown,Under 18,Unknown,Unknown,,TRUE
+2024,Rape,Female,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,18-24,Asian,Not Hispanic or Latino,13,FALSE
+2024,Rape,Female,18-24,Asian,Unknown,,TRUE
+2024,Rape,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Female,18-24,Black or African American,Not Hispanic or Latino,268,FALSE
+2024,Rape,Female,18-24,Black or African American,Unknown,57,FALSE
+2024,Rape,Female,18-24,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2024,Rape,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,18-24,Unknown,Unknown,34,FALSE
+2024,Rape,Female,18-24,White,Hispanic or Latino,167,FALSE
+2024,Rape,Female,18-24,White,Not Hispanic or Latino,356,FALSE
+2024,Rape,Female,18-24,White,Unknown,136,FALSE
+2024,Rape,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,25-34,Asian,Not Hispanic or Latino,26,FALSE
+2024,Rape,Female,25-34,Asian,Unknown,,TRUE
+2024,Rape,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Female,25-34,Black or African American,Not Hispanic or Latino,302,FALSE
+2024,Rape,Female,25-34,Black or African American,Unknown,48,FALSE
+2024,Rape,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2024,Rape,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,25-34,Unknown,Unknown,39,FALSE
+2024,Rape,Female,25-34,White,Hispanic or Latino,139,FALSE
+2024,Rape,Female,25-34,White,Not Hispanic or Latino,316,FALSE
+2024,Rape,Female,25-34,White,Unknown,92,FALSE
+2024,Rape,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,35-44,Asian,Unknown,,TRUE
+2024,Rape,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Female,35-44,Black or African American,Not Hispanic or Latino,158,FALSE
+2024,Rape,Female,35-44,Black or African American,Unknown,16,FALSE
+2024,Rape,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2024,Rape,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,35-44,Unknown,Unknown,22,FALSE
+2024,Rape,Female,35-44,White,Hispanic or Latino,74,FALSE
+2024,Rape,Female,35-44,White,Not Hispanic or Latino,222,FALSE
+2024,Rape,Female,35-44,White,Unknown,74,FALSE
+2024,Rape,Female,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Female,45-54,Black or African American,Not Hispanic or Latino,60,FALSE
+2024,Rape,Female,45-54,Black or African American,Unknown,10,FALSE
+2024,Rape,Female,45-54,Unknown,Hispanic or Latino,,TRUE
+2024,Rape,Female,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,45-54,Unknown,Unknown,,TRUE
+2024,Rape,Female,45-54,White,Hispanic or Latino,41,FALSE
+2024,Rape,Female,45-54,White,Not Hispanic or Latino,145,FALSE
+2024,Rape,Female,45-54,White,Unknown,46,FALSE
+2024,Rape,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,55-64,Black or African American,Not Hispanic or Latino,57,FALSE
+2024,Rape,Female,55-64,Black or African American,Unknown,,TRUE
+2024,Rape,Female,55-64,Unknown,Unknown,14,FALSE
+2024,Rape,Female,55-64,White,Hispanic or Latino,13,FALSE
+2024,Rape,Female,55-64,White,Not Hispanic or Latino,41,FALSE
+2024,Rape,Female,55-64,White,Unknown,19,FALSE
+2024,Rape,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,65+,Black or African American,Not Hispanic or Latino,20,FALSE
+2024,Rape,Female,65+,Black or African American,Unknown,,TRUE
+2024,Rape,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,65+,Unknown,Unknown,,TRUE
+2024,Rape,Female,65+,White,Hispanic or Latino,,TRUE
+2024,Rape,Female,65+,White,Not Hispanic or Latino,40,FALSE
+2024,Rape,Female,65+,White,Unknown,,TRUE
+2024,Rape,Female,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,Under 18,Asian,Hispanic or Latino,,TRUE
+2024,Rape,Female,Under 18,Asian,Not Hispanic or Latino,11,FALSE
+2024,Rape,Female,Under 18,Asian,Unknown,,TRUE
+2024,Rape,Female,Under 18,Black or African American,Hispanic or Latino,15,FALSE
+2024,Rape,Female,Under 18,Black or African American,Not Hispanic or Latino,358,FALSE
+2024,Rape,Female,Under 18,Black or African American,Unknown,104,FALSE
+2024,Rape,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2024,Rape,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Female,Under 18,Unknown,Unknown,112,FALSE
+2024,Rape,Female,Under 18,White,Hispanic or Latino,283,FALSE
+2024,Rape,Female,Under 18,White,Not Hispanic or Latino,502,FALSE
+2024,Rape,Female,Under 18,White,Unknown,312,FALSE
+2024,Rape,Male,18-24,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,18-24,Black or African American,Not Hispanic or Latino,47,FALSE
+2024,Rape,Male,18-24,Black or African American,Unknown,,TRUE
+2024,Rape,Male,18-24,Unknown,Unknown,,TRUE
+2024,Rape,Male,18-24,White,Hispanic or Latino,16,FALSE
+2024,Rape,Male,18-24,White,Not Hispanic or Latino,25,FALSE
+2024,Rape,Male,18-24,White,Unknown,16,FALSE
+2024,Rape,Male,25-34,Asian,Unknown,,TRUE
+2024,Rape,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Male,25-34,Black or African American,Not Hispanic or Latino,57,FALSE
+2024,Rape,Male,25-34,Black or African American,Unknown,,TRUE
+2024,Rape,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,25-34,Unknown,Unknown,,TRUE
+2024,Rape,Male,25-34,White,Hispanic or Latino,22,FALSE
+2024,Rape,Male,25-34,White,Not Hispanic or Latino,43,FALSE
+2024,Rape,Male,25-34,White,Unknown,11,FALSE
+2024,Rape,Male,35-44,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Male,35-44,Black or African American,Not Hispanic or Latino,34,FALSE
+2024,Rape,Male,35-44,Black or African American,Unknown,,TRUE
+2024,Rape,Male,35-44,Unknown,Hispanic or Latino,,TRUE
+2024,Rape,Male,35-44,Unknown,Unknown,,TRUE
+2024,Rape,Male,35-44,White,Hispanic or Latino,,TRUE
+2024,Rape,Male,35-44,White,Not Hispanic or Latino,17,FALSE
+2024,Rape,Male,35-44,White,Unknown,,TRUE
+2024,Rape,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Male,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,45-54,Black or African American,Unknown,,TRUE
+2024,Rape,Male,45-54,White,Hispanic or Latino,,TRUE
+2024,Rape,Male,45-54,White,Not Hispanic or Latino,16,FALSE
+2024,Rape,Male,45-54,White,Unknown,,TRUE
+2024,Rape,Male,55-64,Black or African American,Not Hispanic or Latino,16,FALSE
+2024,Rape,Male,55-64,Unknown,Unknown,,TRUE
+2024,Rape,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,55-64,White,Unknown,,TRUE
+2024,Rape,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,65+,White,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,65+,White,Unknown,,TRUE
+2024,Rape,Male,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,Under 18,Asian,Hispanic or Latino,,TRUE
+2024,Rape,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2024,Rape,Male,Under 18,Black or African American,Not Hispanic or Latino,64,FALSE
+2024,Rape,Male,Under 18,Black or African American,Unknown,21,FALSE
+2024,Rape,Male,Under 18,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2024,Rape,Male,Under 18,Unknown,Unknown,10,FALSE
+2024,Rape,Male,Under 18,White,Hispanic or Latino,29,FALSE
+2024,Rape,Male,Under 18,White,Not Hispanic or Latino,80,FALSE
+2024,Rape,Male,Under 18,White,Unknown,55,FALSE
+2024,Rape,Unknown,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,Asian,Unknown,,TRUE
+2025,Aggravated assault,Female,18-24,Black or African American,Hispanic or Latino,13,FALSE
+2025,Aggravated assault,Female,18-24,Black or African American,Not Hispanic or Latino,710,FALSE
+2025,Aggravated assault,Female,18-24,Black or African American,Unknown,156,FALSE
+2025,Aggravated assault,Female,18-24,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,18-24,Unknown,Unknown,16,FALSE
+2025,Aggravated assault,Female,18-24,White,Hispanic or Latino,215,FALSE
+2025,Aggravated assault,Female,18-24,White,Not Hispanic or Latino,326,FALSE
+2025,Aggravated assault,Female,18-24,White,Unknown,145,FALSE
+2025,Aggravated assault,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,25-34,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,25-34,Asian,Not Hispanic or Latino,18,FALSE
+2025,Aggravated assault,Female,25-34,Asian,Unknown,,TRUE
+2025,Aggravated assault,Female,25-34,Black or African American,Hispanic or Latino,11,FALSE
+2025,Aggravated assault,Female,25-34,Black or African American,Not Hispanic or Latino,1043,FALSE
+2025,Aggravated assault,Female,25-34,Black or African American,Unknown,156,FALSE
+2025,Aggravated assault,Female,25-34,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,25-34,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2025,Aggravated assault,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,25-34,Unknown,Unknown,29,FALSE
+2025,Aggravated assault,Female,25-34,White,Hispanic or Latino,314,FALSE
+2025,Aggravated assault,Female,25-34,White,Not Hispanic or Latino,590,FALSE
+2025,Aggravated assault,Female,25-34,White,Unknown,198,FALSE
+2025,Aggravated assault,Female,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,35-44,Asian,Not Hispanic or Latino,15,FALSE
+2025,Aggravated assault,Female,35-44,Asian,Unknown,,TRUE
+2025,Aggravated assault,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,35-44,Black or African American,Not Hispanic or Latino,603,FALSE
+2025,Aggravated assault,Female,35-44,Black or African American,Unknown,98,FALSE
+2025,Aggravated assault,Female,35-44,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2025,Aggravated assault,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,35-44,Unknown,Unknown,18,FALSE
+2025,Aggravated assault,Female,35-44,White,Hispanic or Latino,200,FALSE
+2025,Aggravated assault,Female,35-44,White,Not Hispanic or Latino,551,FALSE
+2025,Aggravated assault,Female,35-44,White,Unknown,171,FALSE
+2025,Aggravated assault,Female,45-54,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,45-54,Black or African American,Not Hispanic or Latino,248,FALSE
+2025,Aggravated assault,Female,45-54,Black or African American,Unknown,46,FALSE
+2025,Aggravated assault,Female,45-54,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,45-54,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Female,45-54,White,Hispanic or Latino,93,FALSE
+2025,Aggravated assault,Female,45-54,White,Not Hispanic or Latino,290,FALSE
+2025,Aggravated assault,Female,45-54,White,Unknown,110,FALSE
+2025,Aggravated assault,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,55-64,Asian,Unknown,,TRUE
+2025,Aggravated assault,Female,55-64,Black or African American,Not Hispanic or Latino,161,FALSE
+2025,Aggravated assault,Female,55-64,Black or African American,Unknown,25,FALSE
+2025,Aggravated assault,Female,55-64,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Female,55-64,White,Hispanic or Latino,34,FALSE
+2025,Aggravated assault,Female,55-64,White,Not Hispanic or Latino,144,FALSE
+2025,Aggravated assault,Female,55-64,White,Unknown,56,FALSE
+2025,Aggravated assault,Female,65+,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,65+,Asian,Unknown,,TRUE
+2025,Aggravated assault,Female,65+,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,65+,Black or African American,Not Hispanic or Latino,116,FALSE
+2025,Aggravated assault,Female,65+,Black or African American,Unknown,16,FALSE
+2025,Aggravated assault,Female,65+,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Female,65+,White,Hispanic or Latino,20,FALSE
+2025,Aggravated assault,Female,65+,White,Not Hispanic or Latino,123,FALSE
+2025,Aggravated assault,Female,65+,White,Unknown,46,FALSE
+2025,Aggravated assault,Female,Under 18,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,Under 18,Black or African American,Not Hispanic or Latino,352,FALSE
+2025,Aggravated assault,Female,Under 18,Black or African American,Unknown,61,FALSE
+2025,Aggravated assault,Female,Under 18,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Female,Under 18,Unknown,Unknown,17,FALSE
+2025,Aggravated assault,Female,Under 18,White,Hispanic or Latino,92,FALSE
+2025,Aggravated assault,Female,Under 18,White,Not Hispanic or Latino,135,FALSE
+2025,Aggravated assault,Female,Under 18,White,Unknown,59,FALSE
+2025,Aggravated assault,Male,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,18-24,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,18-24,Asian,Not Hispanic or Latino,17,FALSE
+2025,Aggravated assault,Male,18-24,Black or African American,Hispanic or Latino,10,FALSE
+2025,Aggravated assault,Male,18-24,Black or African American,Not Hispanic or Latino,566,FALSE
+2025,Aggravated assault,Male,18-24,Black or African American,Unknown,105,FALSE
+2025,Aggravated assault,Male,18-24,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,18-24,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,18-24,Unknown,Unknown,21,FALSE
+2025,Aggravated assault,Male,18-24,White,Hispanic or Latino,302,FALSE
+2025,Aggravated assault,Male,18-24,White,Not Hispanic or Latino,296,FALSE
+2025,Aggravated assault,Male,18-24,White,Unknown,141,FALSE
+2025,Aggravated assault,Male,25-34,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,25-34,Asian,Not Hispanic or Latino,22,FALSE
+2025,Aggravated assault,Male,25-34,Asian,Unknown,,TRUE
+2025,Aggravated assault,Male,25-34,Black or African American,Hispanic or Latino,30,FALSE
+2025,Aggravated assault,Male,25-34,Black or African American,Not Hispanic or Latino,867,FALSE
+2025,Aggravated assault,Male,25-34,Black or African American,Unknown,141,FALSE
+2025,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,25-34,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2025,Aggravated assault,Male,25-34,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,25-34,Unknown,Unknown,43,FALSE
+2025,Aggravated assault,Male,25-34,White,Hispanic or Latino,446,FALSE
+2025,Aggravated assault,Male,25-34,White,Not Hispanic or Latino,505,FALSE
+2025,Aggravated assault,Male,25-34,White,Unknown,216,FALSE
+2025,Aggravated assault,Male,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,35-44,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,35-44,Asian,Not Hispanic or Latino,12,FALSE
+2025,Aggravated assault,Male,35-44,Asian,Unknown,,TRUE
+2025,Aggravated assault,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,35-44,Black or African American,Not Hispanic or Latino,725,FALSE
+2025,Aggravated assault,Male,35-44,Black or African American,Unknown,87,FALSE
+2025,Aggravated assault,Male,35-44,Unknown,Hispanic or Latino,12,FALSE
+2025,Aggravated assault,Male,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,35-44,Unknown,Unknown,55,FALSE
+2025,Aggravated assault,Male,35-44,White,Hispanic or Latino,307,FALSE
+2025,Aggravated assault,Male,35-44,White,Not Hispanic or Latino,502,FALSE
+2025,Aggravated assault,Male,35-44,White,Unknown,182,FALSE
+2025,Aggravated assault,Male,45-54,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,American Indian or Alaska Native,Unknown,,TRUE
+2025,Aggravated assault,Male,45-54,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,Asian,Unknown,,TRUE
+2025,Aggravated assault,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,Black or African American,Not Hispanic or Latino,344,FALSE
+2025,Aggravated assault,Male,45-54,Black or African American,Unknown,44,FALSE
+2025,Aggravated assault,Male,45-54,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,45-54,Unknown,Unknown,21,FALSE
+2025,Aggravated assault,Male,45-54,White,Hispanic or Latino,168,FALSE
+2025,Aggravated assault,Male,45-54,White,Not Hispanic or Latino,368,FALSE
+2025,Aggravated assault,Male,45-54,White,Unknown,110,FALSE
+2025,Aggravated assault,Male,55-64,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,55-64,Asian,Not Hispanic or Latino,11,FALSE
+2025,Aggravated assault,Male,55-64,Asian,Unknown,,TRUE
+2025,Aggravated assault,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,55-64,Black or African American,Not Hispanic or Latino,231,FALSE
+2025,Aggravated assault,Male,55-64,Black or African American,Unknown,42,FALSE
+2025,Aggravated assault,Male,55-64,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,55-64,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,55-64,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,55-64,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Male,55-64,White,Hispanic or Latino,74,FALSE
+2025,Aggravated assault,Male,55-64,White,Not Hispanic or Latino,232,FALSE
+2025,Aggravated assault,Male,55-64,White,Unknown,99,FALSE
+2025,Aggravated assault,Male,65+,American Indian or Alaska Native,Unknown,,TRUE
+2025,Aggravated assault,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,65+,Black or African American,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,65+,Black or African American,Not Hispanic or Latino,149,FALSE
+2025,Aggravated assault,Male,65+,Black or African American,Unknown,26,FALSE
+2025,Aggravated assault,Male,65+,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,65+,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Male,65+,White,Hispanic or Latino,44,FALSE
+2025,Aggravated assault,Male,65+,White,Not Hispanic or Latino,173,FALSE
+2025,Aggravated assault,Male,65+,White,Unknown,55,FALSE
+2025,Aggravated assault,Male,Under 18,American Indian or Alaska Native,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,Under 18,Asian,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,Under 18,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,Under 18,Asian,Unknown,,TRUE
+2025,Aggravated assault,Male,Under 18,Black or African American,Hispanic or Latino,10,FALSE
+2025,Aggravated assault,Male,Under 18,Black or African American,Not Hispanic or Latino,512,FALSE
+2025,Aggravated assault,Male,Under 18,Black or African American,Unknown,119,FALSE
+2025,Aggravated assault,Male,Under 18,Native Hawaiian or Other Pacific Islander,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Male,Under 18,Unknown,Unknown,27,FALSE
+2025,Aggravated assault,Male,Under 18,White,Hispanic or Latino,177,FALSE
+2025,Aggravated assault,Male,Under 18,White,Not Hispanic or Latino,249,FALSE
+2025,Aggravated assault,Male,Under 18,White,Unknown,119,FALSE
+2025,Aggravated assault,Unknown,18-24,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Unknown,25-34,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Unknown,25-34,White,Hispanic or Latino,,TRUE
+2025,Aggravated assault,Unknown,25-34,White,Unknown,,TRUE
+2025,Aggravated assault,Unknown,35-44,Unknown,Unknown,,TRUE
+2025,Aggravated assault,Unknown,55-64,Asian,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Unknown,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2025,Aggravated assault,Unknown,Under 18,Unknown,Unknown,54,FALSE
+2025,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Not Hispanic or Latino,15,FALSE
+2025,Murder and nonnegligent manslaughter,Female,18-24,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,18-24,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,18-24,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,18-24,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,25-34,Asian,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Not Hispanic or Latino,15,FALSE
+2025,Murder and nonnegligent manslaughter,Female,25-34,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,25-34,Unknown,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,25-34,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,25-34,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,25-34,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,35-44,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,35-44,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,35-44,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,35-44,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,45-54,Black or African American,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,45-54,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,55-64,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,55-64,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,55-64,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,65+,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,65+,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,65+,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,Under 18,Black or African American,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,Under 18,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Female,Under 18,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Not Hispanic or Latino,66,FALSE
+2025,Murder and nonnegligent manslaughter,Male,18-24,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,18-24,White,Hispanic or Latino,16,FALSE
+2025,Murder and nonnegligent manslaughter,Male,18-24,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,18-24,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Not Hispanic or Latino,84,FALSE
+2025,Murder and nonnegligent manslaughter,Male,25-34,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,25-34,White,Hispanic or Latino,11,FALSE
+2025,Murder and nonnegligent manslaughter,Male,25-34,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,25-34,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Not Hispanic or Latino,59,FALSE
+2025,Murder and nonnegligent manslaughter,Male,35-44,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,35-44,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,35-44,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,35-44,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Not Hispanic or Latino,22,FALSE
+2025,Murder and nonnegligent manslaughter,Male,45-54,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,45-54,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,45-54,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,45-54,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,55-64,Black or African American,Not Hispanic or Latino,18,FALSE
+2025,Murder and nonnegligent manslaughter,Male,55-64,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,55-64,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,65+,Asian,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,65+,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,65+,White,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,65+,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,65+,White,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Not Hispanic or Latino,35,FALSE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,Black or African American,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,Unknown,Unknown,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,White,Hispanic or Latino,11,FALSE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,White,Not Hispanic or Latino,,TRUE
+2025,Murder and nonnegligent manslaughter,Male,Under 18,White,Unknown,,TRUE
+2025,Rape,Female,18-24,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,18-24,Asian,Not Hispanic or Latino,25,FALSE
+2025,Rape,Female,18-24,Asian,Unknown,,TRUE
+2025,Rape,Female,18-24,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,18-24,Black or African American,Not Hispanic or Latino,301,FALSE
+2025,Rape,Female,18-24,Black or African American,Unknown,52,FALSE
+2025,Rape,Female,18-24,Native Hawaiian or Other Pacific Islander,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,18-24,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2025,Rape,Female,18-24,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Female,18-24,Unknown,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,18-24,Unknown,Unknown,37,FALSE
+2025,Rape,Female,18-24,White,Hispanic or Latino,159,FALSE
+2025,Rape,Female,18-24,White,Not Hispanic or Latino,341,FALSE
+2025,Rape,Female,18-24,White,Unknown,144,FALSE
+2025,Rape,Female,25-34,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,25-34,American Indian or Alaska Native,Unknown,,TRUE
+2025,Rape,Female,25-34,Asian,Not Hispanic or Latino,29,FALSE
+2025,Rape,Female,25-34,Asian,Unknown,,TRUE
+2025,Rape,Female,25-34,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,25-34,Black or African American,Not Hispanic or Latino,300,FALSE
+2025,Rape,Female,25-34,Black or African American,Unknown,36,FALSE
+2025,Rape,Female,25-34,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Female,25-34,Unknown,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,25-34,Unknown,Unknown,43,FALSE
+2025,Rape,Female,25-34,White,Hispanic or Latino,121,FALSE
+2025,Rape,Female,25-34,White,Not Hispanic or Latino,315,FALSE
+2025,Rape,Female,25-34,White,Unknown,136,FALSE
+2025,Rape,Female,35-44,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,35-44,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,35-44,Asian,Unknown,,TRUE
+2025,Rape,Female,35-44,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,35-44,Black or African American,Not Hispanic or Latino,156,FALSE
+2025,Rape,Female,35-44,Black or African American,Unknown,19,FALSE
+2025,Rape,Female,35-44,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Female,35-44,Unknown,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,35-44,Unknown,Unknown,22,FALSE
+2025,Rape,Female,35-44,White,Hispanic or Latino,76,FALSE
+2025,Rape,Female,35-44,White,Not Hispanic or Latino,244,FALSE
+2025,Rape,Female,35-44,White,Unknown,77,FALSE
+2025,Rape,Female,45-54,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,45-54,Asian,Unknown,,TRUE
+2025,Rape,Female,45-54,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,45-54,Black or African American,Not Hispanic or Latino,95,FALSE
+2025,Rape,Female,45-54,Black or African American,Unknown,10,FALSE
+2025,Rape,Female,45-54,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Female,45-54,Unknown,Unknown,13,FALSE
+2025,Rape,Female,45-54,White,Hispanic or Latino,32,FALSE
+2025,Rape,Female,45-54,White,Not Hispanic or Latino,126,FALSE
+2025,Rape,Female,45-54,White,Unknown,43,FALSE
+2025,Rape,Female,55-64,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,55-64,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,55-64,Black or African American,Not Hispanic or Latino,58,FALSE
+2025,Rape,Female,55-64,Black or African American,Unknown,,TRUE
+2025,Rape,Female,55-64,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Female,55-64,Unknown,Unknown,,TRUE
+2025,Rape,Female,55-64,White,Hispanic or Latino,,TRUE
+2025,Rape,Female,55-64,White,Not Hispanic or Latino,51,FALSE
+2025,Rape,Female,55-64,White,Unknown,20,FALSE
+2025,Rape,Female,65+,American Indian or Alaska Native,Unknown,,TRUE
+2025,Rape,Female,65+,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,65+,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,65+,Black or African American,Not Hispanic or Latino,30,FALSE
+2025,Rape,Female,65+,Black or African American,Unknown,,TRUE
+2025,Rape,Female,65+,Unknown,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,65+,Unknown,Unknown,,TRUE
+2025,Rape,Female,65+,White,Hispanic or Latino,,TRUE
+2025,Rape,Female,65+,White,Not Hispanic or Latino,50,FALSE
+2025,Rape,Female,65+,White,Unknown,15,FALSE
+2025,Rape,Female,Under 18,American Indian or Alaska Native,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,Under 18,Asian,Hispanic or Latino,,TRUE
+2025,Rape,Female,Under 18,Asian,Not Hispanic or Latino,16,FALSE
+2025,Rape,Female,Under 18,Asian,Unknown,,TRUE
+2025,Rape,Female,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Female,Under 18,Black or African American,Not Hispanic or Latino,344,FALSE
+2025,Rape,Female,Under 18,Black or African American,Unknown,102,FALSE
+2025,Rape,Female,Under 18,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Female,Under 18,Unknown,Not Hispanic or Latino,,TRUE
+2025,Rape,Female,Under 18,Unknown,Unknown,105,FALSE
+2025,Rape,Female,Under 18,White,Hispanic or Latino,216,FALSE
+2025,Rape,Female,Under 18,White,Not Hispanic or Latino,418,FALSE
+2025,Rape,Female,Under 18,White,Unknown,299,FALSE
+2025,Rape,Male,18-24,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Male,18-24,Black or African American,Not Hispanic or Latino,64,FALSE
+2025,Rape,Male,18-24,Black or African American,Unknown,,TRUE
+2025,Rape,Male,18-24,Unknown,Unknown,,TRUE
+2025,Rape,Male,18-24,White,Hispanic or Latino,14,FALSE
+2025,Rape,Male,18-24,White,Not Hispanic or Latino,27,FALSE
+2025,Rape,Male,18-24,White,Unknown,11,FALSE
+2025,Rape,Male,25-34,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Male,25-34,Asian,Unknown,,TRUE
+2025,Rape,Male,25-34,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Male,25-34,Black or African American,Not Hispanic or Latino,74,FALSE
+2025,Rape,Male,25-34,Black or African American,Unknown,,TRUE
+2025,Rape,Male,25-34,Unknown,Unknown,,TRUE
+2025,Rape,Male,25-34,White,Hispanic or Latino,23,FALSE
+2025,Rape,Male,25-34,White,Not Hispanic or Latino,41,FALSE
+2025,Rape,Male,25-34,White,Unknown,,TRUE
+2025,Rape,Male,35-44,Black or African American,Not Hispanic or Latino,33,FALSE
+2025,Rape,Male,35-44,Black or African American,Unknown,,TRUE
+2025,Rape,Male,35-44,Unknown,Unknown,,TRUE
+2025,Rape,Male,35-44,White,Hispanic or Latino,11,FALSE
+2025,Rape,Male,35-44,White,Not Hispanic or Latino,37,FALSE
+2025,Rape,Male,35-44,White,Unknown,,TRUE
+2025,Rape,Male,45-54,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Male,45-54,Black or African American,Not Hispanic or Latino,16,FALSE
+2025,Rape,Male,45-54,Black or African American,Unknown,,TRUE
+2025,Rape,Male,45-54,White,Hispanic or Latino,,TRUE
+2025,Rape,Male,45-54,White,Not Hispanic or Latino,25,FALSE
+2025,Rape,Male,45-54,White,Unknown,,TRUE
+2025,Rape,Male,55-64,Asian,Not Hispanic or Latino,,TRUE
+2025,Rape,Male,55-64,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Male,55-64,Black or African American,Not Hispanic or Latino,11,FALSE
+2025,Rape,Male,55-64,Black or African American,Unknown,,TRUE
+2025,Rape,Male,55-64,Native Hawaiian or Other Pacific Islander,Unknown,,TRUE
+2025,Rape,Male,55-64,Unknown,Unknown,,TRUE
+2025,Rape,Male,55-64,White,Hispanic or Latino,,TRUE
+2025,Rape,Male,55-64,White,Not Hispanic or Latino,,TRUE
+2025,Rape,Male,55-64,White,Unknown,,TRUE
+2025,Rape,Male,65+,Black or African American,Not Hispanic or Latino,,TRUE
+2025,Rape,Male,65+,White,Not Hispanic or Latino,,TRUE
+2025,Rape,Male,65+,White,Unknown,,TRUE
+2025,Rape,Male,Under 18,Black or African American,Hispanic or Latino,,TRUE
+2025,Rape,Male,Under 18,Black or African American,Not Hispanic or Latino,67,FALSE
+2025,Rape,Male,Under 18,Black or African American,Unknown,18,FALSE
+2025,Rape,Male,Under 18,Unknown,Hispanic or Latino,,TRUE
+2025,Rape,Male,Under 18,Unknown,Unknown,22,FALSE
+2025,Rape,Male,Under 18,White,Hispanic or Latino,36,FALSE
+2025,Rape,Male,Under 18,White,Not Hispanic or Latino,68,FALSE
+2025,Rape,Male,Under 18,White,Unknown,55,FALSE

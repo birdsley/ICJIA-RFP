@@ -1,0 +1,21 @@
+offense,model,mape,mae,bias_pct,coverage80
+Aggravated assault,Exponential smoothing (ETS),5.8099806405464385,66.98271776983637,1.632700175757955,80
+Aggravated assault,Seasonal naive (same month last year),7.413146530666599,83.46666666666665,4.314713462485159,73.33333333333333
+Aggravated assault,Naive (last month),14.324464688811906,159.83333333333331,-1.4681608895838762,76.66666666666667
+Aggravated assault,Seasonal ARIMA,NA,NA,NA,NA
+All violent offenses,Exponential smoothing (ETS),6.644429165082137,136.5336193155472,5.913359361284582,83.33333333333334
+All violent offenses,Naive (last month),12.205122714365924,254.26666666666668,0.3005608403309268,90
+All violent offenses,Seasonal naive (same month last year),18.264896753236314,387.96666666666664,18.03210113717349,53.333333333333336
+All violent offenses,Seasonal ARIMA,NA,NA,NA,NA
+Murder and nonnegligent manslaughter,Exponential smoothing (ETS),26.328456414887885,9.357493765478266,0.9376195361422294,86.66666666666667
+Murder and nonnegligent manslaughter,Naive (last month),28.23255156303357,10.1,1.650943396226415,90
+Murder and nonnegligent manslaughter,Seasonal naive (same month last year),34.05676779724308,12.9,30.424528301886795,73.33333333333333
+Murder and nonnegligent manslaughter,Seasonal ARIMA,NA,NA,NA,NA
+Rape,Exponential smoothing (ETS),7.909607031659993,28.19491862274373,-2.085089571145246,93.33333333333333
+Rape,Naive (last month),8.332547092755696,29.6,-1.7401066516980073,93.33333333333333
+Rape,Seasonal naive (same month last year),9.230670302041663,32.5,3.4521470670783048,100
+Rape,Seasonal ARIMA,NA,NA,NA,NA
+Robbery,Naive (last month),17.798247544162653,103.93333333333334,4.7972523820075335,96.66666666666667
+Robbery,Exponential smoothing (ETS),17.991849730430857,105.00527059897581,5.014970997778816,70
+Robbery,Seasonal naive (same month last year),53.25000267294472,313.1,52.03301573232883,53.333333333333336
+Robbery,Seasonal ARIMA,NA,NA,NA,NA
